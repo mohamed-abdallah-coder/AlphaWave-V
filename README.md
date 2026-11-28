@@ -45,47 +45,30 @@ Environment: Jupyter Notebook
 Business Intelligence: Power BI (Data Preparation & Handover)
 
 ## Repository Structure
-Global-Superstore-Data-Analysis/
 
+Global-Superstore-Data-Analysis/
 │
 ├── Final_Project.ipynb
-
 │
 ├── Global_Superstore2.csv
-
 │
 ├── Key files for creating a dashboard/
-
 │   ├── dim_customer.csv
-
 │   ├── dim_date.csv
-
 │   ├── dim_product.csv
-
 │   ├── fact_sales.csv
-
 │   └── order_shipping.csv
 │
 ├── powerbi_handover/
-
 │   ├── customer_stats.csv
-
 │   ├── dim_customer.csv
-
 │   ├── dim_date.csv
-
 │   ├── dim_product.csv
-
 │   ├── fact_sales.csv
-
 │   ├── model_validation.csv
-
 │   ├── order_shipping.csv
-
 │   ├── product_attribute_conflicts.csv
-
 │   └── product_id_name_conflicts.csv
-
 │
 └── project_outputs/
     ├── figures/
