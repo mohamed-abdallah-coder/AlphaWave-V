@@ -9,6 +9,15 @@ The objective of this project is to analyze the Global Superstore dataset to und
 
 The project aims to transform raw sales data into meaningful business insights that help businesses make data-driven decisions, identify profitable customer segments, improve sales performance, and optimize operational efficiency.
 
+## Team Members
+
+Name | Role
+| ----------- | ----------- |
+| Mohamed Abdallah Fikry Abdallah | Collected the raw dataset and performed initial inspection in Excel, cleaned data, handled missing values, removed duplicates, and standardized formats using Python (Pandas), then analyzed and visualized results with NumPy, Matplotlib, and Seaborn; and exported outputs to Excel. |
+|Ahmed Ismail Abdalla Ismail | Conducted exploratory data analysis (EDA) using Python (Pandas, NumPy) and Excel Pivot Tables to identify trends, correlations, and key business metrics.|
+|Nabil Mostafa Said Ali |Built the data model, wrote DAX measures, and designed interactive Power BI dashboards and visuals to present key insights and KPIs clearly.|
+| Ahmed Samir Abdelfattah Abdelrahman | alidated analytical outputs across Excel, Python, and Power BI; synthesized key findings into actionable business recommendations and prepared the final presentation.|
+
 ## About Dataset
 Dataset: Global Superstore Dataset.
 
