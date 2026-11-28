@@ -3,8 +3,6 @@ Consumer and product Analytics on Global Super Store Data.
 
 An end-to-end Data Analysis project using the Global Superstore dataset to explore sales performance, customer purchasing behavior, profitability, product performance, and shipping operations. The project applies Python-based data analysis and visualization, generates management reporting outputs, and prepares structured analytical tables for Power BI dashboard development.
 
-A comprehensive data analysis project focusing on consumer and product analytics, based on the "Global Superstore" dataset. In this project, we utilize Python libraries—such as Pandas for data cleaning, organization, and analysis; NumPy for numerical computations; and Matplotlib and Seaborn for data visualization—to present the findings through interactive dashboards created using Power BI.
-
 ## About Dataset
 Context
 Shopping online is currently the need of the hour. Because of this COVID, it's not easy to walk in a store randomly and buy anything you want. I this I am trying to understand a few things like
