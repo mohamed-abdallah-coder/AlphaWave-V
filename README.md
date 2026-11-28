@@ -3,6 +3,12 @@ Consumer and product Analytics on Global Super Store Data.
 
 An end-to-end Data Analysis project using the Global Superstore dataset to explore sales performance, customer purchasing behavior, profitability, product performance, and shipping operations. The project applies Python-based data analysis and visualization, generates management reporting outputs, and prepares structured analytical tables for Power BI dashboard development.
 
+## Project Idea
+
+The objective of this project is to analyze the Global Superstore dataset to understand business performance, customer purchasing behavior, product profitability, and shipping operations.
+
+The project aims to transform raw sales data into meaningful business insights that help businesses make data-driven decisions, identify profitable customer segments, improve sales performance, and optimize operational efficiency.
+
 ## About Dataset
 Dataset: Global Superstore Dataset.
 
