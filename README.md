@@ -1,5 +1,6 @@
 # AlphaWave-V
 Consumer and product Analytics on Global Super Store Data.
+
 A comprehensive data analysis project focusing on consumer and product analytics, based on the "Global Superstore" dataset. In this project, we utilize Python libraries—such as Pandas for data cleaning, organization, and analysis; NumPy for numerical computations; and Matplotlib and Seaborn for data visualization—to present the findings through interactive dashboards created using Power BI.
 
 ## About Dataset
