@@ -4,6 +4,20 @@ Consumer and product Analytics on Global Super Store Data.
 An end-to-end Data Analysis project using the Global Superstore dataset to explore sales performance, customer purchasing behavior, profitability, product performance, and shipping operations. The project applies Python-based data analysis and visualization, generates management reporting outputs, and prepares structured analytical tables for Power BI dashboard development.
 
 ## About Dataset
+Dataset: Global Superstore Dataset.
+
+Records: 51,290 sales transactions.
+
+Customers: 1,590 unique customers.
+
+Countries: 147 countries.
+
+Time Period: 2011–2014.
+
+Format: CSV.
+
+The dataset contains sales transactions, customer information, product details, geographical information, discounts, profits, and shipping details.
+
 Context
 Shopping online is currently the need of the hour. Because of this COVID, it's not easy to walk in a store randomly and buy anything you want. I this I am trying to understand a few things like
 
