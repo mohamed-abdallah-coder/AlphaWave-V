@@ -18,6 +18,21 @@ Name | Role
 |Nabil Mostafa Said Ali |Built the data model, wrote DAX measures, and designed interactive Power BI dashboards and visuals to present key insights and KPIs clearly.|
 | Ahmed Samir Abdelfattah Abdelrahman | alidated analytical outputs across Excel, Python, and Power BI; synthesized key findings into actionable business recommendations and prepared the final presentation.|
 
+## Work Plan
+
+The project was divided into the following phases
+
+Phase | Tasks
+| ----------- | ----------- |
+| Phase 1 | Dataset collection and understanding |
+| Phase 2 | Data exploration and initial assessment |
+| Phase 3 | Data cleaning and preprocessing |
+| Phase 4 | Exploratory Data Analysis (EDA) |
+| Phase 5 | Business analysis and visualization |
+| Phase 6 | KPI identification and business insights |
+| Phase 7 | Power BI data model preparation |
+| Phase 8 | Final documentation and project delivery |
+
 ## About Dataset
 Dataset: Global Superstore Dataset.
 
