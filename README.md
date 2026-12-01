@@ -49,6 +49,7 @@ Power BI Preparation: Preparing fact and dimension tables for business intellige
 
 Documentation: Preparing the final analytical report and project documentation.
 
+
 ## About Dataset
 Dataset: Global Superstore Dataset.
 
@@ -172,7 +173,7 @@ The project addresses nine main business questions:
 
 9- Shipping Performance: Analyze average order-to-ship time across countries.
 
-## Key Findings & Business Insights
+## Key Performance Indicators (KPIs)
 
 ### 1. Overall Business Performance
 
