@@ -33,6 +33,22 @@ Phase | Tasks
 | Phase 7 | Power BI data model preparation |
 | Phase 8 | Final documentation and project delivery |
 
+## Roles & Responsibilities
+
+The project activities include:
+
+Data Collection: Understanding and preparing the source dataset.
+
+Data Cleaning: Handling missing values, duplicates, data types, and inconsistencies.
+
+Data Analysis: Investigating customer behavior, sales trends, product profitability, and shipping performance.
+
+Data Visualization: Creating charts and visual representations to communicate findings.
+
+Power BI Preparation: Preparing fact and dimension tables for business intelligence reporting.
+
+Documentation: Preparing the final analytical report and project documentation.
+
 ## About Dataset
 Dataset: Global Superstore Dataset.
 
