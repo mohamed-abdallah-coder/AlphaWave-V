@@ -347,11 +347,14 @@ Average Order-to-Ship Time
 
 The main objective of this project is to transform raw sales data into meaningful business insights, understand customer purchasing behavior, evaluate business profitability, identify sales opportunities, and prepare reliable analytical data for business intelligence reporting.
 
+
+This project demonstrates practical Data Analyst skills in data exploration, data cleaning, business analysis, data visualization, and Power BI data preparation.
+
+
 ## Instructor
 
 Amr Ayyad
 
-This project demonstrates practical Data Analyst skills in data exploration, data cleaning, business analysis, data visualization, and Power BI data preparation.
 
 
 
