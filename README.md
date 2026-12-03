@@ -93,6 +93,7 @@ Business Intelligence: Power BI (Data Preparation & Handover)
 
 ## Repository Structure
 
+'''text
 Global-Superstore-Data-Analysis/ 
 │
 ├── Final_Project.ipynb 
@@ -126,7 +127,7 @@ Global-Superstore-Data-Analysis/
     │
     └── tables/
         └── Analytical Summary CSV Files
-
+'''
 ## Project Workflow
 
 ### 1. Data Loading & Exploration
