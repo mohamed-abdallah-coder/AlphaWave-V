@@ -91,14 +91,15 @@ Environment: Jupyter Notebook
 
 Business Intelligence: Power BI (Data Preparation & Handover)
 
+
 ## Repository Structure
 
-'''text
-Global-Superstore-Data-Analysis/ 
+```text
+Global-Superstore-Data-Analysis/
 │
-├── Final_Project.ipynb 
+├── Final_Project.ipynb
 │
-├── Global_Superstore2.csv 
+├── Global_Superstore2.csv
 │
 ├── Key files for creating a dashboard/
 │   ├── dim_customer.csv
@@ -127,7 +128,7 @@ Global-Superstore-Data-Analysis/
     │
     └── tables/
         └── Analytical Summary CSV Files
-'''
+```
 ## Project Workflow
 
 ### 1. Data Loading & Exploration
