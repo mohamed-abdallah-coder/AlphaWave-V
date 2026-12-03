@@ -1,0 +1,7 @@
+﻿Table,Rows,Distinct_Key_Count,Primary_Key,Key_Is_Unique
+fact_sales,51290,51290,Row ID,True
+dim_customer,1590,1590,Customer ID,True
+dim_product,10292,10292,Product ID,True
+dim_date,1461,1461,DateKey,True
+order_shipping,25753,25753,Order Key,True
+customer_stats,1590,1590,Customer ID,True
