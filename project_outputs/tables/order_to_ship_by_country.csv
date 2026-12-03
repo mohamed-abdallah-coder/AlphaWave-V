@@ -1,0 +1,148 @@
+﻿Country,avg_shipping_days,median_shipping,total_orders,max_shipping,orders_over_60_days
+South Sudan,5.5,5.5,2,6,0
+Armenia,5.5,5.5,2,6,0
+Equatorial Guinea,5.0,5.0,1,5,0
+Slovenia,5.0,5.0,2,6,0
+Burundi,5.0,5.0,2,6,0
+Macedonia,5.0,5.0,3,6,0
+Tajikistan,5.0,5.0,2,5,0
+Mauritania,4.75,5.0,8,7,0
+Hong Kong,4.67,5.0,9,6,0
+Jamaica,4.6,4.0,15,7,0
+Taiwan,4.6,5.0,5,6,0
+Austria,4.57,4.0,174,111,1
+Montenegro,4.5,4.5,2,5,0
+Republic of the Congo,4.5,4.5,2,5,0
+Somalia,4.5,4.5,32,7,0
+Mongolia,4.46,5.0,13,7,0
+Denmark,4.44,5.0,32,7,0
+Georgia,4.42,4.0,19,7,0
+Gabon,4.4,4.0,5,6,0
+Madagascar,4.33,5.0,27,7,0
+Portugal,4.32,4.0,37,7,0
+Rwanda,4.29,5.0,17,7,0
+Angola,4.28,4.0,60,7,0
+Afghanistan,4.27,4.0,26,7,0
+Sudan,4.25,5.0,40,7,0
+Ghana,4.25,5.0,61,7,0
+Switzerland,4.22,4.0,40,7,0
+Japan,4.22,4.0,128,7,0
+Tunisia,4.22,5.0,9,7,0
+Guinea,4.2,4.0,10,7,0
+Syria,4.19,4.0,16,7,0
+Saudi Arabia,4.19,4.0,167,7,0
+Cameroon,4.18,4.0,66,7,0
+El Salvador,4.15,4.0,375,7,0
+Panama,4.14,4.0,199,7,0
+Bangladesh,4.13,4.0,82,7,0
+Philippines,4.13,4.0,326,7,0
+Malaysia,4.13,4.0,82,7,0
+Bosnia and Herzegovina,4.12,4.5,8,6,0
+Colombia,4.12,4.0,163,7,0
+Mozambique,4.1,4.0,50,7,0
+Venezuela,4.1,4.0,96,7,0
+Cote d'Ivoire,4.1,4.0,48,7,0
+Thailand,4.08,4.0,138,7,0
+Guatemala,4.08,4.0,266,7,0
+Iraq,4.07,4.0,201,7,0
+Hungary,4.07,4.0,28,7,0
+Ukraine,4.07,4.0,217,7,0
+United Kingdom,4.07,4.0,853,7,0
+Belarus,4.05,4.0,42,7,0
+Uganda,4.05,4.0,19,7,0
+Poland,4.04,4.0,118,7,0
+Cuba,4.04,4.0,369,7,0
+Romania,4.04,4.0,90,7,0
+Nicaragua,4.03,4.0,315,7,0
+Germany,4.03,4.0,1019,7,0
+Morocco,4.02,4.0,220,7,0
+Indonesia,4.02,4.0,698,7,0
+Nigeria,4.01,4.0,430,7,0
+South Korea,4.01,4.0,82,7,0
+Sweden,4.0,4.0,100,7,0
+Dominican Republic,4.0,4.0,389,7,0
+Ethiopia,4.0,4.5,4,6,0
+Nepal,4.0,4.5,6,6,0
+Moldova,4.0,4.0,16,7,0
+Lesotho,4.0,4.0,3,5,0
+Sierra Leone,4.0,4.5,6,6,0
+Lebanon,4.0,4.5,8,7,0
+Kenya,3.98,4.0,56,7,0
+Turkey,3.98,4.0,679,7,0
+Brazil,3.97,4.0,786,7,0
+India,3.97,4.0,785,7,0
+Mexico,3.96,4.0,1329,7,0
+United States,3.96,4.0,5009,7,0
+Netherlands,3.95,4.0,213,7,0
+Italy,3.95,4.0,561,7,0
+Uzbekistan,3.95,4.0,22,7,0
+Mali,3.95,4.0,22,7,0
+Libya,3.94,4.0,18,7,0
+Kyrgyzstan,3.94,4.0,18,6,0
+Australia,3.94,4.0,1420,7,0
+France,3.93,4.0,1476,7,0
+Pakistan,3.93,4.0,123,7,0
+Peru,3.93,4.0,73,7,0
+Barbados,3.92,4.0,13,7,0
+Bolivia,3.92,4.0,26,7,0
+China,3.91,4.0,925,7,0
+Finland,3.91,4.0,34,7,0
+Egypt,3.91,4.0,245,7,0
+Benin,3.91,4.0,23,6,0
+New Zealand,3.91,4.0,315,7,0
+Croatia,3.9,4.0,20,7,0
+Algeria,3.89,4.0,94,7,0
+Honduras,3.87,4.0,349,7,0
+Ireland,3.86,4.0,51,7,0
+Iran,3.86,4.0,321,7,0
+Vietnam,3.85,4.0,122,7,0
+Argentina,3.84,4.0,191,7,0
+Zimbabwe,3.84,4.0,43,7,0
+Belgium,3.82,4.0,73,7,0
+Martinique,3.82,4.0,11,6,0
+Spain,3.8,4.0,455,7,0
+Russia,3.8,4.0,193,7,0
+Togo,3.8,4.0,20,6,0
+Myanmar (Burma),3.79,4.0,58,7,0
+South Africa,3.79,4.0,231,7,0
+Democratic Republic of the Congo,3.79,4.0,194,7,0
+Czech Republic,3.78,4.0,37,7,0
+Lithuania,3.76,4.0,25,7,0
+Zambia,3.76,4.0,46,7,0
+Norway,3.76,4.0,37,7,0
+Senegal,3.75,4.0,56,7,0
+Singapore,3.72,4.0,72,7,0
+Cambodia,3.71,4.0,21,6,0
+Jordan,3.71,4.0,17,7,0
+Haiti,3.71,4.0,42,7,0
+Chile,3.71,4.0,80,7,0
+Kazakhstan,3.7,4.0,54,7,0
+Israel,3.69,4.0,48,7,0
+Canada,3.68,4.0,205,7,0
+Paraguay,3.67,4.0,6,5,0
+Ecuador,3.67,4.0,24,7,0
+Yemen,3.64,4.0,11,6,0
+Trinidad and Tobago,3.62,4.0,13,6,0
+Tanzania,3.6,4.0,73,7,0
+Namibia,3.6,4.0,5,7,0
+Bulgaria,3.59,4.0,41,7,0
+Azerbaijan,3.5,4.5,20,6,0
+Central African Republic,3.5,3.0,4,6,0
+Slovakia,3.5,3.5,4,5,0
+Sri Lanka,3.5,4.0,4,4,0
+Albania,3.4,3.5,10,6,0
+Niger,3.35,4.0,17,5,0
+United Arab Emirates,3.33,3.5,6,6,0
+Uruguay,3.27,4.0,15,6,0
+Guadeloupe,3.25,4.0,4,5,0
+Turkmenistan,3.19,3.0,16,7,0
+Qatar,3.17,4.0,6,4,0
+Papua New Guinea,3.11,4.0,9,5,0
+Eritrea,3.0,3.0,1,3,0
+Estonia,3.0,4.0,7,6,0
+Liberia,3.0,2.0,7,6,0
+Djibouti,2.8,2.0,5,6,0
+Swaziland,2.5,2.5,2,5,0
+Guinea-Bissau,2.5,3.0,4,4,0
+Bahrain,2.0,2.0,1,2,0
+Chad,2.0,2.0,1,2,0

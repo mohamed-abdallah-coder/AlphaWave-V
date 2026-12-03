@@ -1,0 +1,4 @@
+﻿freq_segment,customers,total_revenue,avg_revenue,median_revenue,total_orders,revenue_share_%
+Occasional,96,85663.96,892.33,554.35,244,0.7
+Regular,619,1299480.44,2099.32,1696.01,3910,10.3
+Frequent,875,11257357.51,12865.55,12738.71,21599,89.0

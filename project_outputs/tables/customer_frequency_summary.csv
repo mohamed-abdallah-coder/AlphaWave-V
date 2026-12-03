@@ -1,0 +1,4 @@
+﻿freq_segment,customers,total_orders,avg_orders,avg_days_between
+Frequent,875,21599,24.68,60.84
+Occasional,96,244,2.54,430.65
+Regular,619,3910,6.32,202.26
