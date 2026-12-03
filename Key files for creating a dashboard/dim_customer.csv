@@ -1,0 +1,1591 @@
+﻿Customer ID,Customer Name,Segment,total_orders,first_order,last_order,avg_days_between,freq_segment,gap_segment
+AA-10315,Alex Avila,Consumer,19,2011-03-31,2014-12-23,75.72222222222223,Frequent,Frequent
+AA-10375,Allen Armold,Consumer,23,2011-04-21,2014-12-25,61.09090909090909,Frequent,Frequent
+AA-10480,Andrew Allen,Consumer,20,2011-05-04,2014-08-28,63.78947368421053,Frequent,Frequent
+AA-10645,Anna Andreadi,Consumer,36,2011-01-26,2014-12-03,40.2,Frequent,Very Frequent
+AA-315,Alex Avila,Consumer,7,2011-06-08,2014-12-29,216.66666666666666,Regular,Regular
+AA-375,Allen Armold,Consumer,8,2011-06-01,2014-04-22,150.85714285714286,Regular,Regular
+AA-480,Andrew Allen,Consumer,5,2011-06-21,2014-02-20,243.75,Regular,Occasional
+AA-645,Anna Andreadi,Consumer,11,2011-04-22,2014-11-10,129.8,Frequent,Regular
+AB-10015,Aaron Bergman,Consumer,32,2011-02-19,2014-12-15,45.0,Frequent,Very Frequent
+AB-10060,Adam Bellavance,Home Office,32,2011-01-07,2014-11-19,45.54838709677419,Frequent,Very Frequent
+AB-10105,Adrian Barton,Consumer,33,2011-10-13,2014-12-04,35.875,Frequent,Very Frequent
+AB-10150,Aimee Bixby,Consumer,24,2011-01-25,2014-11-26,60.91304347826087,Frequent,Frequent
+AB-10165,Alan Barnes,Consumer,29,2011-02-18,2014-12-18,49.964285714285715,Frequent,Very Frequent
+AB-10255,Alejandro Ballentine,Home Office,31,2011-01-20,2014-12-26,47.86666666666667,Frequent,Very Frequent
+AB-105,Adrian Barton,Consumer,7,2011-05-18,2014-11-18,213.33333333333334,Regular,Regular
+AB-10600,Ann Blume,Corporate,22,2011-01-19,2014-11-11,66.28571428571429,Frequent,Frequent
+AB-15,Aaron Bergman,Consumer,5,2011-05-18,2013-11-14,227.75,Regular,Regular
+AB-150,Aimee Bixby,Consumer,4,2012-03-22,2013-11-28,205.33333333333334,Regular,Regular
+AB-165,Alan Barnes,Consumer,6,2011-09-19,2014-12-15,236.6,Regular,Regular
+AB-255,Alejandro Ballentine,Home Office,8,2011-11-16,2014-11-18,156.85714285714286,Regular,Regular
+AB-60,Adam Bellavance,Home Office,9,2011-11-11,2014-11-26,138.875,Regular,Regular
+AB-600,Ann Blume,Corporate,5,2011-01-24,2014-12-24,357.5,Regular,Occasional
+AC-10420,Alyssa Crouse,Corporate,24,2011-07-12,2014-12-25,54.869565217391305,Frequent,Very Frequent
+AC-10450,Amy Cox,Consumer,19,2011-08-08,2014-12-26,68.66666666666667,Frequent,Frequent
+AC-10615,Ann Chong,Corporate,29,2011-06-28,2014-12-25,45.57142857142857,Frequent,Very Frequent
+AC-10660,Anna Chung,Consumer,21,2011-06-06,2014-12-29,65.1,Frequent,Frequent
+AC-420,Alyssa Crouse,Corporate,9,2011-01-07,2014-12-18,180.125,Regular,Regular
+AC-450,Amy Cox,Consumer,7,2012-04-02,2014-07-03,137.0,Regular,Regular
+AC-615,Ann Chong,Corporate,7,2011-04-30,2014-09-30,208.16666666666666,Regular,Regular
+AC-660,Anna Chung,Consumer,4,2013-05-27,2014-09-03,154.66666666666666,Regular,Regular
+AD-10180,Alan Dominguez,Home Office,27,2011-08-16,2014-12-02,46.30769230769231,Frequent,Very Frequent
+AD-180,Alan Dominguez,Home Office,3,2014-06-02,2014-12-26,103.5,Occasional,Frequent
+AF-10870,Art Ferguson,Consumer,36,2011-03-30,2014-12-25,39.02857142857143,Frequent,Very Frequent
+AF-10885,Art Foster,Consumer,35,2011-03-28,2014-11-08,38.85294117647059,Frequent,Very Frequent
+AF-870,Art Ferguson,Consumer,9,2011-10-01,2014-12-26,147.75,Regular,Regular
+AF-885,Art Foster,Consumer,2,2014-06-11,2014-07-17,36.0,Occasional,Very Frequent
+AG-10270,Alejandro Grove,Consumer,25,2011-01-09,2014-11-21,58.833333333333336,Frequent,Very Frequent
+AG-10300,Aleksandra Gannaway,Corporate,24,2011-01-19,2014-12-29,62.608695652173914,Frequent,Frequent
+AG-10330,Alex Grayson,Consumer,29,2011-07-20,2014-12-23,44.714285714285715,Frequent,Very Frequent
+AG-10390,Allen Goldenen,Consumer,19,2011-04-19,2014-09-08,68.77777777777777,Frequent,Frequent
+AG-10495,Andrew Gjertsen,Corporate,29,2011-04-04,2014-10-14,46.035714285714285,Frequent,Very Frequent
+AG-10525,Andy Gerbode,Corporate,20,2011-08-09,2014-12-19,64.63157894736842,Frequent,Frequent
+AG-10675,Anna Gayman,Consumer,21,2011-03-10,2014-11-14,67.25,Frequent,Frequent
+AG-10765,Anthony Garverick,Home Office,27,2011-01-12,2014-12-03,54.65384615384615,Frequent,Very Frequent
+AG-10900,Arthur Gainer,Consumer,29,2011-02-21,2014-11-04,48.285714285714285,Frequent,Very Frequent
+AG-270,Alejandro Grove,Consumer,8,2011-10-04,2014-12-18,167.28571428571428,Regular,Regular
+AG-300,Aleksandra Gannaway,Corporate,6,2012-09-25,2014-09-24,145.8,Regular,Regular
+AG-330,Alex Grayson,Consumer,7,2011-12-14,2014-12-29,185.16666666666666,Regular,Regular
+AG-390,Allen Goldenen,Consumer,4,2011-06-10,2014-09-10,396.0,Regular,Occasional
+AG-495,Andrew Gjertsen,Corporate,11,2011-02-22,2014-11-13,136.0,Frequent,Regular
+AG-525,Andy Gerbode,Corporate,7,2011-06-23,2014-12-16,212.0,Regular,Regular
+AG-675,Anna Gayman,Consumer,10,2011-03-09,2014-07-11,135.55555555555554,Frequent,Regular
+AG-765,Anthony Garverick,Home Office,8,2012-07-03,2014-09-08,113.85714285714286,Regular,Frequent
+AG-900,Arthur Gainer,Consumer,4,2011-01-30,2014-12-08,469.3333333333333,Regular,Occasional
+AH-10030,Aaron Hawkins,Corporate,27,2011-04-22,2014-12-19,51.42307692307692,Frequent,Very Frequent
+AH-10075,Adam Hart,Corporate,34,2011-06-10,2014-12-29,39.333333333333336,Frequent,Very Frequent
+AH-10120,Adrian Hane,Home Office,22,2011-07-18,2014-11-01,57.23809523809524,Frequent,Very Frequent
+AH-10195,Alan Haines,Corporate,25,2011-01-17,2014-11-12,58.125,Frequent,Very Frequent
+AH-10210,Alan Hwang,Consumer,34,2011-08-23,2014-12-25,36.96969696969697,Frequent,Very Frequent
+AH-10465,Amy Hunt,Consumer,20,2011-05-31,2014-10-22,65.26315789473684,Frequent,Frequent
+AH-10585,Angele Hood,Consumer,22,2011-06-08,2014-12-10,61.0,Frequent,Frequent
+AH-10690,Anna Häberlin,Corporate,31,2011-04-02,2014-12-01,44.63333333333333,Frequent,Very Frequent
+AH-120,Adrian Hane,Home Office,4,2012-04-10,2014-12-10,324.6666666666667,Regular,Occasional
+AH-195,Alan Haines,Corporate,9,2011-08-09,2014-03-28,120.25,Regular,Regular
+AH-210,Alan Hwang,Consumer,4,2011-08-13,2013-09-30,259.6666666666667,Regular,Occasional
+AH-30,Aaron Hawkins,Corporate,7,2011-09-14,2013-09-19,122.66666666666667,Regular,Regular
+AH-465,Amy Hunt,Consumer,4,2011-04-06,2014-05-04,374.6666666666667,Regular,Occasional
+AH-585,Angele Hood,Consumer,9,2011-08-10,2014-10-17,145.5,Regular,Regular
+AH-690,Anna Häberlin,Corporate,5,2011-02-11,2014-11-03,340.25,Regular,Occasional
+AH-75,Adam Hart,Corporate,8,2011-11-01,2014-11-24,159.85714285714286,Regular,Regular
+AI-10855,Arianne Irving,Consumer,22,2011-04-28,2014-12-18,63.333333333333336,Frequent,Frequent
+AI-855,Arianne Irving,Consumer,4,2011-05-30,2014-06-11,369.3333333333333,Regular,Occasional
+AJ-10780,Anthony Jacobs,Corporate,25,2011-01-11,2014-11-13,58.416666666666664,Frequent,Very Frequent
+AJ-10795,Anthony Johnson,Corporate,22,2011-05-03,2014-10-30,60.76190476190476,Frequent,Frequent
+AJ-10945,Ashley Jarboe,Consumer,29,2011-03-03,2014-12-03,48.964285714285715,Frequent,Very Frequent
+AJ-10960,Astrea Jones,Consumer,17,2011-09-14,2014-11-13,72.25,Frequent,Frequent
+AJ-780,Anthony Jacobs,Corporate,12,2011-03-11,2014-12-30,126.36363636363636,Frequent,Regular
+AJ-795,Anthony Johnson,Corporate,10,2011-06-11,2014-11-25,140.33333333333334,Frequent,Regular
+AJ-945,Ashley Jarboe,Consumer,7,2011-06-01,2014-09-18,200.83333333333334,Regular,Regular
+AJ-960,Astrea Jones,Consumer,10,2011-03-03,2014-03-12,122.77777777777777,Frequent,Regular
+AM-10360,Alice McCarthy,Corporate,33,2011-02-21,2014-12-16,43.5625,Frequent,Very Frequent
+AM-10705,Anne McFarland,Consumer,30,2011-05-03,2014-12-06,45.275862068965516,Frequent,Very Frequent
+AM-360,Alice McCarthy,Corporate,6,2012-09-15,2014-07-09,132.4,Regular,Regular
+AM-705,Anne McFarland,Consumer,6,2012-07-23,2014-08-17,151.0,Regular,Regular
+AO-10810,Anthony O'Donnell,Corporate,27,2011-08-30,2014-11-25,45.5,Frequent,Very Frequent
+AO-810,Anthony O'Donnell,Corporate,5,2013-09-24,2014-12-24,114.0,Regular,Frequent
+AP-10720,Anne Pryor,Home Office,20,2011-03-03,2014-11-20,71.47368421052632,Frequent,Frequent
+AP-10915,Arthur Prichep,Consumer,32,2011-01-04,2014-10-16,44.54838709677419,Frequent,Very Frequent
+AP-720,Anne Pryor,Home Office,6,2011-03-03,2014-11-24,272.4,Regular,Occasional
+AP-915,Arthur Prichep,Consumer,5,2012-11-20,2014-09-30,169.75,Regular,Regular
+AR-10345,Alex Russell,Corporate,26,2011-06-03,2014-12-02,51.12,Frequent,Very Frequent
+AR-10405,Allen Rosenblatt,Corporate,22,2011-01-26,2014-11-07,65.76190476190476,Frequent,Frequent
+AR-10510,Andrew Roberts,Consumer,29,2011-02-21,2014-12-17,49.82142857142857,Frequent,Very Frequent
+AR-10540,Andy Reiter,Consumer,15,2011-04-28,2014-12-25,95.5,Frequent,Frequent
+AR-10570,Anemone Ratner,Consumer,18,2011-04-21,2014-12-29,79.29411764705883,Frequent,Frequent
+AR-10825,Anthony Rawles,Corporate,38,2011-05-13,2014-12-09,35.2972972972973,Frequent,Very Frequent
+AR-345,Alex Russell,Corporate,9,2011-03-30,2014-08-12,153.875,Regular,Regular
+AR-405,Allen Rosenblatt,Corporate,6,2011-03-31,2014-05-23,229.8,Regular,Regular
+AR-510,Andrew Roberts,Consumer,10,2011-09-06,2014-09-18,123.11111111111111,Frequent,Regular
+AR-540,Andy Reiter,Consumer,8,2011-08-11,2014-05-24,145.28571428571428,Regular,Regular
+AR-570,Anemone Ratner,Consumer,9,2011-04-21,2014-10-22,160.0,Regular,Regular
+AR-825,Anthony Rawles,Corporate,7,2011-04-26,2014-11-28,218.66666666666666,Regular,Regular
+AS-10045,Aaron Smayling,Corporate,28,2011-03-21,2014-12-08,50.2962962962963,Frequent,Very Frequent
+AS-10090,Adam Shillingsburg,Consumer,32,2011-05-21,2014-12-16,42.096774193548384,Frequent,Very Frequent
+AS-10135,Adrian Shami,Home Office,19,2011-11-17,2014-11-20,61.05555555555556,Frequent,Frequent
+AS-10225,Alan Schoenberger,Corporate,28,2011-07-20,2014-12-19,46.22222222222222,Frequent,Very Frequent
+AS-10240,Alan Shonely,Consumer,31,2011-01-26,2014-12-19,47.43333333333333,Frequent,Very Frequent
+AS-10285,Alejandro Savely,Corporate,30,2011-05-06,2014-12-13,45.41379310344828,Frequent,Very Frequent
+AS-10630,Ann Steele,Home Office,19,2011-08-01,2014-11-26,67.38888888888889,Frequent,Frequent
+AS-135,Adrian Shami,Home Office,5,2012-05-09,2014-09-30,218.5,Regular,Regular
+AS-225,Alan Schoenberger,Corporate,7,2011-05-18,2014-12-29,220.16666666666666,Regular,Regular
+AS-240,Alan Shonely,Consumer,5,2011-09-21,2013-08-20,174.75,Regular,Regular
+AS-285,Alejandro Savely,Corporate,13,2011-03-21,2014-09-23,106.83333333333333,Frequent,Frequent
+AS-45,Aaron Smayling,Corporate,3,2012-04-28,2014-05-12,372.0,Occasional,Occasional
+AS-630,Ann Steele,Home Office,11,2011-02-04,2014-11-28,139.3,Frequent,Regular
+AS-90,Adam Shillingsburg,Consumer,4,2011-04-06,2014-12-10,448.0,Regular,Occasional
+AT-10435,Alyssa Tate,Home Office,24,2011-06-02,2014-12-19,56.34782608695652,Frequent,Very Frequent
+AT-10735,Annie Thurman,Consumer,29,2011-06-06,2014-12-29,46.5,Frequent,Very Frequent
+AT-435,Alyssa Tate,Home Office,12,2011-06-03,2014-12-03,116.27272727272727,Frequent,Frequent
+AT-735,Annie Thurman,Consumer,5,2011-01-01,2014-10-23,347.75,Regular,Occasional
+AW-10840,Anthony Witt,Consumer,25,2011-06-13,2014-12-15,53.375,Frequent,Very Frequent
+AW-10930,Arthur Wiediger,Home Office,22,2011-01-04,2014-11-26,67.71428571428571,Frequent,Frequent
+AW-840,Anthony Witt,Consumer,7,2011-02-05,2014-11-05,228.16666666666666,Regular,Regular
+AW-930,Arthur Wiediger,Home Office,6,2012-07-13,2014-11-24,172.8,Regular,Regular
+AY-10555,Andy Yotov,Corporate,16,2011-04-06,2014-12-17,90.06666666666666,Frequent,Frequent
+AY-555,Andy Yotov,Corporate,11,2011-08-29,2014-11-26,118.5,Frequent,Frequent
+AZ-10750,Annie Zypern,Consumer,18,2011-03-17,2014-10-22,77.3529411764706,Frequent,Frequent
+AZ-750,Annie Zypern,Consumer,10,2011-04-15,2014-12-05,147.77777777777777,Frequent,Regular
+BB-10990,Barry Blumstein,Corporate,30,2011-04-05,2014-12-17,46.62068965517241,Frequent,Very Frequent
+BB-11545,Brenda Bowman,Corporate,26,2011-10-13,2014-12-03,45.88,Frequent,Very Frequent
+BB-1545,Brenda Bowman,Corporate,5,2012-08-28,2014-11-12,201.5,Regular,Regular
+BB-990,Barry Blumstein,Corporate,7,2012-06-20,2014-11-11,145.66666666666666,Regular,Regular
+BC-11125,Becky Castell,Home Office,28,2011-04-12,2014-11-28,49.111111111111114,Frequent,Very Frequent
+BC-1125,Becky Castell,Home Office,6,2011-03-10,2014-12-02,272.6,Regular,Occasional
+BD-11320,Bill Donatelli,Consumer,32,2011-04-22,2014-12-26,43.354838709677416,Frequent,Very Frequent
+BD-11500,Bradley Drucker,Consumer,27,2011-01-04,2014-12-12,55.30769230769231,Frequent,Very Frequent
+BD-11560,Brendan Dodson,Home Office,19,2011-01-31,2014-12-24,79.05555555555556,Frequent,Frequent
+BD-11605,Brian Dahlen,Consumer,19,2011-01-10,2014-09-25,75.22222222222223,Frequent,Frequent
+BD-11620,Brian DeCherney,Consumer,25,2011-03-01,2014-11-12,56.333333333333336,Frequent,Very Frequent
+BD-11635,Brian Derr,Consumer,25,2011-04-12,2014-12-22,56.25,Frequent,Very Frequent
+BD-11725,Bruce Degenhardt,Consumer,30,2011-03-25,2014-12-27,47.3448275862069,Frequent,Very Frequent
+BD-11770,Bryan Davis,Consumer,26,2011-05-26,2014-11-26,51.2,Frequent,Very Frequent
+BD-1320,Bill Donatelli,Consumer,6,2013-08-01,2014-12-26,102.4,Regular,Frequent
+BD-1500,Bradley Drucker,Consumer,3,2011-12-26,2013-11-28,351.5,Occasional,Occasional
+BD-1560,Brendan Dodson,Home Office,5,2011-12-12,2014-10-02,256.25,Regular,Occasional
+BD-1605,Brian Dahlen,Consumer,5,2012-07-07,2014-03-31,158.0,Regular,Regular
+BD-1620,Brian DeCherney,Consumer,11,2011-05-14,2014-09-05,121.0,Frequent,Regular
+BD-1635,Brian Derr,Consumer,9,2011-06-03,2014-02-10,122.875,Regular,Regular
+BD-1725,Bruce Degenhardt,Consumer,13,2011-01-14,2014-09-22,112.25,Frequent,Frequent
+BD-1770,Bryan Davis,Consumer,5,2011-01-31,2014-05-07,298.0,Regular,Occasional
+BE-11335,Bill Eplett,Home Office,37,2011-04-13,2014-11-26,36.75,Frequent,Very Frequent
+BE-11410,Bobby Elias,Consumer,30,2011-04-19,2014-10-08,43.724137931034484,Frequent,Very Frequent
+BE-11455,Brad Eason,Home Office,27,2011-03-04,2014-12-28,53.65384615384615,Frequent,Very Frequent
+BE-1335,Bill Eplett,Home Office,5,2011-11-22,2013-06-07,140.75,Regular,Regular
+BE-1410,Bobby Elias,Consumer,7,2011-04-08,2014-12-10,223.66666666666666,Regular,Regular
+BE-1455,Brad Eason,Home Office,2,2013-07-03,2014-08-07,400.0,Occasional,Occasional
+BF-1005,Barry Franz,Home Office,2,2011-04-25,2012-12-27,612.0,Occasional,Occasional
+BF-1020,Barry Französisch,Corporate,7,2013-08-20,2014-09-26,67.0,Regular,Frequent
+BF-1080,Bart Folk,Consumer,6,2011-10-26,2014-06-05,190.6,Regular,Regular
+BF-10975,Barbara Fisher,Corporate,22,2011-07-14,2014-11-26,58.61904761904762,Frequent,Very Frequent
+BF-11005,Barry Franz,Home Office,25,2011-09-25,2014-12-23,49.375,Frequent,Very Frequent
+BF-11020,Barry Französisch,Corporate,24,2011-02-16,2014-12-16,60.82608695652174,Frequent,Frequent
+BF-11080,Bart Folk,Consumer,21,2011-03-30,2014-12-06,67.35,Frequent,Frequent
+BF-11170,Ben Ferrer,Home Office,31,2011-04-13,2014-12-15,44.733333333333334,Frequent,Very Frequent
+BF-11215,Benjamin Farhat,Home Office,27,2011-02-16,2014-12-05,53.38461538461539,Frequent,Very Frequent
+BF-11275,Beth Fritzler,Corporate,23,2011-03-22,2014-12-25,62.45454545454545,Frequent,Frequent
+BF-1170,Ben Ferrer,Home Office,6,2012-12-06,2014-06-21,112.4,Regular,Frequent
+BF-1215,Benjamin Farhat,Home Office,5,2013-04-13,2014-09-05,127.5,Regular,Regular
+BF-1275,Beth Fritzler,Corporate,7,2011-12-09,2014-08-25,165.0,Regular,Regular
+BF-975,Barbara Fisher,Corporate,8,2011-09-21,2014-12-09,167.85714285714286,Regular,Regular
+BG-1035,Barry Gonzalez,Consumer,1,2013-05-10,2013-05-10,,Occasional,Single Purchase
+BG-11035,Barry Gonzalez,Consumer,33,2011-09-27,2014-12-03,36.34375,Frequent,Very Frequent
+BG-11695,Brooke Gillingham,Corporate,19,2011-05-11,2014-12-22,73.38888888888889,Frequent,Frequent
+BG-11740,Bruce Geld,Consumer,24,2011-03-23,2014-12-25,59.69565217391305,Frequent,Very Frequent
+BG-1695,Brooke Gillingham,Corporate,5,2011-04-30,2014-11-17,324.25,Regular,Occasional
+BG-1740,Bruce Geld,Consumer,4,2014-06-18,2014-12-15,60.0,Regular,Very Frequent
+BH-11710,Brosina Hoffman,Consumer,31,2011-01-06,2014-12-08,47.733333333333334,Frequent,Very Frequent
+BH-1710,Brosina Hoffman,Consumer,10,2011-12-30,2014-09-29,111.55555555555556,Frequent,Frequent
+BK-11260,Berenike Kampe,Consumer,27,2011-04-11,2014-12-05,51.30769230769231,Frequent,Very Frequent
+BK-1260,Berenike Kampe,Consumer,6,2011-10-11,2014-11-21,227.4,Regular,Regular
+BM-11140,Becky Martin,Consumer,29,2011-09-08,2014-12-23,42.92857142857143,Frequent,Very Frequent
+BM-1140,Becky Martin,Consumer,6,2011-06-02,2014-12-18,259.0,Regular,Occasional
+BM-11575,Brendan Murry,Corporate,25,2011-03-14,2014-11-27,56.416666666666664,Frequent,Very Frequent
+BM-11650,Brian Moss,Corporate,24,2011-07-09,2014-11-28,53.82608695652174,Frequent,Very Frequent
+BM-11785,Bryan Mills,Consumer,36,2011-03-10,2014-12-29,39.714285714285715,Frequent,Very Frequent
+BM-1575,Brendan Murry,Corporate,9,2011-01-22,2014-11-21,174.875,Regular,Regular
+BM-1650,Brian Moss,Corporate,8,2011-08-15,2013-09-06,107.57142857142857,Regular,Frequent
+BM-1785,Bryan Mills,Consumer,9,2011-04-15,2014-11-13,163.5,Regular,Regular
+BN-11470,Brad Norvell,Corporate,29,2011-09-12,2014-12-20,42.67857142857143,Frequent,Very Frequent
+BN-11515,Bradley Nguyen,Consumer,23,2011-03-17,2014-12-22,62.54545454545455,Frequent,Frequent
+BN-1470,Brad Norvell,Corporate,7,2011-11-22,2014-12-09,185.5,Regular,Regular
+BN-1515,Bradley Nguyen,Consumer,8,2011-09-12,2014-12-04,168.42857142857142,Regular,Regular
+BO-11350,Bill Overfelt,Corporate,20,2011-10-13,2014-09-11,56.0,Frequent,Very Frequent
+BO-11425,Bobby Odegard,Consumer,21,2011-02-26,2014-12-26,69.95,Frequent,Frequent
+BO-1350,Bill Overfelt,Corporate,6,2012-11-20,2014-12-10,150.0,Regular,Regular
+BO-1425,Bobby Odegard,Consumer,8,2011-12-28,2014-12-30,156.85714285714286,Regular,Regular
+BP-1050,Barry Pond,Corporate,9,2011-03-05,2014-12-20,173.25,Regular,Regular
+BP-1095,Bart Pistole,Corporate,6,2012-08-06,2014-12-20,173.2,Regular,Regular
+BP-11050,Barry Pond,Corporate,21,2011-05-12,2014-12-26,66.2,Frequent,Frequent
+BP-11095,Bart Pistole,Corporate,32,2011-01-14,2014-12-29,46.61290322580645,Frequent,Very Frequent
+BP-11155,Becky Pak,Consumer,24,2011-08-10,2014-11-29,52.47826086956522,Frequent,Very Frequent
+BP-11185,Ben Peterman,Corporate,28,2011-09-23,2014-12-30,44.22222222222222,Frequent,Very Frequent
+BP-11230,Benjamin Patterson,Consumer,23,2011-04-01,2014-11-22,60.5,Frequent,Frequent
+BP-11290,Beth Paige,Consumer,29,2011-06-06,2014-12-19,46.142857142857146,Frequent,Very Frequent
+BP-1155,Becky Pak,Consumer,6,2011-06-08,2014-04-14,208.2,Regular,Regular
+BP-1185,Ben Peterman,Corporate,10,2012-11-08,2014-12-27,86.55555555555556,Frequent,Frequent
+BP-1230,Benjamin Patterson,Consumer,8,2011-05-13,2014-10-09,177.85714285714286,Regular,Regular
+BP-1290,Beth Paige,Consumer,4,2011-01-18,2013-12-27,358.0,Regular,Occasional
+BS-11365,Bill Shonely,Corporate,26,2011-05-04,2014-12-31,53.48,Frequent,Very Frequent
+BS-11380,Bill Stewart,Corporate,23,2011-02-26,2014-12-03,62.54545454545455,Frequent,Frequent
+BS-11590,Brendan Sweed,Corporate,23,2011-01-15,2014-11-26,64.13636363636364,Frequent,Frequent
+BS-11665,Brian Stugart,Consumer,24,2011-06-23,2014-12-02,54.69565217391305,Frequent,Very Frequent
+BS-11755,Bruce Stewart,Consumer,29,2011-05-18,2014-12-30,47.214285714285715,Frequent,Very Frequent
+BS-11800,Bryan Spruell,Home Office,21,2011-10-08,2014-12-22,58.55,Frequent,Very Frequent
+BS-1365,Bill Shonely,Corporate,5,2012-08-06,2014-11-24,210.0,Regular,Regular
+BS-1380,Bill Stewart,Corporate,5,2012-07-10,2014-08-22,193.25,Regular,Regular
+BS-1590,Brendan Sweed,Corporate,5,2011-04-20,2014-05-08,278.5,Regular,Occasional
+BS-1665,Brian Stugart,Consumer,7,2011-05-14,2014-08-01,195.83333333333334,Regular,Regular
+BS-1755,Bruce Stewart,Consumer,5,2012-01-13,2014-03-11,197.0,Regular,Regular
+BS-1800,Bryan Spruell,Home Office,9,2011-03-01,2014-12-20,173.75,Regular,Regular
+BT-11305,Beth Thompson,Home Office,24,2011-01-04,2014-12-03,62.130434782608695,Frequent,Frequent
+BT-11395,Bill Tyler,Corporate,24,2011-03-10,2014-12-03,59.30434782608695,Frequent,Very Frequent
+BT-11440,Bobby Trafton,Consumer,21,2011-06-04,2014-11-10,62.75,Frequent,Frequent
+BT-11485,Brad Thomas,Home Office,29,2011-02-04,2014-12-01,49.857142857142854,Frequent,Very Frequent
+BT-11530,Bradley Talbott,Home Office,25,2011-05-21,2014-11-28,53.625,Frequent,Very Frequent
+BT-11680,Brian Thompson,Consumer,22,2011-03-16,2014-12-13,65.14285714285714,Frequent,Frequent
+BT-1305,Beth Thompson,Home Office,10,2011-10-05,2014-11-30,128.0,Frequent,Regular
+BT-1395,Bill Tyler,Corporate,4,2013-04-02,2014-11-28,201.66666666666666,Regular,Regular
+BT-1440,Bobby Trafton,Consumer,10,2011-04-04,2014-09-29,141.55555555555554,Frequent,Regular
+BT-1485,Brad Thomas,Home Office,9,2011-01-25,2014-09-25,167.375,Regular,Regular
+BT-1530,Bradley Talbott,Home Office,7,2011-01-26,2014-01-13,180.5,Regular,Regular
+BT-1680,Brian Thompson,Consumer,4,2011-12-22,2014-11-04,349.3333333333333,Regular,Occasional
+BV-11245,Benjamin Venier,Corporate,22,2011-06-02,2014-11-17,60.19047619047619,Frequent,Frequent
+BV-1245,Benjamin Venier,Corporate,3,2011-06-08,2014-08-25,587.0,Occasional,Occasional
+BW-1065,Barry Weirich,Consumer,5,2012-06-12,2014-12-09,227.5,Regular,Regular
+BW-11065,Barry Weirich,Consumer,18,2011-01-27,2014-11-11,81.41176470588235,Frequent,Frequent
+BW-1110,Bart Watters,Corporate,10,2011-03-07,2014-06-30,134.55555555555554,Frequent,Regular
+BW-11110,Bart Watters,Corporate,35,2011-02-16,2014-11-07,40.0,Frequent,Very Frequent
+BW-11200,Ben Wallace,Consumer,29,2011-01-13,2014-11-21,50.285714285714285,Frequent,Very Frequent
+BW-1200,Ben Wallace,Consumer,4,2011-03-03,2014-08-20,422.0,Regular,Occasional
+CA-11965,Carol Adams,Corporate,26,2011-01-27,2014-12-13,56.64,Frequent,Very Frequent
+CA-12055,Cathy Armstrong,Home Office,22,2011-03-21,2014-12-18,65.14285714285714,Frequent,Frequent
+CA-12265,Christina Anderson,Consumer,31,2011-01-26,2014-11-27,46.7,Frequent,Very Frequent
+CA-12310,Christine Abelman,Corporate,21,2011-04-26,2014-12-18,66.6,Frequent,Frequent
+CA-12775,Cynthia Arntzen,Consumer,26,2011-06-28,2014-09-29,47.56,Frequent,Very Frequent
+CA-1965,Carol Adams,Corporate,8,2012-03-27,2014-08-26,126.0,Regular,Regular
+CA-2055,Cathy Armstrong,Home Office,3,2012-04-16,2014-04-17,365.5,Occasional,Occasional
+CA-2265,Christina Anderson,Consumer,7,2011-09-19,2014-09-17,182.33333333333334,Regular,Regular
+CA-2310,Christine Abelman,Corporate,5,2011-03-23,2014-01-29,260.75,Regular,Occasional
+CA-2775,Cynthia Arntzen,Consumer,4,2011-06-07,2014-02-25,331.3333333333333,Regular,Occasional
+CB-12025,Cassandra Brandow,Consumer,25,2011-03-21,2014-12-22,57.166666666666664,Frequent,Very Frequent
+CB-12415,Christy Brittain,Consumer,23,2011-07-04,2014-12-05,56.81818181818182,Frequent,Very Frequent
+CB-12535,Claudia Bergmann,Corporate,27,2011-01-22,2014-11-19,53.73076923076923,Frequent,Very Frequent
+CB-2025,Cassandra Brandow,Consumer,5,2013-08-01,2014-12-09,123.75,Regular,Regular
+CB-2415,Christy Brittain,Consumer,4,2011-02-24,2013-08-02,296.6666666666667,Regular,Occasional
+CB-2535,Claudia Bergmann,Corporate,2,2014-01-13,2014-12-24,345.0,Occasional,Occasional
+CC-12100,Chad Cunningham,Home Office,25,2011-11-15,2014-11-10,45.458333333333336,Frequent,Very Frequent
+CC-12145,Charles Crestani,Consumer,24,2011-07-20,2014-10-10,51.21739130434783,Frequent,Very Frequent
+CC-12220,Chris Cortes,Consumer,32,2011-03-03,2014-12-11,44.483870967741936,Frequent,Very Frequent
+CC-12370,Christopher Conant,Consumer,30,2011-02-04,2014-11-18,47.689655172413794,Frequent,Very Frequent
+CC-12430,Chuck Clark,Home Office,29,2011-01-24,2014-12-31,51.32142857142857,Frequent,Very Frequent
+CC-12475,Cindy Chapman,Consumer,30,2011-05-16,2014-12-15,45.13793103448276,Frequent,Very Frequent
+CC-12550,Clay Cheatham,Consumer,25,2011-03-17,2014-12-04,56.583333333333336,Frequent,Very Frequent
+CC-12610,Corey Catlett,Corporate,29,2011-07-16,2014-12-15,44.57142857142857,Frequent,Very Frequent
+CC-12670,Craig Carreira,Consumer,28,2011-04-13,2014-12-15,49.7037037037037,Frequent,Very Frequent
+CC-12685,Craig Carroll,Consumer,20,2011-03-22,2014-11-07,69.78947368421052,Frequent,Frequent
+CC-2100,Chad Cunningham,Home Office,5,2012-12-08,2014-11-01,173.25,Regular,Regular
+CC-2145,Charles Crestani,Consumer,6,2011-06-17,2013-08-14,157.8,Regular,Regular
+CC-2220,Chris Cortes,Consumer,12,2011-06-24,2014-12-10,115.0,Frequent,Frequent
+CC-2370,Christopher Conant,Consumer,9,2011-03-03,2014-12-25,174.125,Regular,Regular
+CC-2430,Chuck Clark,Home Office,2,2012-08-31,2013-09-16,381.0,Occasional,Occasional
+CC-2475,Cindy Chapman,Consumer,7,2011-05-03,2014-11-06,213.83333333333334,Regular,Regular
+CC-2550,Clay Cheatham,Consumer,5,2011-06-03,2014-04-04,259.0,Regular,Occasional
+CC-2610,Corey Catlett,Corporate,3,2013-02-09,2014-01-21,173.0,Occasional,Regular
+CC-2670,Craig Carreira,Consumer,6,2011-08-02,2014-08-07,220.2,Regular,Regular
+CC-2685,Craig Carroll,Consumer,5,2011-12-21,2014-08-22,243.75,Regular,Occasional
+CD-11920,Carlos Daly,Consumer,27,2011-03-12,2014-12-29,53.38461538461539,Frequent,Very Frequent
+CD-11980,Carol Darley,Consumer,23,2011-03-22,2014-12-30,62.68181818181818,Frequent,Frequent
+CD-12280,Christina DeMoss,Consumer,24,2011-06-27,2014-11-20,54.0,Frequent,Very Frequent
+CD-12790,Cynthia Delaney,Home Office,25,2011-02-03,2014-10-16,56.291666666666664,Frequent,Very Frequent
+CD-1920,Carlos Daly,Consumer,4,2012-01-08,2014-02-20,258.0,Regular,Occasional
+CD-1980,Carol Darley,Consumer,7,2011-04-22,2014-12-25,223.83333333333334,Regular,Regular
+CD-2280,Christina DeMoss,Consumer,7,2012-09-18,2014-12-19,137.0,Regular,Regular
+CD-2790,Cynthia Delaney,Home Office,7,2011-11-01,2014-08-22,170.83333333333334,Regular,Regular
+CG-12040,Catherine Glotzbach,Home Office,19,2011-10-21,2014-12-10,63.666666666666664,Frequent,Frequent
+CG-12520,Claire Gute,Consumer,18,2011-07-06,2014-12-03,73.29411764705883,Frequent,Frequent
+CG-2040,Catherine Glotzbach,Home Office,5,2011-07-15,2013-12-18,221.75,Regular,Regular
+CG-2520,Claire Gute,Consumer,7,2013-01-08,2014-09-03,100.5,Regular,Frequent
+CH-12070,Cathy Hwang,Home Office,21,2011-04-12,2014-10-03,63.5,Frequent,Frequent
+CH-2070,Cathy Hwang,Home Office,8,2012-03-19,2014-02-28,101.57142857142857,Regular,Frequent
+CJ-11875,Carl Jackson,Corporate,23,2011-09-27,2014-12-18,53.54545454545455,Frequent,Very Frequent
+CJ-12010,Caroline Jumper,Consumer,26,2011-06-02,2014-11-28,51.0,Frequent,Very Frequent
+CJ-1875,Carl Jackson,Corporate,6,2011-09-12,2014-11-29,234.8,Regular,Regular
+CJ-2010,Caroline Jumper,Consumer,3,2011-11-15,2014-11-15,548.0,Occasional,Occasional
+CK-12205,Chloris Kastensmidt,Consumer,38,2011-03-11,2014-12-27,37.486486486486484,Frequent,Very Frequent
+CK-12325,Christine Kargatis,Home Office,27,2011-03-14,2014-10-31,51.03846153846154,Frequent,Very Frequent
+CK-12595,Clytie Kelty,Consumer,33,2011-07-29,2014-11-18,37.75,Frequent,Very Frequent
+CK-12760,Cyma Kinney,Corporate,26,2011-02-08,2014-11-04,54.6,Frequent,Very Frequent
+CK-2205,Chloris Kastensmidt,Consumer,5,2012-04-03,2014-10-13,230.75,Regular,Regular
+CK-2325,Christine Kargatis,Home Office,8,2011-09-28,2014-12-31,170.0,Regular,Regular
+CK-2595,Clytie Kelty,Consumer,3,2013-04-25,2014-05-30,200.0,Occasional,Regular
+CK-2760,Cyma Kinney,Corporate,12,2012-06-22,2014-11-24,80.45454545454545,Frequent,Frequent
+CL-11890,Carl Ludwig,Consumer,31,2011-01-22,2014-12-18,47.53333333333333,Frequent,Very Frequent
+CL-12565,Clay Ludtke,Consumer,30,2011-02-09,2014-12-26,48.827586206896555,Frequent,Very Frequent
+CL-12700,Craig Leslie,Home Office,31,2011-01-15,2014-12-23,47.93333333333333,Frequent,Very Frequent
+CL-1890,Carl Ludwig,Consumer,9,2011-04-04,2014-09-30,159.375,Regular,Regular
+CL-2565,Clay Ludtke,Consumer,6,2011-06-20,2014-11-19,249.6,Regular,Occasional
+CL-2700,Craig Leslie,Home Office,4,2013-06-13,2014-08-12,141.66666666666666,Regular,Regular
+CM-11815,Candace McMahon,Corporate,23,2011-03-14,2014-11-21,61.27272727272727,Frequent,Frequent
+CM-11830,Cari MacIntyre,Corporate,24,2011-07-08,2014-12-25,55.04347826086956,Frequent,Very Frequent
+CM-11935,Carlos Meador,Consumer,18,2011-08-25,2014-11-25,69.88235294117646,Frequent,Frequent
+CM-12115,Chad McGuire,Consumer,20,2011-02-10,2014-12-23,74.3157894736842,Frequent,Frequent
+CM-12160,Charles McCrossin,Consumer,26,2011-01-31,2014-12-05,56.16,Frequent,Very Frequent
+CM-12190,Charlotte Melton,Consumer,25,2011-06-06,2014-12-31,54.333333333333336,Frequent,Very Frequent
+CM-12235,Chris McAfee,Consumer,22,2011-01-03,2014-11-19,67.42857142857143,Frequent,Frequent
+CM-12385,Christopher Martinez,Consumer,25,2011-01-08,2014-11-24,59.0,Frequent,Very Frequent
+CM-12445,Chuck Magee,Consumer,25,2011-06-09,2014-12-16,53.583333333333336,Frequent,Very Frequent
+CM-12655,Corinna Mitchell,Home Office,18,2011-10-21,2014-12-04,67.05882352941177,Frequent,Frequent
+CM-12715,Craig Molinari,Corporate,19,2011-03-07,2014-11-20,75.22222222222223,Frequent,Frequent
+CM-1815,Candace McMahon,Corporate,5,2011-11-01,2014-10-31,273.75,Regular,Occasional
+CM-1830,Cari MacIntyre,Corporate,13,2011-08-15,2014-09-09,93.41666666666667,Frequent,Frequent
+CM-1935,Carlos Meador,Consumer,7,2011-02-23,2014-11-13,226.5,Regular,Regular
+CM-2115,Chad McGuire,Consumer,3,2014-02-24,2014-12-11,145.0,Occasional,Regular
+CM-2160,Charles McCrossin,Consumer,5,2011-08-17,2014-11-12,295.75,Regular,Occasional
+CM-2190,Charlotte Melton,Consumer,4,2012-11-05,2014-08-01,211.33333333333334,Regular,Regular
+CM-2235,Chris McAfee,Consumer,5,2012-06-27,2014-11-10,216.5,Regular,Regular
+CM-2385,Christopher Martinez,Consumer,4,2011-12-08,2013-06-05,181.66666666666666,Regular,Regular
+CM-2445,Chuck Magee,Consumer,4,2011-04-25,2014-01-17,332.6666666666667,Regular,Occasional
+CM-2655,Corinna Mitchell,Home Office,12,2011-08-06,2014-11-11,108.45454545454545,Frequent,Frequent
+CM-2715,Craig Molinari,Corporate,7,2011-05-12,2014-09-05,202.0,Regular,Regular
+CP-12085,Cathy Prescott,Corporate,23,2011-12-04,2014-10-23,47.90909090909091,Frequent,Very Frequent
+CP-12340,Christine Phan,Corporate,30,2011-01-24,2014-12-23,49.275862068965516,Frequent,Very Frequent
+CP-2085,Cathy Prescott,Corporate,10,2011-06-27,2014-08-11,126.77777777777777,Frequent,Regular
+CP-2340,Christine Phan,Corporate,4,2011-08-11,2013-09-24,258.3333333333333,Regular,Occasional
+CR-12580,Clay Rozendal,Home Office,20,2011-08-12,2014-12-09,63.94736842105263,Frequent,Frequent
+CR-12625,Corey Roper,Home Office,28,2011-03-08,2014-11-18,50.03703703703704,Frequent,Very Frequent
+CR-12730,Craig Reiter,Consumer,24,2011-08-20,2014-12-09,52.47826086956522,Frequent,Very Frequent
+CR-12820,Cyra Reiten,Home Office,24,2011-06-11,2014-11-01,53.869565217391305,Frequent,Very Frequent
+CR-2580,Clay Rozendal,Home Office,5,2013-10-10,2014-11-27,103.25,Regular,Frequent
+CR-2625,Corey Roper,Home Office,9,2011-01-23,2014-08-14,162.375,Regular,Regular
+CR-2730,Craig Reiter,Consumer,11,2011-07-15,2014-12-26,126.0,Frequent,Regular
+CR-2820,Cyra Reiten,Home Office,8,2011-12-15,2014-11-06,151.0,Regular,Regular
+CS-11845,Cari Sayre,Corporate,26,2011-01-13,2014-12-16,57.32,Frequent,Very Frequent
+CS-11860,Cari Schnelling,Consumer,21,2011-03-03,2014-10-15,66.1,Frequent,Frequent
+CS-11950,Carlos Soltero,Consumer,31,2011-02-24,2014-12-06,46.03333333333333,Frequent,Very Frequent
+CS-12130,Chad Sievert,Consumer,22,2011-03-18,2014-12-20,65.38095238095238,Frequent,Frequent
+CS-12175,Charles Sheldon,Corporate,29,2011-04-29,2014-11-01,45.785714285714285,Frequent,Very Frequent
+CS-12250,Chris Selesnick,Corporate,30,2011-01-14,2014-12-05,49.0,Frequent,Very Frequent
+CS-12355,Christine Sundaresam,Consumer,31,2011-08-15,2014-12-25,40.93333333333333,Frequent,Very Frequent
+CS-12400,Christopher Schild,Home Office,23,2011-06-24,2014-12-30,58.40909090909091,Frequent,Very Frequent
+CS-12460,Chuck Sachs,Consumer,23,2011-05-08,2014-12-25,60.31818181818182,Frequent,Frequent
+CS-12490,Cindy Schnelling,Corporate,30,2011-04-09,2014-12-29,46.89655172413793,Frequent,Very Frequent
+CS-12505,Cindy Stewart,Consumer,16,2011-03-26,2014-12-04,89.93333333333334,Frequent,Frequent
+CS-1845,Cari Sayre,Corporate,8,2011-11-23,2014-12-07,158.57142857142858,Regular,Regular
+CS-1860,Cari Schnelling,Consumer,9,2011-12-16,2014-11-11,132.625,Regular,Regular
+CS-1950,Carlos Soltero,Consumer,5,2011-05-21,2014-08-18,296.25,Regular,Occasional
+CS-2130,Chad Sievert,Consumer,4,2011-09-28,2014-03-01,295.0,Regular,Occasional
+CS-2175,Charles Sheldon,Corporate,5,2011-01-18,2014-11-04,346.5,Regular,Occasional
+CS-2250,Chris Selesnick,Corporate,4,2011-09-29,2014-12-29,395.6666666666667,Regular,Occasional
+CS-2355,Christine Sundaresam,Consumer,9,2011-04-02,2014-11-06,164.25,Regular,Regular
+CS-2400,Christopher Schild,Home Office,5,2012-09-25,2014-12-20,204.0,Regular,Regular
+CS-2460,Chuck Sachs,Consumer,8,2011-01-11,2014-06-12,178.28571428571428,Regular,Regular
+CS-2490,Cindy Schnelling,Corporate,3,2012-01-22,2014-07-15,452.5,Occasional,Occasional
+CS-2505,Cindy Stewart,Consumer,7,2011-04-22,2014-11-11,216.5,Regular,Regular
+CT-11995,Carol Triggs,Consumer,27,2011-04-29,2014-12-03,50.53846153846154,Frequent,Very Frequent
+CT-1995,Carol Triggs,Consumer,2,2011-10-27,2012-11-08,378.0,Occasional,Occasional
+CV-12295,Christina VanderZanden,Consumer,20,2011-03-28,2014-11-22,70.26315789473684,Frequent,Frequent
+CV-12805,Cynthia Voltz,Corporate,20,2011-06-22,2014-12-27,67.57894736842105,Frequent,Frequent
+CV-2295,Christina VanderZanden,Consumer,9,2011-08-08,2014-10-07,144.5,Regular,Regular
+CV-2805,Cynthia Voltz,Corporate,7,2011-04-27,2014-04-18,181.16666666666666,Regular,Regular
+CW-11905,Carl Weiss,Home Office,25,2011-06-09,2014-12-23,53.875,Frequent,Very Frequent
+CW-1905,Carl Weiss,Home Office,4,2011-08-09,2013-12-12,285.3333333333333,Regular,Occasional
+CY-12745,Craig Yedwab,Corporate,31,2011-11-24,2014-11-01,35.766666666666666,Frequent,Very Frequent
+CY-2745,Craig Yedwab,Corporate,4,2011-05-06,2013-08-26,281.0,Regular,Occasional
+Co-12640,Corey-Lock,Consumer,25,2011-04-14,2014-12-27,56.375,Frequent,Very Frequent
+Co-2640,Corey-Lock,Consumer,5,2011-05-25,2014-01-03,238.5,Regular,Regular
+DA-13450,Dianna Arnett,Home Office,25,2011-04-25,2014-12-18,55.541666666666664,Frequent,Very Frequent
+DA-3450,Dianna Arnett,Home Office,4,2011-04-04,2014-12-17,451.0,Regular,Occasional
+DB-12910,Daniel Byrd,Home Office,27,2011-07-18,2014-12-29,48.46153846153846,Frequent,Very Frequent
+DB-12970,Darren Budd,Corporate,11,2011-03-14,2014-05-28,117.1,Frequent,Frequent
+DB-13060,Dave Brooks,Consumer,26,2011-03-01,2014-12-15,55.4,Frequent,Very Frequent
+DB-13120,David Bremer,Corporate,16,2011-12-14,2014-12-26,73.86666666666666,Frequent,Frequent
+DB-13210,Dean Braden,Consumer,27,2011-06-06,2014-12-24,49.88461538461539,Frequent,Very Frequent
+DB-13270,Deborah Brumfield,Home Office,25,2011-02-05,2014-12-22,59.0,Frequent,Very Frequent
+DB-13360,Dennis Bolton,Home Office,28,2011-01-27,2014-11-14,51.370370370370374,Frequent,Very Frequent
+DB-13405,Denny Blanton,Consumer,26,2011-05-22,2014-12-03,51.64,Frequent,Very Frequent
+DB-13555,Dorothy Badders,Corporate,22,2011-04-21,2014-11-25,62.57142857142857,Frequent,Frequent
+DB-13615,Doug Bickford,Consumer,28,2011-07-18,2014-12-04,45.74074074074074,Frequent,Very Frequent
+DB-13660,Duane Benoit,Consumer,20,2011-02-07,2014-12-19,74.26315789473684,Frequent,Frequent
+DB-2910,Daniel Byrd,Home Office,8,2011-04-07,2014-11-07,187.14285714285714,Regular,Regular
+DB-2970,Darren Budd,Corporate,4,2012-12-31,2014-11-04,224.33333333333334,Regular,Regular
+DB-3060,Dave Brooks,Consumer,8,2011-12-28,2014-12-23,155.85714285714286,Regular,Regular
+DB-3120,David Bremer,Corporate,4,2011-09-30,2014-01-07,276.6666666666667,Regular,Occasional
+DB-3210,Dean Braden,Consumer,7,2011-02-03,2013-05-28,140.83333333333334,Regular,Regular
+DB-3270,Deborah Brumfield,Home Office,2,2013-07-18,2014-11-13,483.0,Occasional,Occasional
+DB-3360,Dennis Bolton,Home Office,2,2011-09-08,2013-10-23,776.0,Occasional,Occasional
+DB-3405,Denny Blanton,Consumer,2,2012-04-07,2013-06-22,441.0,Occasional,Occasional
+DB-3555,Dorothy Badders,Corporate,3,2012-08-08,2014-12-26,435.0,Occasional,Occasional
+DB-3615,Doug Bickford,Consumer,4,2012-04-09,2014-09-15,296.3333333333333,Regular,Occasional
+DB-3660,Duane Benoit,Consumer,3,2012-08-17,2014-05-08,314.5,Occasional,Occasional
+DC-12850,Dan Campbell,Consumer,29,2011-07-05,2014-11-24,44.214285714285715,Frequent,Very Frequent
+DC-13285,Debra Catini,Consumer,23,2011-04-28,2014-12-13,60.22727272727273,Frequent,Frequent
+DC-2850,Dan Campbell,Consumer,9,2011-08-16,2014-11-27,149.875,Regular,Regular
+DC-3285,Debra Catini,Consumer,4,2012-08-20,2013-12-04,157.0,Regular,Regular
+DD-13570,Dorothy Dickinson,Consumer,24,2011-01-03,2014-11-20,61.608695652173914,Frequent,Frequent
+DD-3570,Dorothy Dickinson,Consumer,8,2012-12-20,2014-10-29,96.85714285714286,Regular,Frequent
+DE-13255,Deanra Eno,Home Office,22,2011-08-22,2014-12-12,57.523809523809526,Frequent,Very Frequent
+DE-3255,Deanra Eno,Home Office,8,2011-06-23,2014-11-13,177.0,Regular,Regular
+DF-13135,David Flashing,Consumer,18,2011-01-11,2014-12-22,84.76470588235294,Frequent,Frequent
+DF-3135,David Flashing,Consumer,4,2011-06-18,2014-11-18,416.3333333333333,Regular,Occasional
+DG-13300,Deirdre Greer,Corporate,28,2011-07-09,2014-12-01,45.96296296296296,Frequent,Very Frequent
+DG-3300,Deirdre Greer,Corporate,6,2012-05-22,2014-12-17,187.8,Regular,Regular
+DH-13075,Dave Hallsten,Corporate,25,2011-02-01,2014-10-17,56.416666666666664,Frequent,Very Frequent
+DH-13675,Duane Huffman,Home Office,17,2011-08-12,2014-12-10,76.0,Frequent,Frequent
+DH-3075,Dave Hallsten,Corporate,10,2011-08-01,2014-07-25,121.0,Frequent,Regular
+DH-3675,Duane Huffman,Home Office,12,2011-04-13,2014-12-11,121.63636363636364,Frequent,Regular
+DJ-13420,Denny Joy,Corporate,28,2011-03-21,2014-12-09,50.333333333333336,Frequent,Very Frequent
+DJ-13510,Don Jones,Corporate,31,2011-01-15,2014-12-25,48.0,Frequent,Very Frequent
+DJ-13630,Doug Jacobs,Consumer,27,2011-09-15,2014-12-19,45.80769230769231,Frequent,Very Frequent
+DJ-3420,Denny Joy,Corporate,4,2012-05-25,2014-12-30,316.3333333333333,Regular,Occasional
+DJ-3510,Don Jones,Corporate,7,2012-09-07,2014-12-25,139.83333333333334,Regular,Regular
+DJ-3630,Doug Jacobs,Consumer,6,2012-03-02,2014-11-27,200.0,Regular,Regular
+DK-12835,Damala Kotsonis,Corporate,32,2011-01-31,2014-12-10,45.45161290322581,Frequent,Very Frequent
+DK-12895,Dana Kaydos,Consumer,22,2011-05-17,2014-11-16,60.904761904761905,Frequent,Frequent
+DK-12985,Darren Koutras,Consumer,35,2011-01-20,2014-12-30,42.35294117647059,Frequent,Very Frequent
+DK-13090,Dave Kipp,Consumer,36,2011-03-15,2014-12-23,39.4,Frequent,Very Frequent
+DK-13150,David Kendrick,Corporate,22,2011-02-01,2014-12-21,67.57142857142857,Frequent,Frequent
+DK-13225,Dean Katz,Corporate,29,2011-03-14,2014-12-30,49.535714285714285,Frequent,Very Frequent
+DK-13375,Dennis Kane,Consumer,26,2011-09-07,2014-12-27,48.28,Frequent,Very Frequent
+DK-2835,Damala Kotsonis,Corporate,11,2011-02-24,2014-12-10,138.5,Frequent,Regular
+DK-2895,Dana Kaydos,Consumer,6,2012-11-03,2014-08-07,128.4,Regular,Regular
+DK-2985,Darren Koutras,Consumer,1,2011-09-12,2011-09-12,,Occasional,Single Purchase
+DK-3090,Dave Kipp,Consumer,3,2014-07-17,2014-10-24,49.5,Occasional,Very Frequent
+DK-3150,David Kendrick,Corporate,14,2011-02-01,2014-11-04,105.53846153846153,Frequent,Frequent
+DK-3225,Dean Katz,Corporate,8,2012-11-29,2014-10-27,99.57142857142857,Regular,Frequent
+DK-3375,Dennis Kane,Consumer,10,2011-02-27,2014-09-05,142.88888888888889,Frequent,Regular
+DL-12865,Dan Lawera,Consumer,34,2011-01-10,2014-11-04,42.24242424242424,Frequent,Very Frequent
+DL-12925,Daniel Lacy,Consumer,21,2011-02-18,2014-11-04,67.75,Frequent,Frequent
+DL-13315,Delfina Latchford,Consumer,27,2011-01-17,2014-12-13,54.84615384615385,Frequent,Very Frequent
+DL-13330,Denise Leinenbach,Consumer,34,2011-03-14,2014-12-19,41.696969696969695,Frequent,Very Frequent
+DL-13495,Dionis Lloyd,Corporate,27,2011-07-30,2014-12-09,47.23076923076923,Frequent,Very Frequent
+DL-2865,Dan Lawera,Consumer,7,2011-08-30,2014-06-12,169.5,Regular,Regular
+DL-2925,Daniel Lacy,Consumer,7,2012-01-26,2014-11-24,172.16666666666666,Regular,Regular
+DL-3315,Delfina Latchford,Consumer,6,2012-01-23,2014-11-14,205.2,Regular,Regular
+DL-3330,Denise Leinenbach,Consumer,3,2012-05-23,2013-01-25,123.5,Occasional,Regular
+DL-3495,Dionis Lloyd,Corporate,5,2011-06-29,2014-03-24,249.75,Regular,Occasional
+DM-12955,Dario Medina,Corporate,32,2011-07-11,2014-11-21,39.645161290322584,Frequent,Very Frequent
+DM-13015,Darrin Martin,Consumer,30,2011-03-04,2014-12-26,48.03448275862069,Frequent,Very Frequent
+DM-13345,Denise Monton,Corporate,27,2011-08-24,2014-12-29,47.03846153846154,Frequent,Very Frequent
+DM-13525,Don Miller,Corporate,19,2011-07-05,2014-11-26,68.88888888888889,Frequent,Frequent
+DM-2955,Dario Medina,Corporate,9,2011-10-25,2014-12-19,143.875,Regular,Regular
+DM-3015,Darrin Martin,Consumer,6,2013-12-31,2014-12-29,72.6,Regular,Frequent
+DM-3345,Denise Monton,Corporate,6,2011-10-07,2014-08-08,207.2,Regular,Regular
+DM-3525,Don Miller,Corporate,6,2011-11-07,2014-02-13,165.8,Regular,Regular
+DN-13690,Duane Noonan,Consumer,24,2011-02-02,2014-12-12,61.26086956521739,Frequent,Frequent
+DN-3690,Duane Noonan,Consumer,5,2012-06-04,2014-12-19,232.0,Regular,Regular
+DO-13435,Denny Ordway,Consumer,32,2011-07-26,2014-10-28,38.38709677419355,Frequent,Very Frequent
+DO-13645,Doug O'Connell,Consumer,25,2011-05-24,2014-12-05,53.791666666666664,Frequent,Very Frequent
+DO-3435,Denny Ordway,Consumer,10,2011-06-23,2014-11-25,139.0,Frequent,Regular
+DO-3645,Doug O'Connell,Consumer,5,2014-01-01,2014-11-20,80.75,Regular,Frequent
+DP-13000,Darren Powers,Consumer,31,2011-01-04,2014-10-31,46.53333333333333,Frequent,Very Frequent
+DP-13105,Dave Poirier,Corporate,25,2011-01-07,2014-12-25,60.333333333333336,Frequent,Frequent
+DP-13165,David Philippe,Consumer,25,2011-03-03,2014-12-24,58.0,Frequent,Very Frequent
+DP-13390,Dennis Pardue,Home Office,27,2011-01-03,2014-12-31,56.07692307692308,Frequent,Very Frequent
+DP-3000,Darren Powers,Consumer,10,2011-08-22,2014-12-17,134.77777777777777,Frequent,Regular
+DP-3105,Dave Poirier,Corporate,6,2011-08-05,2014-10-28,236.0,Regular,Regular
+DP-3165,David Philippe,Consumer,6,2011-01-30,2014-12-24,284.8,Regular,Occasional
+DP-3390,Dennis Pardue,Home Office,6,2011-06-15,2014-12-19,256.6,Regular,Occasional
+DR-12880,Dan Reichenbach,Corporate,32,2011-04-18,2014-12-28,43.54838709677419,Frequent,Very Frequent
+DR-12940,Daniel Raglin,Home Office,33,2011-02-09,2014-12-04,43.5625,Frequent,Very Frequent
+DR-2880,Dan Reichenbach,Corporate,8,2012-06-07,2014-12-27,133.28571428571428,Regular,Regular
+DR-2940,Daniel Raglin,Home Office,8,2011-04-19,2014-11-22,187.57142857142858,Regular,Regular
+DS-13030,Darrin Sayre,Home Office,26,2011-04-19,2014-09-29,50.36,Frequent,Very Frequent
+DS-13180,David Smith,Corporate,31,2011-04-25,2014-12-17,44.4,Frequent,Very Frequent
+DS-3030,Darrin Sayre,Home Office,6,2011-08-18,2014-11-13,236.6,Regular,Regular
+DS-3180,David Smith,Corporate,2,2014-02-11,2014-10-21,252.0,Occasional,Occasional
+DV-13045,Darrin Van Huff,Corporate,24,2011-08-17,2014-12-12,52.73913043478261,Frequent,Very Frequent
+DV-13465,Dianna Vittorini,Consumer,20,2011-01-11,2014-12-02,74.78947368421052,Frequent,Frequent
+DV-3045,Darrin Van Huff,Corporate,13,2011-01-21,2014-11-28,117.25,Frequent,Frequent
+DV-3465,Dianna Vittorini,Consumer,5,2012-06-06,2014-12-18,231.25,Regular,Regular
+DW-13195,David Wiener,Corporate,26,2011-01-19,2014-12-25,57.44,Frequent,Very Frequent
+DW-13480,Dianna Wilson,Home Office,23,2011-04-02,2014-10-27,59.27272727272727,Frequent,Very Frequent
+DW-13540,Don Weiss,Consumer,20,2011-03-28,2014-12-19,71.6842105263158,Frequent,Frequent
+DW-13585,Dorothy Wardle,Corporate,37,2011-06-02,2014-12-26,36.19444444444444,Frequent,Very Frequent
+DW-3195,David Wiener,Corporate,4,2011-08-24,2012-02-02,54.0,Regular,Very Frequent
+DW-3480,Dianna Wilson,Home Office,12,2011-04-16,2014-11-06,118.18181818181819,Frequent,Frequent
+DW-3540,Don Weiss,Consumer,4,2011-09-23,2014-11-07,380.3333333333333,Regular,Occasional
+DW-3585,Dorothy Wardle,Corporate,4,2014-01-08,2014-12-03,109.66666666666667,Regular,Frequent
+Dl-13600,Dorris liebe,Corporate,20,2011-03-16,2014-12-26,72.6842105263158,Frequent,Frequent
+Dl-3600,Dorris liebe,Corporate,10,2011-11-17,2014-09-11,114.33333333333333,Frequent,Frequent
+Dp-13240,Dean percer,Home Office,28,2011-05-26,2014-12-13,48.03703703703704,Frequent,Very Frequent
+Dp-3240,Dean percer,Home Office,7,2011-10-19,2014-12-06,190.66666666666666,Regular,Regular
+EA-14035,Erin Ashbrook,Corporate,31,2011-02-21,2014-09-29,43.86666666666667,Frequent,Very Frequent
+EA-4035,Erin Ashbrook,Corporate,3,2013-01-23,2014-07-19,271.0,Occasional,Occasional
+EB-13705,Ed Braxton,Corporate,30,2011-01-09,2014-11-13,48.41379310344828,Frequent,Very Frequent
+EB-13750,Edward Becker,Corporate,20,2011-02-08,2014-11-29,73.15789473684211,Frequent,Frequent
+EB-13840,Ellis Ballard,Corporate,25,2011-02-02,2014-12-29,59.416666666666664,Frequent,Very Frequent
+EB-13870,Emily Burns,Consumer,19,2011-04-02,2014-12-16,75.22222222222223,Frequent,Frequent
+EB-13930,Eric Barreto,Consumer,18,2011-02-03,2014-12-12,82.82352941176471,Frequent,Frequent
+EB-13975,Erica Bern,Corporate,32,2011-06-07,2014-12-31,42.03225806451613,Frequent,Very Frequent
+EB-14110,Eugene Barchas,Consumer,24,2011-03-14,2014-11-26,58.82608695652174,Frequent,Very Frequent
+EB-14170,Evan Bailliet,Consumer,23,2011-07-21,2014-12-12,56.36363636363637,Frequent,Very Frequent
+EB-3705,Ed Braxton,Corporate,3,2011-05-18,2013-11-28,462.5,Occasional,Occasional
+EB-3750,Edward Becker,Corporate,6,2011-10-25,2014-06-30,195.8,Regular,Regular
+EB-3840,Ellis Ballard,Corporate,6,2011-07-21,2014-11-18,243.2,Regular,Occasional
+EB-3870,Emily Burns,Consumer,5,2011-09-06,2013-08-21,178.75,Regular,Regular
+EB-3930,Eric Barreto,Consumer,9,2011-06-03,2014-12-24,162.5,Regular,Regular
+EB-3975,Erica Bern,Corporate,9,2011-06-23,2014-11-26,156.5,Regular,Regular
+EB-4110,Eugene Barchas,Consumer,10,2012-09-18,2014-12-11,90.44444444444444,Frequent,Frequent
+EB-4170,Evan Bailliet,Consumer,6,2011-04-20,2014-11-07,259.4,Regular,Occasional
+EC-14050,Erin Creighton,Consumer,19,2011-04-11,2014-11-08,72.61111111111111,Frequent,Frequent
+EC-4050,Erin Creighton,Consumer,7,2012-01-03,2014-07-22,155.16666666666666,Regular,Regular
+ED-13885,Emily Ducich,Home Office,31,2011-02-17,2014-12-16,46.6,Frequent,Very Frequent
+ED-3885,Emily Ducich,Home Office,8,2011-06-17,2014-11-05,176.71428571428572,Regular,Regular
+EG-13900,Emily Grady,Consumer,21,2011-02-25,2014-12-09,69.15,Frequent,Frequent
+EG-3900,Emily Grady,Consumer,11,2011-10-11,2014-11-10,112.6,Frequent,Frequent
+EH-13765,Edward Hooks,Corporate,29,2011-01-17,2014-12-29,51.5,Frequent,Very Frequent
+EH-13945,Eric Hoffmann,Consumer,27,2011-04-29,2014-11-04,49.42307692307692,Frequent,Very Frequent
+EH-13990,Erica Hackney,Consumer,26,2011-01-16,2014-11-17,56.04,Frequent,Very Frequent
+EH-14005,Erica Hernandez,Home Office,28,2011-02-09,2014-12-29,52.55555555555556,Frequent,Very Frequent
+EH-14125,Eugene Hildebrand,Home Office,31,2011-05-13,2014-09-20,40.86666666666667,Frequent,Very Frequent
+EH-14185,Evan Henry,Consumer,29,2011-02-02,2014-10-25,48.607142857142854,Frequent,Very Frequent
+EH-3765,Edward Hooks,Corporate,9,2011-03-01,2014-08-25,159.125,Regular,Regular
+EH-3945,Eric Hoffmann,Consumer,9,2011-04-21,2014-09-11,154.875,Regular,Regular
+EH-3990,Erica Hackney,Consumer,6,2011-05-03,2014-11-28,261.0,Regular,Occasional
+EH-4005,Erica Hernandez,Home Office,7,2011-04-18,2014-06-18,192.83333333333334,Regular,Regular
+EH-4125,Eugene Hildebrand,Home Office,13,2011-09-02,2014-12-09,99.5,Frequent,Frequent
+EH-4185,Evan Henry,Consumer,8,2012-05-18,2014-09-01,119.42857142857143,Regular,Frequent
+EJ-13720,Ed Jacobs,Consumer,22,2011-01-28,2014-11-12,65.9047619047619,Frequent,Frequent
+EJ-14155,Eva Jacobs,Consumer,23,2011-03-03,2014-12-04,62.36363636363637,Frequent,Frequent
+EJ-3720,Ed Jacobs,Consumer,8,2012-06-23,2014-07-28,109.28571428571429,Regular,Frequent
+EJ-4155,Eva Jacobs,Consumer,5,2011-06-08,2014-12-09,320.0,Regular,Occasional
+EK-13795,Eileen Kiefer,Home Office,17,2011-03-18,2014-11-17,83.75,Frequent,Frequent
+EK-3795,Eileen Kiefer,Home Office,6,2012-11-15,2014-06-02,112.8,Regular,Frequent
+EL-13735,Ed Ludwig,Home Office,23,2011-03-01,2014-11-08,61.27272727272727,Frequent,Frequent
+EL-3735,Ed Ludwig,Home Office,11,2011-10-07,2014-12-05,115.5,Frequent,Frequent
+EM-13810,Eleni McCrary,Corporate,23,2011-06-08,2014-10-14,55.63636363636363,Frequent,Very Frequent
+EM-13825,Elizabeth Moffitt,Corporate,26,2011-08-12,2014-11-06,47.28,Frequent,Very Frequent
+EM-13960,Eric Murdock,Consumer,37,2011-01-11,2014-12-29,40.22222222222222,Frequent,Very Frequent
+EM-14065,Erin Mull,Consumer,17,2011-07-22,2014-12-15,77.625,Frequent,Frequent
+EM-14095,Eudokia Martin,Corporate,17,2011-04-29,2014-12-23,83.375,Frequent,Frequent
+EM-14140,Eugene Moren,Home Office,30,2011-01-01,2014-12-07,49.51724137931034,Frequent,Very Frequent
+EM-14200,Evan Minnotte,Home Office,23,2011-05-04,2014-11-20,58.90909090909091,Frequent,Very Frequent
+EM-3810,Eleni McCrary,Corporate,6,2012-08-28,2014-11-03,159.4,Regular,Regular
+EM-3825,Elizabeth Moffitt,Corporate,6,2011-08-10,2013-09-05,151.4,Regular,Regular
+EM-3960,Eric Murdock,Consumer,8,2011-02-12,2014-06-20,174.85714285714286,Regular,Regular
+EM-4065,Erin Mull,Consumer,9,2011-08-11,2014-11-09,148.25,Regular,Regular
+EM-4095,Eudokia Martin,Corporate,9,2011-08-25,2014-08-22,136.625,Regular,Regular
+EM-4140,Eugene Moren,Home Office,6,2012-01-11,2014-09-29,198.4,Regular,Regular
+EM-4200,Evan Minnotte,Home Office,4,2013-03-14,2014-08-02,168.66666666666666,Regular,Regular
+EN-13780,Edward Nazzal,Consumer,20,2011-03-18,2014-12-17,72.10526315789474,Frequent,Frequent
+EN-3780,Edward Nazzal,Consumer,8,2012-01-20,2014-06-09,124.42857142857143,Regular,Regular
+EP-13915,Emily Phan,Consumer,33,2011-05-21,2014-12-19,40.875,Frequent,Very Frequent
+EP-3915,Emily Phan,Consumer,3,2011-06-27,2014-10-17,604.0,Occasional,Occasional
+ER-13855,Elpida Rittenbach,Corporate,19,2011-06-09,2014-10-23,68.44444444444444,Frequent,Frequent
+ER-3855,Elpida Rittenbach,Corporate,7,2011-01-10,2014-11-08,233.0,Regular,Regular
+ES-14020,Erica Smith,Consumer,32,2011-05-19,2014-12-31,42.645161290322584,Frequent,Very Frequent
+ES-14080,Erin Smith,Corporate,24,2011-02-02,2014-12-03,60.869565217391305,Frequent,Frequent
+ES-4020,Erica Smith,Consumer,7,2011-08-27,2014-12-03,199.0,Regular,Regular
+ES-4080,Erin Smith,Corporate,9,2011-05-04,2014-08-08,149.0,Regular,Regular
+FA-14230,Frank Atkinson,Corporate,29,2011-05-25,2014-12-09,46.214285714285715,Frequent,Very Frequent
+FA-4230,Frank Atkinson,Corporate,6,2012-08-27,2014-06-30,134.4,Regular,Regular
+FC-14245,Frank Carlisle,Home Office,23,2011-08-15,2014-11-19,54.18181818181818,Frequent,Very Frequent
+FC-14335,Fred Chung,Corporate,23,2011-03-15,2014-09-15,58.18181818181818,Frequent,Very Frequent
+FC-4245,Frank Carlisle,Home Office,6,2011-04-20,2013-08-27,172.0,Regular,Regular
+FC-4335,Fred Chung,Corporate,4,2011-08-17,2014-09-12,374.0,Regular,Occasional
+FG-14260,Frank Gastineau,Home Office,18,2011-05-21,2014-11-27,75.6470588235294,Frequent,Frequent
+FG-4260,Frank Gastineau,Home Office,9,2011-09-26,2014-09-12,135.25,Regular,Regular
+FH-14275,Frank Hawley,Corporate,23,2011-03-02,2014-12-27,63.45454545454545,Frequent,Frequent
+FH-14350,Fred Harton,Consumer,20,2011-09-16,2014-12-30,63.21052631578947,Frequent,Frequent
+FH-14365,Fred Hopkins,Corporate,30,2011-05-30,2014-12-30,45.172413793103445,Frequent,Very Frequent
+FH-4275,Frank Hawley,Corporate,5,2012-05-24,2014-08-19,204.25,Regular,Regular
+FH-4350,Fred Harton,Consumer,3,2011-11-02,2014-12-17,570.5,Occasional,Occasional
+FH-4365,Fred Hopkins,Corporate,9,2011-07-25,2014-07-18,136.125,Regular,Regular
+FM-14215,Filia McAdams,Corporate,31,2011-01-25,2014-12-24,47.63333333333333,Frequent,Very Frequent
+FM-14290,Frank Merwin,Home Office,30,2011-08-26,2014-11-25,40.93103448275862,Frequent,Very Frequent
+FM-14380,Fred McMath,Consumer,21,2011-02-25,2014-08-08,63.0,Frequent,Frequent
+FM-4215,Filia McAdams,Corporate,6,2012-08-09,2014-09-26,155.6,Regular,Regular
+FM-4290,Frank Merwin,Home Office,8,2012-01-20,2014-12-29,153.42857142857142,Regular,Regular
+FM-4380,Fred McMath,Consumer,6,2013-03-21,2014-12-30,129.8,Regular,Regular
+FO-14305,Frank Olsen,Consumer,37,2011-01-25,2014-12-09,39.27777777777778,Frequent,Very Frequent
+FO-4305,Frank Olsen,Consumer,10,2011-11-29,2014-11-10,119.66666666666667,Frequent,Frequent
+FP-14320,Frank Preis,Consumer,29,2011-06-29,2014-12-08,44.92857142857143,Frequent,Very Frequent
+FP-4320,Frank Preis,Consumer,5,2013-02-06,2014-12-04,166.5,Regular,Regular
+FW-14395,Fred Wasserman,Corporate,26,2011-04-25,2014-10-29,51.32,Frequent,Very Frequent
+FW-4395,Fred Wasserman,Corporate,8,2011-06-03,2014-12-31,186.71428571428572,Regular,Regular
+GA-14515,George Ashbrook,Consumer,24,2011-05-18,2014-12-09,56.56521739130435,Frequent,Very Frequent
+GA-14725,Guy Armstrong,Consumer,24,2011-02-12,2014-12-29,61.56521739130435,Frequent,Frequent
+GA-4515,George Ashbrook,Consumer,7,2011-05-02,2014-11-26,217.33333333333334,Regular,Regular
+GA-4725,Guy Armstrong,Consumer,4,2013-01-15,2014-10-22,215.0,Regular,Regular
+GB-14530,George Bell,Corporate,25,2011-02-07,2014-11-28,57.916666666666664,Frequent,Very Frequent
+GB-14575,Giulietta Baptist,Consumer,24,2011-12-08,2014-12-18,48.08695652173913,Frequent,Very Frequent
+GB-4530,George Bell,Corporate,5,2011-09-13,2014-09-09,273.0,Regular,Occasional
+GB-4575,Giulietta Baptist,Consumer,6,2012-02-10,2014-06-05,169.2,Regular,Regular
+GD-14590,Giulietta Dortch,Corporate,29,2011-02-02,2014-12-26,50.82142857142857,Frequent,Very Frequent
+GD-4590,Giulietta Dortch,Corporate,4,2013-08-19,2014-01-13,49.0,Regular,Very Frequent
+GG-14650,Greg Guthrie,Corporate,28,2011-01-10,2014-11-28,52.51851851851852,Frequent,Very Frequent
+GG-4650,Greg Guthrie,Corporate,5,2014-02-22,2014-09-19,52.25,Regular,Very Frequent
+GH-14410,Gary Hansen,Home Office,36,2011-04-22,2014-12-11,37.97142857142857,Frequent,Very Frequent
+GH-14425,Gary Hwang,Consumer,31,2011-04-28,2014-12-13,44.166666666666664,Frequent,Very Frequent
+GH-14485,Gene Hale,Corporate,21,2011-02-01,2014-11-10,68.9,Frequent,Frequent
+GH-14665,Greg Hansen,Consumer,29,2011-06-14,2014-12-29,46.214285714285715,Frequent,Very Frequent
+GH-4410,Gary Hansen,Home Office,9,2011-12-13,2014-03-09,102.125,Regular,Frequent
+GH-4425,Gary Hwang,Consumer,10,2011-01-25,2014-12-10,157.22222222222223,Frequent,Regular
+GH-4485,Gene Hale,Corporate,4,2012-11-29,2014-10-07,225.66666666666666,Regular,Regular
+GH-4665,Greg Hansen,Consumer,9,2011-01-24,2014-12-30,179.5,Regular,Regular
+GK-14620,Grace Kelly,Corporate,24,2011-06-04,2014-12-19,56.26086956521739,Frequent,Very Frequent
+GK-4620,Grace Kelly,Corporate,4,2011-01-06,2014-09-22,451.6666666666667,Regular,Occasional
+GM-14440,Gary McGarr,Consumer,26,2011-03-21,2014-12-12,54.48,Frequent,Very Frequent
+GM-14455,Gary Mitchum,Home Office,17,2011-04-11,2014-12-15,84.0,Frequent,Frequent
+GM-14500,Gene McClure,Consumer,23,2011-07-23,2014-09-16,52.31818181818182,Frequent,Very Frequent
+GM-14680,Greg Matthias,Consumer,31,2011-01-13,2014-12-30,48.233333333333334,Frequent,Very Frequent
+GM-14695,Greg Maxwell,Corporate,19,2011-04-05,2014-11-14,73.27777777777777,Frequent,Frequent
+GM-4440,Gary McGarr,Consumer,8,2011-11-04,2014-12-30,164.57142857142858,Regular,Regular
+GM-4455,Gary Mitchum,Home Office,4,2013-10-18,2014-06-06,77.0,Regular,Frequent
+GM-4500,Gene McClure,Consumer,5,2012-10-29,2014-09-18,172.25,Regular,Regular
+GM-4680,Greg Matthias,Consumer,6,2012-01-21,2014-10-20,200.6,Regular,Regular
+GM-4695,Greg Maxwell,Corporate,7,2011-06-15,2014-05-23,178.83333333333334,Regular,Regular
+GP-14740,Guy Phonely,Corporate,25,2011-04-06,2014-12-30,56.833333333333336,Frequent,Very Frequent
+GP-4740,Guy Phonely,Corporate,8,2011-12-22,2014-08-02,136.28571428571428,Regular,Regular
+GR-14560,Georgia Rosenberg,Corporate,24,2011-06-23,2014-11-12,53.82608695652174,Frequent,Very Frequent
+GR-4560,Georgia Rosenberg,Corporate,6,2011-03-08,2014-07-31,248.2,Regular,Occasional
+GT-14635,Grant Thornton,Corporate,20,2011-01-04,2014-11-05,73.73684210526316,Frequent,Frequent
+GT-14710,Greg Tran,Consumer,30,2011-03-08,2014-12-23,47.793103448275865,Frequent,Very Frequent
+GT-14755,Guy Thornton,Consumer,23,2011-03-30,2014-11-27,60.81818181818182,Frequent,Frequent
+GT-4635,Grant Thornton,Corporate,7,2012-09-21,2014-12-22,137.0,Regular,Regular
+GT-4710,Greg Tran,Consumer,4,2012-01-17,2014-11-06,341.3333333333333,Regular,Occasional
+GT-4755,Guy Thornton,Consumer,8,2011-05-04,2014-12-31,191.0,Regular,Regular
+GW-14605,Giulietta Weimer,Consumer,25,2011-03-01,2014-12-13,57.625,Frequent,Very Frequent
+GW-4605,Giulietta Weimer,Consumer,8,2011-06-06,2014-12-17,184.28571428571428,Regular,Regular
+GZ-14470,Gary Zandusky,Consumer,35,2011-02-15,2014-12-24,41.411764705882355,Frequent,Very Frequent
+GZ-14545,George Zrebassa,Corporate,24,2011-09-23,2014-10-16,48.65217391304348,Frequent,Very Frequent
+GZ-4470,Gary Zandusky,Consumer,8,2011-04-14,2014-08-06,172.85714285714286,Regular,Regular
+GZ-4545,George Zrebassa,Corporate,6,2011-06-29,2014-12-01,250.2,Regular,Occasional
+HA-14905,Helen Abelman,Consumer,24,2011-06-30,2014-10-23,52.65217391304348,Frequent,Very Frequent
+HA-14920,Helen Andreada,Consumer,25,2011-02-14,2014-12-11,58.166666666666664,Frequent,Very Frequent
+HA-4905,Helen Abelman,Consumer,4,2013-06-18,2014-12-18,182.66666666666666,Regular,Regular
+HA-4920,Helen Andreada,Consumer,6,2012-05-16,2014-10-02,173.8,Regular,Regular
+HD-14785,Harold Dahlen,Home Office,29,2011-05-11,2014-11-19,46.0,Frequent,Very Frequent
+HD-4785,Harold Dahlen,Home Office,7,2012-02-15,2014-09-16,157.33333333333334,Regular,Regular
+HE-14800,Harold Engle,Corporate,27,2011-01-30,2014-12-25,54.80769230769231,Frequent,Very Frequent
+HE-4800,Harold Engle,Corporate,8,2012-01-31,2014-11-25,147.0,Regular,Regular
+HF-14995,Herbert Flentye,Consumer,28,2011-01-28,2014-12-17,52.55555555555556,Frequent,Very Frequent
+HF-4995,Herbert Flentye,Consumer,8,2011-12-06,2013-12-06,104.42857142857143,Regular,Frequent
+HG-14845,Harry Greene,Consumer,30,2011-04-29,2014-12-19,45.86206896551724,Frequent,Very Frequent
+HG-14965,Henry Goldwyn,Corporate,34,2011-09-20,2014-12-08,35.60606060606061,Frequent,Very Frequent
+HG-15025,Hunter Glantz,Consumer,29,2011-01-26,2014-12-25,51.035714285714285,Frequent,Very Frequent
+HG-4845,Harry Greene,Consumer,9,2011-08-01,2014-08-12,138.375,Regular,Regular
+HG-4965,Henry Goldwyn,Corporate,5,2011-11-03,2014-09-23,263.75,Regular,Occasional
+HG-5025,Hunter Glantz,Consumer,7,2011-04-14,2014-12-08,222.33333333333334,Regular,Regular
+HH-15010,Hilary Holden,Corporate,24,2011-07-07,2014-11-07,53.0,Frequent,Very Frequent
+HH-5010,Hilary Holden,Corporate,3,2013-09-24,2014-06-18,133.5,Occasional,Regular
+HJ-14875,Heather Jas,Home Office,32,2011-04-29,2014-12-26,43.12903225806452,Frequent,Very Frequent
+HJ-4875,Heather Jas,Home Office,6,2011-09-13,2014-02-24,179.0,Regular,Regular
+HK-14890,Heather Kirkland,Corporate,27,2011-01-26,2014-11-18,53.53846153846154,Frequent,Very Frequent
+HK-4890,Heather Kirkland,Corporate,6,2013-04-04,2014-11-05,116.0,Regular,Frequent
+HL-15040,Hunter Lopez,Consumer,20,2011-01-21,2014-12-01,74.21052631578948,Frequent,Frequent
+HL-5040,Hunter Lopez,Consumer,4,2012-08-28,2014-06-26,222.33333333333334,Regular,Regular
+HM-14860,Harry Marie,Corporate,37,2011-07-21,2014-12-30,34.94444444444444,Frequent,Very Frequent
+HM-14980,Henry MacAllister,Consumer,29,2011-08-15,2014-12-06,43.17857142857143,Frequent,Very Frequent
+HM-4860,Harry Marie,Corporate,4,2011-01-07,2014-11-27,473.3333333333333,Regular,Occasional
+HM-4980,Henry MacAllister,Consumer,5,2011-12-14,2013-09-23,162.25,Regular,Regular
+HP-14815,Harold Pawlan,Home Office,24,2011-03-25,2014-12-01,58.56521739130435,Frequent,Very Frequent
+HP-4815,Harold Pawlan,Home Office,5,2013-06-05,2014-10-29,127.75,Regular,Regular
+HR-14770,Hallie Redmond,Home Office,18,2011-02-09,2014-12-18,82.82352941176471,Frequent,Frequent
+HR-14830,Harold Ryan,Corporate,21,2011-09-15,2014-11-10,57.6,Frequent,Very Frequent
+HR-4770,Hallie Redmond,Home Office,8,2011-07-25,2014-06-27,152.57142857142858,Regular,Regular
+HR-4830,Harold Ryan,Corporate,3,2012-07-27,2014-08-05,369.5,Occasional,Occasional
+HW-14935,Helen Wasserman,Corporate,28,2011-10-11,2014-11-27,42.333333333333336,Frequent,Very Frequent
+HW-4935,Helen Wasserman,Corporate,7,2011-09-23,2014-11-05,189.83333333333334,Regular,Regular
+HZ-14950,Henia Zydlo,Consumer,22,2011-08-10,2014-11-26,57.333333333333336,Frequent,Very Frequent
+HZ-4950,Henia Zydlo,Consumer,6,2011-01-08,2014-06-06,249.0,Regular,Occasional
+IG-15085,Ivan Gibson,Consumer,25,2011-04-25,2014-12-18,55.541666666666664,Frequent,Very Frequent
+IG-5085,Ivan Gibson,Consumer,12,2011-07-20,2014-12-30,114.45454545454545,Frequent,Frequent
+IL-15100,Ivan Liston,Consumer,25,2011-08-01,2014-09-06,47.166666666666664,Frequent,Very Frequent
+IL-5100,Ivan Liston,Consumer,7,2011-06-09,2014-07-21,189.66666666666666,Regular,Regular
+IM-15055,Ionia McGrath,Consumer,15,2011-01-24,2014-12-16,101.57142857142857,Frequent,Frequent
+IM-15070,Irene Maddox,Consumer,27,2011-12-10,2014-11-21,41.42307692307692,Frequent,Very Frequent
+IM-5055,Ionia McGrath,Consumer,7,2011-11-12,2014-12-12,187.66666666666666,Regular,Regular
+IM-5070,Irene Maddox,Consumer,7,2011-01-20,2014-11-11,231.83333333333334,Regular,Regular
+JA-15970,Joseph Airdo,Consumer,25,2011-06-21,2014-12-31,53.708333333333336,Frequent,Very Frequent
+JA-5970,Joseph Airdo,Consumer,7,2012-06-19,2014-12-31,154.16666666666666,Regular,Regular
+JB-15400,Jennifer Braxton,Corporate,34,2011-04-01,2014-12-24,41.303030303030305,Frequent,Very Frequent
+JB-15925,Joni Blumstein,Consumer,19,2011-09-16,2014-12-22,66.27777777777777,Frequent,Frequent
+JB-16000,Joy Bell-,Consumer,32,2011-04-06,2014-12-30,44.0,Frequent,Very Frequent
+JB-16045,Julia Barnett,Home Office,24,2011-08-05,2014-12-31,54.08695652173913,Frequent,Very Frequent
+JB-5400,Jennifer Braxton,Corporate,7,2012-11-16,2014-10-10,115.5,Regular,Frequent
+JB-5925,Joni Blumstein,Consumer,8,2012-11-01,2014-12-09,109.71428571428571,Regular,Frequent
+JB-6000,Joy Bell-,Consumer,7,2011-03-30,2014-07-10,199.66666666666666,Regular,Regular
+JB-6045,Julia Barnett,Home Office,10,2011-02-08,2014-12-03,154.88888888888889,Frequent,Regular
+JC-15340,Jasper Cacioppo,Consumer,29,2011-01-29,2014-11-27,49.92857142857143,Frequent,Very Frequent
+JC-15385,Jenna Caffey,Consumer,25,2012-02-20,2014-12-23,43.208333333333336,Frequent,Very Frequent
+JC-15775,John Castell,Consumer,25,2011-09-14,2014-12-30,50.125,Frequent,Very Frequent
+JC-16105,Julie Creighton,Corporate,28,2011-02-24,2014-11-04,49.96296296296296,Frequent,Very Frequent
+JC-5340,Jasper Cacioppo,Consumer,6,2011-01-04,2014-08-11,263.0,Regular,Occasional
+JC-5385,Jenna Caffey,Consumer,9,2011-10-29,2014-12-16,143.0,Regular,Regular
+JC-5775,John Castell,Consumer,5,2014-06-11,2014-12-18,47.5,Regular,Very Frequent
+JC-6105,Julie Creighton,Corporate,6,2011-11-05,2014-09-20,210.0,Regular,Regular
+JD-15790,John Dryer,Consumer,24,2011-06-03,2014-12-16,56.17391304347826,Frequent,Very Frequent
+JD-15895,Jonathan Doherty,Corporate,32,2011-03-26,2014-12-25,44.193548387096776,Frequent,Very Frequent
+JD-16015,Joy Daniels,Consumer,24,2011-06-10,2014-11-13,54.43478260869565,Frequent,Very Frequent
+JD-16060,Julia Dunbar,Consumer,19,2011-02-22,2014-10-27,74.61111111111111,Frequent,Frequent
+JD-16150,Justin Deggeller,Corporate,28,2011-09-14,2014-12-31,44.592592592592595,Frequent,Very Frequent
+JD-5790,John Dryer,Consumer,5,2011-12-07,2014-03-07,205.25,Regular,Regular
+JD-5895,Jonathan Doherty,Corporate,6,2011-08-12,2014-12-29,247.0,Regular,Occasional
+JD-6015,Joy Daniels,Consumer,8,2011-12-17,2014-11-19,152.57142857142858,Regular,Regular
+JD-6060,Julia Dunbar,Consumer,9,2012-06-09,2014-08-13,99.375,Regular,Frequent
+JD-6150,Justin Deggeller,Corporate,6,2011-06-23,2014-12-10,253.2,Regular,Occasional
+JE-15475,Jeremy Ellison,Consumer,22,2011-02-15,2014-11-26,65.71428571428571,Frequent,Frequent
+JE-15610,Jim Epp,Corporate,26,2011-10-06,2014-11-19,45.6,Frequent,Very Frequent
+JE-15715,Joe Elijah,Consumer,36,2011-05-30,2014-12-22,37.2,Frequent,Very Frequent
+JE-15745,Joel Eaton,Consumer,35,2011-06-22,2014-11-29,36.94117647058823,Frequent,Very Frequent
+JE-16165,Justin Ellison,Corporate,20,2011-10-19,2014-12-11,60.473684210526315,Frequent,Frequent
+JE-5475,Jeremy Ellison,Consumer,8,2011-06-13,2014-12-04,181.42857142857142,Regular,Regular
+JE-5610,Jim Epp,Corporate,6,2012-01-02,2014-07-09,183.8,Regular,Regular
+JE-5715,Joe Elijah,Consumer,7,2011-01-08,2014-10-06,227.83333333333334,Regular,Regular
+JE-5745,Joel Eaton,Consumer,7,2011-08-16,2014-06-20,173.16666666666666,Regular,Regular
+JE-6165,Justin Ellison,Corporate,8,2012-01-06,2014-11-25,150.57142857142858,Regular,Regular
+JF-15190,Jamie Frazer,Consumer,28,2011-03-26,2014-12-25,50.74074074074074,Frequent,Very Frequent
+JF-15295,Jason Fortune-,Consumer,24,2011-03-14,2014-11-05,57.91304347826087,Frequent,Very Frequent
+JF-15355,Jay Fein,Consumer,22,2011-05-02,2014-12-18,63.142857142857146,Frequent,Frequent
+JF-15415,Jennifer Ferguson,Consumer,23,2011-06-17,2014-12-29,58.68181818181818,Frequent,Very Frequent
+JF-15490,Jeremy Farry,Consumer,30,2011-03-01,2014-12-27,48.172413793103445,Frequent,Very Frequent
+JF-15565,Jill Fjeld,Consumer,29,2011-06-16,2014-12-30,46.17857142857143,Frequent,Very Frequent
+JF-5190,Jamie Frazer,Consumer,8,2011-08-01,2014-08-04,157.0,Regular,Regular
+JF-5295,Jason Fortune-,Consumer,8,2011-03-21,2014-10-29,188.28571428571428,Regular,Regular
+JF-5355,Jay Fein,Consumer,9,2011-01-26,2014-09-26,167.375,Regular,Regular
+JF-5415,Jennifer Ferguson,Consumer,11,2011-06-09,2014-11-24,126.4,Frequent,Regular
+JF-5490,Jeremy Farry,Consumer,7,2011-03-08,2014-09-23,215.83333333333334,Regular,Regular
+JF-5565,Jill Fjeld,Consumer,6,2012-06-12,2013-11-06,102.4,Regular,Frequent
+JG-15115,Jack Garza,Consumer,19,2011-06-17,2014-10-24,68.05555555555556,Frequent,Frequent
+JG-15160,James Galang,Consumer,32,2011-05-30,2014-12-30,42.25806451612903,Frequent,Very Frequent
+JG-15310,Jason Gross,Corporate,24,2011-07-08,2014-12-29,55.21739130434783,Frequent,Very Frequent
+JG-15805,John Grady,Corporate,37,2011-04-05,2014-12-31,37.94444444444444,Frequent,Very Frequent
+JG-5115,Jack Garza,Consumer,9,2011-01-03,2014-12-26,181.625,Regular,Regular
+JG-5160,James Galang,Consumer,8,2011-12-12,2014-12-15,157.0,Regular,Regular
+JG-5310,Jason Gross,Corporate,5,2011-06-25,2014-11-18,310.5,Regular,Occasional
+JG-5805,John Grady,Corporate,3,2011-09-29,2014-08-20,528.0,Occasional,Occasional
+JH-15430,Jennifer Halladay,Consumer,31,2011-01-05,2014-12-26,48.36666666666667,Frequent,Very Frequent
+JH-15820,John Huston,Consumer,31,2011-04-14,2014-12-18,44.8,Frequent,Very Frequent
+JH-15910,Jonathan Howell,Consumer,32,2011-05-12,2014-11-20,41.54838709677419,Frequent,Very Frequent
+JH-15985,Joseph Holt,Consumer,38,2011-01-01,2014-12-20,39.16216216216216,Frequent,Very Frequent
+JH-16180,Justin Hirsh,Consumer,31,2011-03-29,2014-11-11,44.1,Frequent,Very Frequent
+JH-5430,Jennifer Halladay,Consumer,9,2011-10-03,2014-12-24,147.25,Regular,Regular
+JH-5820,John Huston,Consumer,7,2011-02-10,2014-11-19,229.66666666666666,Regular,Regular
+JH-5910,Jonathan Howell,Consumer,8,2011-04-08,2014-11-21,189.0,Regular,Regular
+JH-5985,Joseph Holt,Consumer,7,2011-09-19,2014-11-09,191.16666666666666,Regular,Regular
+JH-6180,Justin Hirsh,Consumer,9,2012-01-17,2014-12-04,131.5,Regular,Regular
+JJ-15445,Jennifer Jackson,Consumer,19,2011-05-18,2014-11-28,71.66666666666667,Frequent,Frequent
+JJ-15760,Joel Jenkins,Home Office,28,2011-10-04,2014-12-29,43.77777777777778,Frequent,Very Frequent
+JJ-5445,Jennifer Jackson,Consumer,6,2012-09-13,2014-12-12,164.0,Regular,Regular
+JJ-5760,Joel Jenkins,Home Office,6,2011-08-24,2014-04-07,191.4,Regular,Regular
+JK-15205,Jamie Kunitz,Consumer,24,2011-06-06,2014-10-31,54.04347826086956,Frequent,Very Frequent
+JK-15325,Jason Klamczynski,Corporate,28,2011-05-02,2014-10-15,46.74074074074074,Frequent,Very Frequent
+JK-15370,Jay Kimmel,Consumer,27,2011-04-11,2014-12-30,52.26923076923077,Frequent,Very Frequent
+JK-15625,Jim Karlsson,Consumer,27,2011-05-31,2014-12-30,50.34615384615385,Frequent,Very Frequent
+JK-15640,Jim Kriz,Home Office,26,2011-09-19,2014-12-31,47.96,Frequent,Very Frequent
+JK-15730,Joe Kamberova,Consumer,34,2011-10-22,2014-11-13,33.878787878787875,Frequent,Very Frequent
+JK-16090,Juliana Krohn,Consumer,33,2011-06-18,2014-12-23,40.125,Frequent,Very Frequent
+JK-16120,Julie Kriz,Home Office,26,2011-03-28,2014-09-25,51.08,Frequent,Very Frequent
+JK-5205,Jamie Kunitz,Consumer,5,2011-09-21,2013-05-19,151.5,Regular,Regular
+JK-5325,Jason Klamczynski,Corporate,3,2011-01-22,2013-09-27,489.5,Occasional,Occasional
+JK-5370,Jay Kimmel,Consumer,6,2011-06-15,2014-08-09,230.2,Regular,Regular
+JK-5625,Jim Karlsson,Consumer,8,2011-03-21,2014-02-18,152.14285714285714,Regular,Regular
+JK-5640,Jim Kriz,Home Office,4,2012-06-13,2014-07-11,252.66666666666666,Regular,Occasional
+JK-5730,Joe Kamberova,Consumer,6,2011-03-08,2013-09-04,182.2,Regular,Regular
+JK-6090,Juliana Krohn,Consumer,5,2011-08-17,2014-12-19,305.0,Regular,Occasional
+JK-6120,Julie Kriz,Home Office,6,2011-07-05,2014-08-13,227.0,Regular,Regular
+JL-15130,Jack Lebron,Consumer,28,2011-03-21,2014-12-23,50.851851851851855,Frequent,Very Frequent
+JL-15175,James Lanier,Home Office,27,2011-01-13,2014-12-25,55.46153846153846,Frequent,Very Frequent
+JL-15235,Janet Lee,Consumer,24,2011-03-09,2014-12-18,60.0,Frequent,Very Frequent
+JL-15505,Jeremy Lonsdale,Consumer,22,2011-08-18,2014-12-01,57.19047619047619,Frequent,Very Frequent
+JL-15835,John Lee,Consumer,30,2011-04-18,2014-12-10,45.93103448275862,Frequent,Very Frequent
+JL-15850,John Lucas,Consumer,22,2011-02-21,2014-11-17,65.0,Frequent,Frequent
+JL-5130,Jack Lebron,Consumer,12,2011-07-29,2014-06-17,95.81818181818181,Frequent,Frequent
+JL-5175,James Lanier,Home Office,5,2011-08-03,2014-08-29,280.5,Regular,Occasional
+JL-5235,Janet Lee,Consumer,4,2012-11-20,2014-12-30,256.6666666666667,Regular,Occasional
+JL-5505,Jeremy Lonsdale,Consumer,3,2011-06-19,2014-01-24,475.0,Occasional,Occasional
+JL-5835,John Lee,Consumer,7,2011-03-04,2014-11-07,224.0,Regular,Regular
+JL-5850,John Lucas,Consumer,4,2011-05-10,2013-02-02,211.33333333333334,Regular,Regular
+JM-15250,Janet Martin,Consumer,24,2011-08-11,2014-11-26,52.30434782608695,Frequent,Very Frequent
+JM-15265,Janet Molinari,Corporate,29,2011-03-18,2014-11-24,48.107142857142854,Frequent,Very Frequent
+JM-15535,Jessica Myrick,Consumer,20,2011-06-10,2014-12-17,67.6842105263158,Frequent,Frequent
+JM-15580,Jill Matthias,Consumer,24,2011-01-24,2014-12-31,62.47826086956522,Frequent,Frequent
+JM-15655,Jim Mitchum,Corporate,34,2011-02-24,2014-12-23,42.36363636363637,Frequent,Very Frequent
+JM-15865,John Murray,Consumer,29,2011-10-07,2014-10-24,39.75,Frequent,Very Frequent
+JM-16195,Justin MacKendrick,Consumer,25,2011-04-30,2014-11-04,53.5,Frequent,Very Frequent
+JM-5250,Janet Martin,Consumer,5,2011-01-24,2014-12-25,357.75,Regular,Occasional
+JM-5265,Janet Molinari,Corporate,4,2013-09-03,2014-09-02,121.33333333333333,Regular,Regular
+JM-5535,Jessica Myrick,Consumer,5,2011-04-25,2014-05-02,275.75,Regular,Occasional
+JM-5580,Jill Matthias,Consumer,5,2011-12-28,2014-11-12,262.5,Regular,Occasional
+JM-5655,Jim Mitchum,Corporate,8,2012-06-23,2014-08-31,114.14285714285714,Regular,Frequent
+JM-5865,John Murray,Consumer,6,2012-11-28,2014-10-22,138.6,Regular,Regular
+JM-6195,Justin MacKendrick,Consumer,8,2011-02-06,2014-12-19,201.71428571428572,Regular,Regular
+JO-15145,Jack O'Briant,Corporate,23,2011-01-07,2014-11-04,63.5,Frequent,Frequent
+JO-15280,Jas O'Carroll,Consumer,21,2011-03-31,2014-12-17,67.85,Frequent,Frequent
+JO-15550,Jesus Ocampo,Home Office,19,2011-08-09,2014-10-21,64.94444444444444,Frequent,Frequent
+JO-5145,Jack O'Briant,Corporate,6,2012-08-14,2014-12-26,172.8,Regular,Regular
+JO-5280,Jas O'Carroll,Consumer,4,2011-01-03,2014-12-12,479.6666666666667,Regular,Occasional
+JO-5550,Jesus Ocampo,Home Office,9,2011-11-02,2014-12-19,142.875,Regular,Regular
+JP-15460,Jennifer Patt,Corporate,26,2011-02-10,2014-11-25,55.36,Frequent,Very Frequent
+JP-15520,Jeremy Pistek,Consumer,26,2011-08-12,2014-12-23,49.16,Frequent,Very Frequent
+JP-16135,Julie Prescott,Home Office,34,2011-06-21,2014-11-18,37.75757575757576,Frequent,Very Frequent
+JP-5460,Jennifer Patt,Corporate,10,2011-03-31,2014-06-26,131.44444444444446,Frequent,Regular
+JP-5520,Jeremy Pistek,Consumer,4,2013-03-28,2014-09-10,177.0,Regular,Regular
+JP-6135,Julie Prescott,Home Office,8,2012-06-14,2014-12-05,129.14285714285714,Regular,Regular
+JR-15670,Jim Radford,Consumer,20,2011-02-18,2014-12-19,73.6842105263158,Frequent,Frequent
+JR-15700,Jocasta Rupert,Consumer,18,2011-01-10,2014-12-24,84.94117647058823,Frequent,Frequent
+JR-16210,Justin Ritter,Corporate,21,2011-10-13,2014-12-13,57.85,Frequent,Very Frequent
+JR-5670,Jim Radford,Consumer,6,2012-03-30,2014-08-25,175.6,Regular,Regular
+JR-5700,Jocasta Rupert,Consumer,6,2011-08-03,2014-12-18,246.6,Regular,Occasional
+JR-6210,Justin Ritter,Corporate,6,2011-11-18,2014-11-24,220.4,Regular,Regular
+JS-15595,Jill Stevenson,Corporate,18,2011-03-03,2014-12-26,82.0,Frequent,Frequent
+JS-15685,Jim Sink,Corporate,26,2011-06-07,2014-11-21,50.52,Frequent,Very Frequent
+JS-15880,John Stevenson,Consumer,20,2011-04-08,2014-12-20,71.15789473684211,Frequent,Frequent
+JS-15940,Joni Sundaresam,Home Office,15,2011-01-24,2014-12-26,102.28571428571429,Frequent,Frequent
+JS-16030,Joy Smith,Consumer,32,2011-01-07,2014-12-10,46.225806451612904,Frequent,Very Frequent
+JS-5595,Jill Stevenson,Corporate,6,2011-09-01,2013-02-20,107.6,Regular,Frequent
+JS-5685,Jim Sink,Corporate,5,2012-06-15,2014-08-11,196.75,Regular,Regular
+JS-5880,John Stevenson,Consumer,6,2011-07-12,2014-06-06,212.0,Regular,Regular
+JS-5940,Joni Sundaresam,Home Office,13,2011-04-25,2014-12-08,110.25,Frequent,Frequent
+JS-6030,Joy Smith,Consumer,4,2012-08-14,2014-05-27,217.0,Regular,Regular
+JW-15220,Jane Waco,Corporate,34,2011-05-16,2014-12-19,39.78787878787879,Frequent,Very Frequent
+JW-15955,Joni Wasserman,Consumer,30,2011-06-14,2014-12-26,44.51724137931034,Frequent,Very Frequent
+JW-16075,Julia West,Consumer,25,2011-03-22,2014-12-30,57.458333333333336,Frequent,Very Frequent
+JW-5220,Jane Waco,Corporate,6,2012-09-10,2014-09-22,148.4,Regular,Regular
+JW-5955,Joni Wasserman,Consumer,2,2012-06-18,2014-09-16,820.0,Occasional,Occasional
+JW-6075,Julia West,Consumer,4,2012-09-03,2014-04-09,194.33333333333334,Regular,Regular
+KA-16525,Kelly Andreada,Consumer,35,2011-03-11,2014-12-15,40.44117647058823,Frequent,Very Frequent
+KA-6525,Kelly Andreada,Consumer,7,2012-02-17,2014-09-29,159.16666666666666,Regular,Regular
+KB-16240,Karen Bern,Corporate,27,2011-03-31,2014-12-27,52.57692307692308,Frequent,Very Frequent
+KB-16315,Karl Braun,Consumer,29,2011-06-05,2014-12-29,46.535714285714285,Frequent,Very Frequent
+KB-16405,Katrina Bavinger,Home Office,28,2011-02-14,2014-12-12,51.74074074074074,Frequent,Very Frequent
+KB-16585,Ken Black,Corporate,27,2011-04-04,2014-09-29,49.0,Frequent,Very Frequent
+KB-16600,Ken Brennan,Corporate,25,2011-05-18,2014-12-30,55.083333333333336,Frequent,Very Frequent
+KB-6240,Karen Bern,Corporate,7,2012-10-09,2014-06-13,102.0,Regular,Frequent
+KB-6315,Karl Braun,Consumer,11,2012-09-24,2014-12-09,80.6,Frequent,Frequent
+KB-6405,Katrina Bavinger,Home Office,3,2012-12-17,2013-12-09,178.5,Occasional,Regular
+KB-6585,Ken Black,Corporate,2,2012-11-19,2013-12-25,401.0,Occasional,Occasional
+KB-6600,Ken Brennan,Corporate,11,2011-07-09,2014-12-22,126.2,Frequent,Regular
+KC-16255,Karen Carlisle,Corporate,27,2011-05-19,2014-11-17,49.15384615384615,Frequent,Very Frequent
+KC-16540,Kelly Collister,Consumer,25,2011-06-15,2014-11-20,52.25,Frequent,Very Frequent
+KC-16675,Kimberly Carter,Corporate,23,2011-12-13,2014-12-29,50.54545454545455,Frequent,Very Frequent
+KC-6255,Karen Carlisle,Corporate,8,2012-08-10,2014-11-04,116.57142857142857,Regular,Frequent
+KC-6540,Kelly Collister,Consumer,7,2011-08-15,2014-11-28,200.16666666666666,Regular,Regular
+KC-6675,Kimberly Carter,Corporate,3,2011-09-07,2014-12-12,596.0,Occasional,Occasional
+KD-16270,Karen Daniels,Consumer,29,2011-09-20,2014-11-25,41.5,Frequent,Very Frequent
+KD-16345,Katherine Ducich,Consumer,15,2011-03-10,2014-11-20,96.5,Frequent,Frequent
+KD-16495,Keith Dawkins,Corporate,36,2011-09-28,2014-11-15,32.68571428571428,Frequent,Very Frequent
+KD-16615,Ken Dana,Corporate,24,2011-10-20,2014-10-17,47.52173913043478,Frequent,Very Frequent
+KD-6270,Karen Daniels,Consumer,1,2012-10-11,2012-10-11,,Occasional,Single Purchase
+KD-6345,Katherine Ducich,Consumer,6,2011-11-24,2014-11-04,215.2,Regular,Regular
+KD-6495,Keith Dawkins,Corporate,4,2011-06-14,2013-11-28,299.3333333333333,Regular,Occasional
+KD-6615,Ken Dana,Corporate,3,2012-09-27,2014-06-28,319.5,Occasional,Occasional
+KE-16420,Katrina Edelman,Corporate,31,2011-04-03,2014-12-05,44.733333333333334,Frequent,Very Frequent
+KE-6420,Katrina Edelman,Corporate,4,2011-06-30,2014-04-24,343.0,Regular,Occasional
+KF-16285,Karen Ferguson,Home Office,21,2011-09-26,2014-11-24,57.75,Frequent,Very Frequent
+KF-6285,Karen Ferguson,Home Office,9,2011-12-21,2014-11-29,134.25,Regular,Regular
+KH-16330,Katharine Harms,Corporate,26,2011-04-01,2014-12-15,54.16,Frequent,Very Frequent
+KH-16360,Katherine Hughes,Consumer,28,2011-03-01,2014-12-30,51.851851851851855,Frequent,Very Frequent
+KH-16510,Keith Herrera,Consumer,26,2011-06-29,2014-12-09,50.36,Frequent,Very Frequent
+KH-16630,Ken Heidel,Corporate,27,2011-02-02,2014-12-23,54.61538461538461,Frequent,Very Frequent
+KH-16690,Kristen Hastings,Corporate,39,2011-03-21,2014-12-29,36.28947368421053,Frequent,Very Frequent
+KH-6330,Katharine Harms,Corporate,13,2011-07-18,2014-12-12,103.58333333333333,Frequent,Frequent
+KH-6360,Katherine Hughes,Consumer,7,2012-03-28,2014-09-22,151.33333333333334,Regular,Regular
+KH-6510,Keith Herrera,Consumer,7,2012-03-26,2014-12-16,165.83333333333334,Regular,Regular
+KH-6630,Ken Heidel,Corporate,5,2012-01-11,2014-02-08,189.75,Regular,Regular
+KH-6690,Kristen Hastings,Corporate,7,2011-06-14,2014-05-07,176.33333333333334,Regular,Regular
+KL-16555,Kelly Lampkin,Corporate,26,2011-05-09,2014-12-16,52.68,Frequent,Very Frequent
+KL-16645,Ken Lonsdale,Consumer,28,2011-01-03,2014-11-14,52.25925925925926,Frequent,Very Frequent
+KL-6555,Kelly Lampkin,Corporate,7,2012-01-06,2014-07-09,152.5,Regular,Regular
+KL-6645,Ken Lonsdale,Consumer,5,2013-06-11,2014-12-31,142.0,Regular,Regular
+KM-16225,Kalyca Meade,Corporate,18,2011-03-08,2014-12-31,82.0,Frequent,Frequent
+KM-16375,Katherine Murray,Home Office,28,2011-05-19,2014-12-29,48.888888888888886,Frequent,Very Frequent
+KM-16660,Khloe Miller,Consumer,29,2011-01-06,2014-12-16,51.42857142857143,Frequent,Very Frequent
+KM-16720,Kunst Miller,Consumer,23,2011-03-30,2014-12-03,61.09090909090909,Frequent,Frequent
+KM-6225,Kalyca Meade,Corporate,3,2013-01-31,2013-12-25,164.0,Occasional,Regular
+KM-6375,Katherine Murray,Home Office,5,2011-08-12,2014-02-13,229.0,Regular,Regular
+KM-6660,Khloe Miller,Consumer,3,2012-04-19,2014-12-01,478.0,Occasional,Occasional
+KM-6720,Kunst Miller,Consumer,3,2012-04-25,2014-01-16,315.5,Occasional,Occasional
+KN-16390,Katherine Nockton,Corporate,29,2011-10-26,2014-12-12,40.82142857142857,Frequent,Very Frequent
+KN-16450,Kean Nguyen,Corporate,26,2011-01-03,2014-11-24,56.84,Frequent,Very Frequent
+KN-16705,Kristina Nunn,Home Office,19,2011-03-02,2014-09-24,72.33333333333333,Frequent,Frequent
+KN-6390,Katherine Nockton,Corporate,3,2012-12-06,2014-04-02,241.0,Occasional,Occasional
+KN-6450,Kean Nguyen,Corporate,8,2011-05-09,2014-09-29,177.0,Regular,Regular
+KN-6705,Kristina Nunn,Home Office,5,2011-06-20,2014-08-30,291.75,Regular,Occasional
+KS-16300,Karen Seio,Corporate,21,2011-03-11,2014-11-26,67.8,Frequent,Frequent
+KS-6300,Karen Seio,Corporate,4,2012-08-29,2014-09-16,249.33333333333334,Regular,Occasional
+KT-16465,Kean Takahito,Consumer,32,2011-04-19,2014-11-18,42.225806451612904,Frequent,Very Frequent
+KT-16480,Kean Thornton,Consumer,20,2011-03-10,2014-12-04,71.84210526315789,Frequent,Frequent
+KT-6465,Kean Takahito,Consumer,7,2011-03-23,2014-09-17,212.33333333333334,Regular,Regular
+KT-6480,Kean Thornton,Consumer,7,2011-04-28,2014-10-08,209.83333333333334,Regular,Regular
+KW-16435,Katrina Willman,Consumer,23,2011-09-17,2014-12-05,53.40909090909091,Frequent,Very Frequent
+KW-16570,Kelly Williams,Consumer,34,2011-02-08,2014-12-09,42.42424242424242,Frequent,Very Frequent
+KW-6435,Katrina Willman,Consumer,4,2011-02-17,2014-08-06,422.0,Regular,Occasional
+KW-6570,Kelly Williams,Consumer,6,2011-02-08,2014-11-13,274.8,Regular,Occasional
+LA-16780,Laura Armstrong,Corporate,34,2011-02-17,2014-12-18,42.42424242424242,Frequent,Very Frequent
+LA-6780,Laura Armstrong,Corporate,12,2011-09-27,2014-12-30,108.18181818181819,Frequent,Frequent
+LB-16735,Larry Blacks,Consumer,29,2011-01-03,2014-12-22,51.75,Frequent,Very Frequent
+LB-16795,Laurel Beltran,Home Office,31,2011-02-14,2014-11-22,45.9,Frequent,Very Frequent
+LB-6735,Larry Blacks,Consumer,7,2011-05-24,2014-08-16,196.66666666666666,Regular,Regular
+LB-6795,Laurel Beltran,Home Office,8,2011-05-06,2014-11-05,182.71428571428572,Regular,Regular
+LC-16870,Lena Cacioppo,Consumer,21,2011-02-26,2014-12-04,68.85,Frequent,Frequent
+LC-16885,Lena Creighton,Consumer,29,2011-01-24,2014-12-15,50.75,Frequent,Very Frequent
+LC-16930,Linda Cazamias,Corporate,26,2011-02-21,2014-11-20,54.72,Frequent,Very Frequent
+LC-16960,Lindsay Castell,Home Office,22,2011-11-29,2014-12-29,53.61904761904762,Frequent,Very Frequent
+LC-17050,Liz Carlisle,Consumer,23,2011-02-01,2014-12-27,64.77272727272727,Frequent,Frequent
+LC-17140,Logan Currie,Consumer,30,2011-07-27,2014-12-18,42.758620689655174,Frequent,Very Frequent
+LC-6870,Lena Cacioppo,Consumer,8,2011-08-01,2014-12-08,175.0,Regular,Regular
+LC-6885,Lena Creighton,Consumer,9,2011-11-08,2014-06-05,117.5,Regular,Frequent
+LC-6930,Linda Cazamias,Corporate,9,2011-11-05,2014-10-21,135.125,Regular,Regular
+LC-6960,Lindsay Castell,Home Office,8,2011-04-26,2014-06-23,164.85714285714286,Regular,Regular
+LC-7050,Liz Carlisle,Consumer,7,2012-09-18,2014-12-25,138.0,Regular,Regular
+LC-7140,Logan Currie,Consumer,6,2011-11-01,2014-12-15,228.0,Regular,Regular
+LD-16855,Lela Donovan,Corporate,30,2011-05-31,2014-11-19,43.724137931034484,Frequent,Very Frequent
+LD-17005,Lisa DeCherney,Consumer,27,2011-05-06,2014-11-12,49.46153846153846,Frequent,Very Frequent
+LD-6855,Lela Donovan,Corporate,8,2011-05-12,2014-10-12,178.42857142857142,Regular,Regular
+LD-7005,Lisa DeCherney,Consumer,6,2011-02-11,2014-11-18,275.2,Regular,Occasional
+LE-16810,Laurel Elliston,Consumer,24,2011-04-19,2014-12-17,58.17391304347826,Frequent,Very Frequent
+LE-6810,Laurel Elliston,Consumer,6,2011-06-06,2014-10-29,248.2,Regular,Occasional
+LF-17185,Luke Foster,Consumer,22,2011-07-26,2014-12-09,58.666666666666664,Frequent,Very Frequent
+LF-7185,Luke Foster,Consumer,5,2012-07-24,2014-07-07,178.25,Regular,Regular
+LH-16750,Larry Hughes,Consumer,22,2011-07-23,2014-12-19,59.285714285714285,Frequent,Very Frequent
+LH-16900,Lena Hernandez,Consumer,29,2011-07-05,2014-12-10,44.785714285714285,Frequent,Very Frequent
+LH-17020,Lisa Hazard,Consumer,18,2011-05-27,2014-11-20,74.88235294117646,Frequent,Frequent
+LH-17155,Logan Haushalter,Consumer,29,2011-03-01,2014-10-17,47.357142857142854,Frequent,Very Frequent
+LH-6750,Larry Hughes,Consumer,5,2012-08-27,2014-08-28,182.75,Regular,Regular
+LH-6900,Lena Hernandez,Consumer,3,2011-05-13,2014-02-28,511.0,Occasional,Occasional
+LH-7020,Lisa Hazard,Consumer,3,2012-02-20,2014-11-03,493.5,Occasional,Occasional
+LH-7155,Logan Haushalter,Consumer,8,2012-09-03,2014-08-26,103.14285714285714,Regular,Frequent
+LL-16840,Lauren Leatherbury,Consumer,26,2011-04-29,2014-12-05,52.64,Frequent,Very Frequent
+LL-6840,Lauren Leatherbury,Consumer,9,2011-05-25,2014-11-26,160.125,Regular,Regular
+LM-17065,Liz MacKendrick,Consumer,18,2011-02-21,2014-10-08,77.94117647058823,Frequent,Frequent
+LM-7065,Liz MacKendrick,Consumer,4,2012-03-19,2014-12-24,336.6666666666667,Regular,Occasional
+LO-17170,Lori Olson,Corporate,28,2011-02-02,2014-12-29,52.81481481481482,Frequent,Very Frequent
+LO-7170,Lori Olson,Corporate,7,2011-12-26,2014-12-27,182.83333333333334,Regular,Regular
+LP-17080,Liz Pelletier,Consumer,24,2011-05-19,2014-11-21,55.73913043478261,Frequent,Very Frequent
+LP-17095,Liz Preis,Consumer,26,2011-04-04,2014-12-22,54.32,Frequent,Very Frequent
+LP-7080,Liz Pelletier,Consumer,7,2011-01-27,2014-06-30,208.33333333333334,Regular,Regular
+LP-7095,Liz Preis,Consumer,4,2011-09-21,2014-12-31,399.0,Regular,Occasional
+LR-16915,Lena Radford,Consumer,26,2011-03-25,2014-12-05,54.04,Frequent,Very Frequent
+LR-17035,Lisa Ryan,Corporate,26,2011-07-06,2014-11-16,49.16,Frequent,Very Frequent
+LR-6915,Lena Radford,Consumer,3,2011-08-04,2013-02-15,280.5,Occasional,Occasional
+LR-7035,Lisa Ryan,Corporate,9,2011-03-28,2014-09-16,158.5,Regular,Regular
+LS-16945,Linda Southworth,Corporate,20,2011-04-26,2014-12-04,69.36842105263158,Frequent,Frequent
+LS-16975,Lindsay Shagiari,Home Office,22,2011-06-17,2014-12-11,60.61904761904762,Frequent,Frequent
+LS-17200,Luke Schmidt,Corporate,24,2011-01-31,2014-12-16,61.52173913043478,Frequent,Frequent
+LS-17230,Lycoris Saunders,Consumer,24,2011-01-07,2014-12-27,63.04347826086956,Frequent,Frequent
+LS-17245,Lynn Smith,Consumer,24,2011-04-01,2014-11-27,58.08695652173913,Frequent,Very Frequent
+LS-6945,Linda Southworth,Corporate,12,2012-06-28,2014-12-25,82.72727272727273,Frequent,Frequent
+LS-6975,Lindsay Shagiari,Home Office,5,2012-09-12,2014-07-06,165.5,Regular,Regular
+LS-7200,Luke Schmidt,Corporate,4,2012-04-27,2013-12-13,198.33333333333334,Regular,Regular
+LS-7230,Lycoris Saunders,Consumer,10,2011-11-19,2014-09-23,115.44444444444444,Frequent,Frequent
+LS-7245,Lynn Smith,Consumer,6,2011-05-20,2014-05-28,220.8,Regular,Regular
+LT-16765,Larry Tron,Consumer,30,2011-01-23,2014-12-25,49.37931034482759,Frequent,Very Frequent
+LT-17110,Liz Thompson,Consumer,26,2011-02-07,2014-11-27,55.56,Frequent,Very Frequent
+LT-6765,Larry Tron,Consumer,4,2012-12-30,2014-12-23,241.0,Regular,Occasional
+LT-7110,Liz Thompson,Consumer,6,2011-06-09,2014-11-06,249.2,Regular,Occasional
+LW-16825,Laurel Workman,Corporate,20,2011-03-24,2014-12-09,71.36842105263158,Frequent,Frequent
+LW-16990,Lindsay Williams,Corporate,23,2011-04-14,2014-12-08,60.63636363636363,Frequent,Frequent
+LW-17125,Liz Willingham,Consumer,16,2011-04-07,2014-11-20,88.2,Frequent,Frequent
+LW-17215,Luke Weiss,Consumer,24,2011-01-25,2014-12-10,61.52173913043478,Frequent,Frequent
+LW-6825,Laurel Workman,Corporate,11,2012-06-29,2014-11-29,88.3,Frequent,Frequent
+LW-6990,Lindsay Williams,Corporate,11,2011-01-03,2014-12-17,144.4,Frequent,Regular
+LW-7125,Liz Willingham,Consumer,9,2012-01-31,2014-11-28,129.0,Regular,Regular
+LW-7215,Luke Weiss,Consumer,5,2011-12-02,2014-08-21,248.25,Regular,Occasional
+MA-17560,Matt Abelman,Home Office,24,2011-01-19,2014-10-28,59.91304347826087,Frequent,Very Frequent
+MA-17995,Michelle Arnett,Home Office,22,2011-05-18,2014-11-19,61.0,Frequent,Frequent
+MA-7560,Matt Abelman,Home Office,4,2011-09-21,2014-05-13,321.6666666666667,Regular,Occasional
+MA-7995,Michelle Arnett,Home Office,11,2011-01-20,2014-12-15,142.5,Frequent,Regular
+MB-17305,Maria Bertelson,Consumer,27,2011-08-08,2014-12-30,47.69230769230769,Frequent,Very Frequent
+MB-18085,Mick Brown,Consumer,30,2011-01-06,2014-11-17,48.6551724137931,Frequent,Very Frequent
+MB-7305,Maria Bertelson,Consumer,8,2011-08-24,2014-12-09,171.85714285714286,Regular,Regular
+MB-8085,Mick Brown,Consumer,8,2011-01-15,2014-12-20,205.0,Regular,Regular
+MC-17275,Marc Crier,Consumer,34,2011-06-10,2014-11-17,38.06060606060606,Frequent,Very Frequent
+MC-17425,Mark Cousins,Corporate,30,2011-03-21,2014-12-08,46.827586206896555,Frequent,Very Frequent
+MC-17575,Matt Collins,Consumer,33,2011-08-15,2014-12-04,37.71875,Frequent,Very Frequent
+MC-17590,Matt Collister,Corporate,25,2011-04-27,2014-11-10,53.875,Frequent,Very Frequent
+MC-17605,Matt Connell,Corporate,26,2011-03-19,2014-11-12,53.36,Frequent,Very Frequent
+MC-17635,Matthew Clasen,Corporate,34,2011-03-25,2014-12-26,41.57575757575758,Frequent,Very Frequent
+MC-17845,Michael Chen,Consumer,31,2011-07-05,2014-12-30,42.46666666666667,Frequent,Very Frequent
+MC-18100,Mick Crebagga,Consumer,33,2011-01-15,2014-11-20,43.90625,Frequent,Very Frequent
+MC-18130,Mike Caudle,Corporate,23,2011-06-01,2014-11-10,57.18181818181818,Frequent,Very Frequent
+MC-7275,Marc Crier,Consumer,5,2011-08-10,2014-05-10,251.0,Regular,Occasional
+MC-7425,Mark Cousins,Corporate,5,2011-09-28,2014-11-26,288.75,Regular,Occasional
+MC-7575,Matt Collins,Consumer,8,2012-02-20,2014-12-22,148.0,Regular,Regular
+MC-7590,Matt Collister,Corporate,3,2012-03-08,2014-01-29,346.0,Occasional,Occasional
+MC-7605,Matt Connell,Corporate,2,2011-07-06,2014-06-19,1079.0,Occasional,Occasional
+MC-7635,Matthew Clasen,Corporate,4,2012-03-06,2013-03-07,122.0,Regular,Regular
+MC-7845,Michael Chen,Consumer,4,2011-09-10,2014-11-27,391.3333333333333,Regular,Occasional
+MC-8100,Mick Crebagga,Consumer,3,2011-08-09,2014-09-18,568.0,Occasional,Occasional
+MC-8130,Mike Caudle,Corporate,5,2011-11-08,2014-03-19,215.5,Regular,Regular
+MD-17350,Maribeth Dona,Consumer,30,2011-10-21,2014-12-05,39.3448275862069,Frequent,Very Frequent
+MD-17860,Michael Dominguez,Corporate,28,2011-01-18,2014-11-25,52.111111111111114,Frequent,Very Frequent
+MD-7350,Maribeth Dona,Consumer,6,2011-05-31,2014-10-10,245.6,Regular,Occasional
+MD-7860,Michael Dominguez,Corporate,5,2012-05-23,2014-09-19,212.25,Regular,Regular
+ME-17320,Maria Etezadi,Home Office,30,2011-01-07,2014-12-26,49.96551724137931,Frequent,Very Frequent
+ME-17725,Max Engle,Consumer,28,2011-04-06,2014-12-03,49.51851851851852,Frequent,Very Frequent
+ME-18010,Michelle Ellison,Corporate,27,2011-02-10,2014-11-19,53.0,Frequent,Very Frequent
+ME-7320,Maria Etezadi,Home Office,10,2011-11-18,2014-12-11,124.33333333333333,Frequent,Regular
+ME-7725,Max Engle,Consumer,11,2011-08-06,2014-12-20,123.2,Frequent,Regular
+ME-8010,Michelle Ellison,Corporate,1,2013-12-04,2013-12-04,,Occasional,Single Purchase
+MF-17665,Maureen Fritzler,Corporate,29,2011-03-11,2014-11-10,47.857142857142854,Frequent,Very Frequent
+MF-18250,Monica Federle,Corporate,32,2011-06-01,2014-12-24,42.0,Frequent,Very Frequent
+MF-7665,Maureen Fritzler,Corporate,3,2011-11-02,2014-11-13,553.5,Occasional,Occasional
+MF-8250,Monica Federle,Corporate,6,2011-11-09,2014-10-30,217.2,Regular,Regular
+MG-17650,Matthew Grinstein,Home Office,21,2011-08-09,2014-12-12,61.05,Frequent,Frequent
+MG-17680,Maureen Gastineau,Home Office,28,2011-07-18,2014-11-25,45.407407407407405,Frequent,Very Frequent
+MG-17695,Maureen Gnade,Consumer,25,2011-07-26,2014-12-31,52.25,Frequent,Very Frequent
+MG-17875,Michael Grace,Home Office,33,2011-02-24,2014-12-26,43.78125,Frequent,Very Frequent
+MG-17890,Michael Granlund,Home Office,29,2011-01-05,2014-12-26,51.82142857142857,Frequent,Very Frequent
+MG-18145,Mike Gockenbach,Consumer,24,2011-03-29,2014-12-29,59.608695652173914,Frequent,Very Frequent
+MG-18205,Mitch Gastineau,Corporate,29,2011-02-23,2014-12-29,50.17857142857143,Frequent,Very Frequent
+MG-7650,Matthew Grinstein,Home Office,1,2013-08-23,2013-08-23,,Occasional,Single Purchase
+MG-7680,Maureen Gastineau,Home Office,9,2013-02-11,2014-10-18,76.75,Regular,Frequent
+MG-7695,Maureen Gnade,Consumer,7,2011-03-07,2014-01-30,176.66666666666666,Regular,Regular
+MG-7875,Michael Grace,Home Office,1,2013-11-23,2013-11-23,,Occasional,Single Purchase
+MG-7890,Michael Granlund,Home Office,1,2013-12-23,2013-12-23,,Occasional,Single Purchase
+MG-8145,Mike Gockenbach,Consumer,3,2011-04-27,2014-03-25,531.5,Occasional,Occasional
+MG-8205,Mitch Gastineau,Corporate,7,2011-05-27,2014-12-30,218.83333333333334,Regular,Regular
+MH-17290,Marc Harrigan,Home Office,25,2011-01-22,2014-11-24,58.416666666666664,Frequent,Very Frequent
+MH-17440,Mark Haberlin,Corporate,25,2011-02-05,2014-12-23,59.041666666666664,Frequent,Very Frequent
+MH-17455,Mark Hamilton,Consumer,27,2011-03-11,2014-11-07,51.42307692307692,Frequent,Very Frequent
+MH-17620,Matt Hagelstein,Corporate,20,2011-02-16,2014-12-08,73.21052631578948,Frequent,Frequent
+MH-17785,Maya Herman,Corporate,26,2011-01-04,2014-12-31,58.28,Frequent,Very Frequent
+MH-18025,Michelle Huthwaite,Consumer,19,2011-07-08,2014-12-11,69.55555555555556,Frequent,Frequent
+MH-18115,Mick Hernandez,Home Office,26,2011-08-06,2014-12-26,49.52,Frequent,Very Frequent
+MH-7290,Marc Harrigan,Home Office,3,2012-09-04,2012-12-24,55.5,Occasional,Very Frequent
+MH-7440,Mark Haberlin,Corporate,8,2011-05-13,2014-09-26,176.0,Regular,Regular
+MH-7455,Mark Hamilton,Consumer,10,2011-12-16,2014-09-30,113.22222222222223,Frequent,Frequent
+MH-7620,Matt Hagelstein,Corporate,7,2011-09-27,2014-04-30,157.66666666666666,Regular,Regular
+MH-7785,Maya Herman,Corporate,9,2011-08-05,2014-12-24,154.625,Regular,Regular
+MH-8025,Michelle Huthwaite,Consumer,9,2011-05-13,2014-12-17,164.25,Regular,Regular
+MH-8115,Mick Hernandez,Home Office,7,2011-09-27,2014-11-03,188.83333333333334,Regular,Regular
+MJ-17740,Max Jones,Consumer,26,2011-04-27,2014-12-10,52.92,Frequent,Very Frequent
+MJ-7740,Max Jones,Consumer,4,2013-06-07,2014-07-25,137.66666666666666,Regular,Regular
+MK-17905,Michael Kennedy,Corporate,31,2011-05-10,2014-12-10,43.666666666666664,Frequent,Very Frequent
+MK-18160,Mike Kennedy,Consumer,20,2011-02-25,2014-12-09,72.78947368421052,Frequent,Frequent
+MK-7905,Michael Kennedy,Corporate,11,2011-01-19,2014-08-04,129.3,Frequent,Regular
+MK-8160,Mike Kennedy,Consumer,10,2011-09-21,2014-11-21,128.55555555555554,Frequent,Regular
+ML-17395,Marina Lichtenstein,Corporate,25,2011-02-15,2014-12-31,58.958333333333336,Frequent,Very Frequent
+ML-17410,Maris LaWare,Consumer,30,2011-11-01,2014-11-28,38.724137931034484,Frequent,Very Frequent
+ML-17755,Max Ludwig,Home Office,28,2011-02-03,2014-12-30,52.81481481481482,Frequent,Very Frequent
+ML-18040,Michelle Lonsdale,Corporate,19,2011-02-18,2014-12-24,78.05555555555556,Frequent,Frequent
+ML-18265,Muhammed Lee,Consumer,26,2011-06-06,2014-09-22,48.16,Frequent,Very Frequent
+ML-7395,Marina Lichtenstein,Corporate,7,2012-02-20,2014-08-21,152.16666666666666,Regular,Regular
+ML-7410,Maris LaWare,Consumer,3,2013-03-14,2014-07-15,244.0,Occasional,Occasional
+ML-7755,Max Ludwig,Home Office,7,2011-06-22,2014-12-05,210.33333333333334,Regular,Regular
+ML-8040,Michelle Lonsdale,Corporate,7,2011-02-22,2014-11-17,227.33333333333334,Regular,Regular
+ML-8265,Muhammed Lee,Consumer,9,2012-02-22,2014-12-23,129.375,Regular,Regular
+MM-17260,Magdelene Morse,Consumer,26,2011-04-06,2014-12-27,54.44,Frequent,Very Frequent
+MM-17920,Michael Moore,Consumer,33,2011-01-14,2014-12-24,45.0,Frequent,Very Frequent
+MM-18055,Michelle Moray,Consumer,25,2011-03-11,2014-12-16,57.333333333333336,Frequent,Very Frequent
+MM-18280,Muhammed MacIntyre,Corporate,25,2011-01-21,2014-12-19,59.5,Frequent,Very Frequent
+MM-7260,Magdelene Morse,Consumer,5,2011-01-02,2014-08-22,332.0,Regular,Occasional
+MM-7920,Michael Moore,Consumer,6,2012-08-30,2014-12-03,165.0,Regular,Regular
+MM-8055,Michelle Moray,Consumer,8,2011-07-20,2014-11-28,175.28571428571428,Regular,Regular
+MM-8280,Muhammed MacIntyre,Corporate,10,2011-02-14,2014-10-21,149.44444444444446,Frequent,Regular
+MN-17935,Michael Nguyen,Consumer,21,2011-02-17,2014-12-23,70.25,Frequent,Frequent
+MN-7935,Michael Nguyen,Consumer,6,2012-02-28,2014-12-01,201.4,Regular,Regular
+MO-17500,Mary O'Rourke,Consumer,24,2011-02-23,2014-11-25,59.608695652173914,Frequent,Very Frequent
+MO-17800,Meg O'Connel,Home Office,25,2011-02-10,2014-12-25,58.916666666666664,Frequent,Very Frequent
+MO-17950,Michael Oakman,Consumer,14,2011-08-17,2014-12-25,94.3076923076923,Frequent,Frequent
+MO-7500,Mary O'Rourke,Consumer,5,2011-02-10,2014-03-25,284.75,Regular,Occasional
+MO-7800,Meg O'Connel,Home Office,9,2011-11-23,2014-12-17,140.0,Regular,Regular
+MO-7950,Michael Oakman,Consumer,3,2012-11-06,2014-09-24,343.5,Occasional,Occasional
+MP-17470,Mark Packer,Home Office,28,2011-03-30,2014-12-26,50.629629629629626,Frequent,Very Frequent
+MP-17965,Michael Paige,Corporate,39,2011-01-22,2014-12-04,37.1578947368421,Frequent,Very Frequent
+MP-18175,Mike Pelletier,Home Office,36,2011-03-28,2014-12-15,38.8,Frequent,Very Frequent
+MP-7470,Mark Packer,Home Office,2,2012-08-09,2013-07-06,331.0,Occasional,Occasional
+MP-7965,Michael Paige,Corporate,8,2011-09-15,2014-06-18,143.85714285714286,Regular,Regular
+MP-8175,Mike Pelletier,Home Office,6,2012-08-16,2014-10-02,155.4,Regular,Regular
+MR-17545,Mathew Reese,Home Office,23,2011-07-28,2014-09-25,52.5,Frequent,Very Frequent
+MR-7545,Mathew Reese,Home Office,6,2011-10-13,2014-09-22,215.0,Regular,Regular
+MS-17365,Maribeth Schnelling,Consumer,34,2011-01-07,2014-12-26,43.90909090909091,Frequent,Very Frequent
+MS-17530,MaryBeth Skach,Consumer,25,2011-06-24,2014-12-16,52.958333333333336,Frequent,Very Frequent
+MS-17710,Maurice Satty,Consumer,26,2011-03-08,2014-12-02,54.6,Frequent,Very Frequent
+MS-17770,Maxwell Schwartz,Consumer,36,2011-05-18,2014-11-27,36.82857142857143,Frequent,Very Frequent
+MS-17830,Melanie Seite,Consumer,26,2011-01-10,2014-12-08,57.12,Frequent,Very Frequent
+MS-17980,Michael Stewart,Corporate,27,2011-03-21,2014-12-05,52.11538461538461,Frequent,Very Frequent
+MS-7365,Maribeth Schnelling,Consumer,5,2012-11-22,2014-09-11,164.5,Regular,Regular
+MS-7530,MaryBeth Skach,Consumer,8,2012-06-07,2014-11-10,126.57142857142857,Regular,Regular
+MS-7710,Maurice Satty,Consumer,8,2012-06-18,2014-10-29,123.28571428571429,Regular,Regular
+MS-7770,Maxwell Schwartz,Consumer,6,2011-12-12,2014-09-24,203.4,Regular,Regular
+MS-7830,Melanie Seite,Consumer,8,2012-03-28,2014-12-27,143.42857142857142,Regular,Regular
+MS-7980,Michael Stewart,Corporate,5,2012-11-24,2014-12-25,190.25,Regular,Regular
+MT-17815,Meg Tillman,Consumer,27,2011-03-29,2014-11-12,50.92307692307692,Frequent,Very Frequent
+MT-18070,Michelle Tran,Home Office,24,2011-07-06,2014-08-26,49.869565217391305,Frequent,Very Frequent
+MT-7815,Meg Tillman,Consumer,6,2011-09-23,2014-07-08,203.8,Regular,Regular
+MT-8070,Michelle Tran,Home Office,7,2011-06-07,2014-02-11,163.33333333333334,Regular,Regular
+MV-17485,Mark Van Huff,Consumer,27,2011-01-21,2014-12-15,54.76923076923077,Frequent,Very Frequent
+MV-18190,Mike Vittorini,Consumer,30,2011-01-31,2014-12-12,48.6551724137931,Frequent,Very Frequent
+MV-7485,Mark Van Huff,Consumer,5,2011-04-05,2013-09-17,224.0,Regular,Regular
+MV-8190,Mike Vittorini,Consumer,8,2012-01-18,2014-12-24,153.0,Regular,Regular
+MW-18220,Mitch Webber,Consumer,28,2011-01-24,2014-12-14,52.592592592592595,Frequent,Very Frequent
+MW-18235,Mitch Willingham,Corporate,24,2011-03-03,2014-12-15,60.130434782608695,Frequent,Frequent
+MW-8220,Mitch Webber,Consumer,8,2011-07-19,2014-11-17,173.85714285714286,Regular,Regular
+MW-8235,Mitch Willingham,Corporate,6,2011-12-12,2014-12-31,223.0,Regular,Regular
+MY-17380,Maribeth Yedwab,Corporate,28,2011-06-27,2014-12-02,46.44444444444444,Frequent,Very Frequent
+MY-18295,Muhammed Yedwab,Corporate,29,2011-01-14,2014-12-31,51.67857142857143,Frequent,Very Frequent
+MY-7380,Maribeth Yedwab,Corporate,4,2011-05-05,2014-02-12,338.0,Regular,Occasional
+MY-8295,Muhammed Yedwab,Corporate,10,2011-04-25,2014-11-18,144.77777777777777,Frequent,Regular
+MZ-17335,Maria Zettner,Home Office,26,2011-04-15,2014-12-10,53.4,Frequent,Very Frequent
+MZ-17515,Mary Zewe,Corporate,25,2011-03-02,2014-12-08,57.375,Frequent,Very Frequent
+MZ-7335,Maria Zettner,Home Office,5,2013-05-01,2014-09-10,124.25,Regular,Regular
+MZ-7515,Mary Zewe,Corporate,9,2012-03-23,2014-10-14,116.875,Regular,Frequent
+NB-18580,Nicole Brennan,Corporate,10,2011-09-26,2013-10-05,82.22222222222223,Frequent,Frequent
+NB-18655,Nona Balk,Corporate,22,2011-10-13,2014-12-12,55.04761904761905,Frequent,Very Frequent
+NB-8580,Nicole Brennan,Corporate,7,2011-06-27,2013-10-29,142.5,Regular,Regular
+NB-8655,Nona Balk,Corporate,5,2011-01-29,2014-09-12,330.5,Regular,Occasional
+NC-18340,Nat Carroll,Consumer,22,2011-03-30,2014-12-26,65.0952380952381,Frequent,Frequent
+NC-18415,Nathan Cano,Consumer,19,2011-05-03,2014-11-22,72.16666666666667,Frequent,Frequent
+NC-18535,Nick Crebassa,Corporate,22,2011-06-21,2014-12-25,61.095238095238095,Frequent,Frequent
+NC-18625,Noah Childs,Corporate,29,2011-04-27,2014-12-11,47.285714285714285,Frequent,Very Frequent
+NC-8340,Nat Carroll,Consumer,9,2011-01-26,2014-11-26,175.0,Regular,Regular
+NC-8415,Nathan Cano,Consumer,5,2011-09-20,2014-09-16,273.0,Regular,Occasional
+NC-8535,Nick Crebassa,Corporate,7,2011-04-05,2014-08-15,204.66666666666666,Regular,Regular
+NC-8625,Noah Childs,Corporate,2,2011-11-02,2013-09-26,694.0,Occasional,Occasional
+ND-18370,Natalie DeCherney,Consumer,23,2011-01-14,2014-12-19,65.22727272727273,Frequent,Frequent
+ND-18460,Neil Ducich,Corporate,22,2011-02-07,2014-12-26,67.52380952380952,Frequent,Frequent
+ND-8370,Natalie DeCherney,Consumer,6,2011-03-18,2014-11-28,270.2,Regular,Occasional
+ND-8460,Neil Ducich,Corporate,10,2011-10-10,2014-12-23,130.0,Frequent,Regular
+NF-18385,Natalie Fritzler,Consumer,32,2011-02-12,2014-12-24,45.516129032258064,Frequent,Very Frequent
+NF-18475,Neil Französisch,Home Office,22,2011-03-14,2014-12-25,65.80952380952381,Frequent,Frequent
+NF-18595,Nicole Fjeld,Home Office,22,2011-01-08,2014-12-20,68.66666666666667,Frequent,Frequent
+NF-8385,Natalie Fritzler,Consumer,11,2011-12-08,2014-12-30,111.8,Frequent,Frequent
+NF-8475,Neil Französisch,Home Office,7,2012-06-29,2014-11-18,145.33333333333334,Regular,Regular
+NF-8595,Nicole Fjeld,Home Office,5,2011-05-09,2013-08-06,205.0,Regular,Regular
+NG-18355,Nat Gilpin,Corporate,21,2011-02-09,2014-11-13,68.65,Frequent,Frequent
+NG-18430,Nathan Gelder,Consumer,28,2011-06-30,2014-12-04,46.407407407407405,Frequent,Very Frequent
+NG-8355,Nat Gilpin,Corporate,7,2011-01-03,2014-09-19,225.83333333333334,Regular,Regular
+NG-8430,Nathan Gelder,Consumer,8,2011-03-31,2014-12-13,193.28571428571428,Regular,Regular
+NH-18610,Nicole Hansen,Corporate,22,2011-03-02,2014-12-11,65.71428571428571,Frequent,Frequent
+NH-8610,Nicole Hansen,Corporate,6,2012-06-05,2014-12-26,186.8,Regular,Regular
+NK-18490,Neil Knudson,Home Office,24,2011-06-07,2014-12-05,55.52173913043478,Frequent,Very Frequent
+NK-8490,Neil Knudson,Home Office,4,2011-10-13,2014-06-08,323.0,Regular,Occasional
+NL-18310,Nancy Lomonaco,Home Office,25,2011-04-18,2014-12-06,55.333333333333336,Frequent,Very Frequent
+NL-8310,Nancy Lomonaco,Home Office,2,2012-11-11,2013-06-04,205.0,Occasional,Regular
+NM-18445,Nathan Mautz,Home Office,32,2011-01-26,2014-12-01,45.32258064516129,Frequent,Very Frequent
+NM-18520,Neoma Murray,Consumer,27,2011-03-11,2014-12-12,52.76923076923077,Frequent,Very Frequent
+NM-8445,Nathan Mautz,Home Office,9,2011-04-04,2014-11-28,166.75,Regular,Regular
+NM-8520,Neoma Murray,Consumer,1,2014-07-26,2014-07-26,,Occasional,Single Purchase
+NP-18325,Naresj Patel,Consumer,25,2011-03-07,2014-12-30,58.083333333333336,Frequent,Very Frequent
+NP-18670,Nora Paige,Consumer,19,2011-10-28,2014-11-03,61.22222222222222,Frequent,Frequent
+NP-18685,Nora Pelletier,Home Office,30,2011-03-07,2014-12-17,47.62068965517241,Frequent,Very Frequent
+NP-18700,Nora Preis,Consumer,27,2011-09-05,2014-12-03,45.57692307692308,Frequent,Very Frequent
+NP-8325,Naresj Patel,Consumer,8,2012-08-09,2014-12-16,122.71428571428571,Regular,Regular
+NP-8670,Nora Paige,Consumer,6,2012-03-29,2014-05-19,156.2,Regular,Regular
+NP-8685,Nora Pelletier,Home Office,4,2012-11-09,2014-09-08,222.66666666666666,Regular,Regular
+NP-8700,Nora Preis,Consumer,6,2012-11-02,2014-11-24,150.4,Regular,Regular
+NR-18550,Nick Radford,Consumer,26,2011-06-07,2014-12-29,52.04,Frequent,Very Frequent
+NR-8550,Nick Radford,Consumer,8,2012-03-23,2014-12-17,142.71428571428572,Regular,Regular
+NS-18505,Neola Schneider,Consumer,25,2011-01-27,2014-12-25,59.5,Frequent,Very Frequent
+NS-18640,Noel Staavos,Corporate,37,2011-06-25,2014-11-25,34.69444444444444,Frequent,Very Frequent
+NS-8505,Neola Schneider,Consumer,5,2011-08-10,2014-12-18,306.5,Regular,Occasional
+NS-8640,Noel Staavos,Corporate,8,2011-10-12,2014-11-14,161.28571428571428,Regular,Regular
+NW-18400,Natalie Webber,Consumer,26,2011-02-07,2014-07-12,50.04,Frequent,Very Frequent
+NW-8400,Natalie Webber,Consumer,7,2011-03-02,2014-09-05,213.83333333333334,Regular,Regular
+NZ-18565,Nick Zandusky,Home Office,26,2011-06-01,2014-10-07,48.96,Frequent,Very Frequent
+NZ-8565,Nick Zandusky,Home Office,4,2012-08-08,2014-09-23,258.6666666666667,Regular,Occasional
+ON-18715,Odella Nelson,Corporate,33,2011-02-16,2014-11-14,42.71875,Frequent,Very Frequent
+ON-8715,Odella Nelson,Corporate,5,2011-05-16,2013-09-28,216.5,Regular,Regular
+OT-18730,Olvera Toch,Consumer,32,2011-09-22,2014-11-28,37.516129032258064,Frequent,Very Frequent
+OT-8730,Olvera Toch,Consumer,4,2011-12-20,2014-05-03,288.3333333333333,Regular,Occasional
+PA-19060,Pete Armstrong,Home Office,21,2011-04-01,2014-12-08,67.35,Frequent,Frequent
+PA-9060,Pete Armstrong,Home Office,6,2011-02-15,2014-07-07,247.6,Regular,Occasional
+PB-18805,Patrick Bzostek,Home Office,19,2011-07-19,2014-12-23,69.61111111111111,Frequent,Frequent
+PB-19105,Peter Bühler,Consumer,16,2011-01-12,2014-11-04,92.8,Frequent,Frequent
+PB-19150,Philip Brown,Consumer,33,2011-06-24,2014-12-26,40.03125,Frequent,Very Frequent
+PB-19210,Phillip Breyer,Corporate,27,2011-04-26,2014-12-23,51.42307692307692,Frequent,Very Frequent
+PB-8805,Patrick Bzostek,Home Office,9,2011-11-09,2014-09-02,128.5,Regular,Regular
+PB-9105,Peter Bühler,Consumer,4,2014-04-01,2014-12-31,91.33333333333333,Regular,Frequent
+PB-9150,Philip Brown,Consumer,10,2011-06-29,2014-11-20,137.77777777777777,Frequent,Regular
+PB-9210,Phillip Breyer,Corporate,7,2011-08-11,2014-02-27,155.16666666666666,Regular,Regular
+PC-18745,Pamela Coakley,Corporate,21,2011-04-02,2014-12-29,68.35,Frequent,Frequent
+PC-19000,Pauline Chand,Home Office,18,2011-04-06,2014-12-10,79.05882352941177,Frequent,Frequent
+PC-8745,Pamela Coakley,Corporate,5,2012-01-02,2014-11-04,259.25,Regular,Occasional
+PC-9000,Pauline Chand,Home Office,4,2012-04-02,2013-06-07,143.66666666666666,Regular,Regular
+PF-19120,Peter Fuller,Consumer,28,2011-03-16,2014-10-08,48.22222222222222,Frequent,Very Frequent
+PF-19165,Philip Fox,Consumer,36,2011-01-11,2014-10-01,38.82857142857143,Frequent,Very Frequent
+PF-19225,Phillip Flathmann,Consumer,30,2011-10-31,2014-12-29,39.827586206896555,Frequent,Very Frequent
+PF-9120,Peter Fuller,Consumer,10,2012-01-19,2014-10-09,110.44444444444444,Frequent,Frequent
+PF-9165,Philip Fox,Consumer,7,2011-06-15,2014-11-27,210.16666666666666,Regular,Regular
+PF-9225,Phillip Flathmann,Consumer,7,2011-08-05,2014-12-17,205.0,Regular,Regular
+PG-18820,Patrick Gardner,Consumer,35,2011-05-09,2014-12-11,38.588235294117645,Frequent,Very Frequent
+PG-18895,Paul Gonzalez,Consumer,28,2011-02-22,2014-12-29,52.074074074074076,Frequent,Very Frequent
+PG-8820,Patrick Gardner,Consumer,6,2011-01-19,2014-12-01,282.4,Regular,Occasional
+PG-8895,Paul Gonzalez,Consumer,6,2011-03-31,2014-03-07,214.4,Regular,Regular
+PH-18790,Patricia Hirasaki,Home Office,19,2011-04-21,2014-11-04,71.83333333333333,Frequent,Frequent
+PH-8790,Patricia Hirasaki,Home Office,8,2011-02-22,2014-09-08,184.85714285714286,Regular,Regular
+PJ-18835,Patrick Jones,Corporate,19,2011-05-05,2014-11-22,72.05555555555556,Frequent,Frequent
+PJ-19015,Pauline Johnson,Consumer,22,2011-04-07,2014-12-12,64.04761904761905,Frequent,Frequent
+PJ-8835,Patrick Jones,Corporate,6,2012-05-10,2014-11-19,184.6,Regular,Regular
+PJ-9015,Pauline Johnson,Consumer,8,2011-06-15,2014-06-18,157.0,Regular,Regular
+PK-18910,Paul Knutson,Home Office,16,2011-04-04,2014-09-24,84.6,Frequent,Frequent
+PK-19075,Pete Kriz,Consumer,29,2011-06-25,2014-12-23,45.607142857142854,Frequent,Very Frequent
+PK-8910,Paul Knutson,Home Office,4,2012-03-09,2014-09-01,302.0,Regular,Occasional
+PK-9075,Pete Kriz,Consumer,3,2013-02-19,2013-08-24,93.0,Occasional,Frequent
+PL-18925,Paul Lucas,Home Office,20,2011-02-10,2014-12-16,73.94736842105263,Frequent,Frequent
+PL-8925,Paul Lucas,Home Office,3,2013-04-02,2014-11-12,294.5,Occasional,Occasional
+PM-18940,Paul MacIntyre,Consumer,23,2011-01-10,2014-12-10,65.0,Frequent,Frequent
+PM-19135,Peter McVee,Home Office,22,2011-06-30,2014-12-19,60.38095238095238,Frequent,Frequent
+PM-8940,Paul MacIntyre,Consumer,9,2011-05-05,2014-11-06,160.125,Regular,Regular
+PM-9135,Peter McVee,Home Office,6,2011-03-11,2014-03-05,218.0,Regular,Regular
+PN-18775,Parhena Norris,Home Office,33,2011-08-09,2014-12-16,38.28125,Frequent,Very Frequent
+PN-8775,Parhena Norris,Home Office,5,2011-09-02,2014-11-08,290.75,Regular,Occasional
+PO-18850,Patrick O'Brill,Consumer,41,2011-01-26,2014-12-27,35.775,Frequent,Very Frequent
+PO-18865,Patrick O'Donnell,Consumer,35,2011-01-10,2014-12-31,42.6764705882353,Frequent,Very Frequent
+PO-19180,Philisse Overcash,Home Office,24,2012-08-11,2014-07-24,30.956521739130434,Frequent,Very Frequent
+PO-19195,Phillina Ober,Home Office,21,2011-01-05,2014-10-06,68.5,Frequent,Frequent
+PO-8850,Patrick O'Brill,Consumer,4,2011-02-01,2014-08-26,434.0,Regular,Occasional
+PO-8865,Patrick O'Donnell,Consumer,6,2011-08-18,2014-01-13,175.8,Regular,Regular
+PO-9180,Philisse Overcash,Home Office,9,2011-02-10,2014-12-02,173.875,Regular,Regular
+PO-9195,Phillina Ober,Home Office,8,2011-03-16,2014-11-28,193.28571428571428,Regular,Regular
+PP-18955,Paul Prost,Home Office,30,2011-08-18,2014-11-07,40.58620689655172,Frequent,Very Frequent
+PP-8955,Paul Prost,Home Office,3,2011-06-03,2014-12-17,646.5,Occasional,Occasional
+PR-18880,Patrick Ryan,Consumer,29,2011-04-15,2014-12-06,47.535714285714285,Frequent,Very Frequent
+PR-8880,Patrick Ryan,Consumer,5,2011-07-16,2014-06-18,267.0,Regular,Occasional
+PS-18760,Pamela Stobb,Consumer,28,2011-05-10,2014-12-02,48.22222222222222,Frequent,Very Frequent
+PS-18970,Paul Stevenson,Home Office,33,2011-01-22,2014-12-04,44.125,Frequent,Very Frequent
+PS-19045,Penelope Sewall,Home Office,26,2011-04-16,2014-12-11,53.4,Frequent,Very Frequent
+PS-8760,Pamela Stobb,Consumer,5,2011-09-13,2014-01-18,214.5,Regular,Regular
+PS-8970,Paul Stevenson,Home Office,4,2011-11-28,2014-08-29,335.0,Regular,Occasional
+PS-9045,Penelope Sewall,Home Office,7,2011-08-30,2014-10-31,193.0,Regular,Regular
+PT-19090,Pete Takahito,Consumer,25,2011-09-12,2014-12-25,50.0,Frequent,Very Frequent
+PT-9090,Pete Takahito,Consumer,5,2012-07-28,2014-12-29,221.0,Regular,Regular
+PV-18985,Paul Van Hugh,Home Office,28,2011-07-12,2014-12-23,46.666666666666664,Frequent,Very Frequent
+PV-8985,Paul Van Hugh,Home Office,6,2011-08-29,2014-08-09,215.2,Regular,Regular
+PW-19030,Pauline Webber,Corporate,31,2011-01-19,2014-12-24,47.833333333333336,Frequent,Very Frequent
+PW-19240,Pierre Wener,Consumer,24,2011-05-30,2014-12-30,56.95652173913044,Frequent,Very Frequent
+PW-9030,Pauline Webber,Corporate,7,2012-04-27,2014-11-04,153.5,Regular,Regular
+PW-9240,Pierre Wener,Consumer,7,2011-03-04,2014-10-31,222.83333333333334,Regular,Regular
+QJ-19255,Quincy Jones,Corporate,23,2011-02-10,2014-12-06,63.40909090909091,Frequent,Frequent
+QJ-9255,Quincy Jones,Corporate,5,2011-06-22,2014-10-31,306.75,Regular,Occasional
+RA-19285,Ralph Arnett,Consumer,24,2011-06-27,2014-12-26,55.56521739130435,Frequent,Very Frequent
+RA-19885,Ruben Ausman,Corporate,23,2011-04-08,2014-11-18,60.0,Frequent,Very Frequent
+RA-19915,Russell Applegate,Consumer,27,2011-01-04,2014-12-19,55.57692307692308,Frequent,Very Frequent
+RA-19945,Ryan Akin,Consumer,23,2011-08-29,2014-12-30,55.40909090909091,Frequent,Very Frequent
+RA-9285,Ralph Arnett,Consumer,14,2011-03-28,2014-04-21,86.15384615384616,Frequent,Frequent
+RA-9885,Ruben Ausman,Corporate,8,2011-09-09,2014-08-28,154.85714285714286,Regular,Regular
+RA-9915,Russell Applegate,Consumer,2,2013-05-23,2014-08-14,448.0,Occasional,Occasional
+RA-9945,Ryan Akin,Consumer,9,2011-01-27,2014-12-11,176.75,Regular,Regular
+RB-19330,Randy Bradley,Consumer,32,2011-06-14,2014-12-16,41.32258064516129,Frequent,Very Frequent
+RB-19360,Raymond Buch,Consumer,25,2011-06-04,2014-12-11,53.583333333333336,Frequent,Very Frequent
+RB-19435,Richard Bierner,Consumer,28,2011-01-18,2014-12-12,52.74074074074074,Frequent,Very Frequent
+RB-19465,Rick Bensley,Home Office,36,2011-03-14,2014-12-31,39.65714285714286,Frequent,Very Frequent
+RB-19570,Rob Beeghly,Consumer,25,2011-10-12,2014-12-11,48.166666666666664,Frequent,Very Frequent
+RB-19645,Robert Barroso,Corporate,22,2011-08-23,2014-08-03,51.23809523809524,Frequent,Very Frequent
+RB-19705,Roger Barcio,Home Office,16,2011-03-03,2014-12-15,92.2,Frequent,Frequent
+RB-19795,Ross Baird,Home Office,35,2011-01-15,2014-11-29,41.588235294117645,Frequent,Very Frequent
+RB-9330,Randy Bradley,Consumer,8,2011-01-20,2014-09-10,189.85714285714286,Regular,Regular
+RB-9360,Raymond Buch,Consumer,4,2011-08-29,2014-09-29,375.6666666666667,Regular,Occasional
+RB-9435,Richard Bierner,Consumer,6,2011-05-02,2014-05-29,224.6,Regular,Regular
+RB-9465,Rick Bensley,Home Office,3,2011-09-07,2014-03-19,462.0,Occasional,Occasional
+RB-9570,Rob Beeghly,Consumer,5,2011-11-21,2013-10-11,172.5,Regular,Regular
+RB-9645,Robert Barroso,Corporate,3,2011-12-27,2014-05-06,430.5,Occasional,Occasional
+RB-9705,Roger Barcio,Home Office,12,2011-05-07,2014-08-04,107.72727272727273,Frequent,Frequent
+RB-9795,Ross Baird,Home Office,5,2013-02-21,2014-12-01,162.0,Regular,Regular
+RC-19825,Roy Collins,Consumer,25,2011-01-11,2014-09-04,55.5,Frequent,Very Frequent
+RC-19960,Ryan Crowe,Consumer,22,2011-01-21,2014-12-09,67.52380952380952,Frequent,Frequent
+RC-9825,Roy Collins,Consumer,1,2012-12-20,2012-12-20,,Occasional,Single Purchase
+RC-9960,Ryan Crowe,Consumer,5,2012-07-18,2014-09-10,196.0,Regular,Regular
+RD-19480,Rick Duston,Consumer,27,2011-06-08,2014-12-31,50.07692307692308,Frequent,Very Frequent
+RD-19585,Rob Dowd,Consumer,31,2011-04-02,2014-12-06,44.8,Frequent,Very Frequent
+RD-19660,Robert Dilbeck,Home Office,21,2011-01-06,2014-09-29,68.1,Frequent,Frequent
+RD-19720,Roger Demir,Consumer,30,2011-05-02,2014-12-10,45.44827586206897,Frequent,Very Frequent
+RD-19810,Ross DeVincentis,Home Office,30,2011-06-09,2014-12-17,44.37931034482759,Frequent,Very Frequent
+RD-19900,Ruben Dartt,Consumer,29,2011-02-18,2014-11-29,49.285714285714285,Frequent,Very Frequent
+RD-19930,Russell D'Ascenzo,Consumer,22,2011-03-06,2014-11-19,64.47619047619048,Frequent,Frequent
+RD-9480,Rick Duston,Consumer,6,2011-09-13,2014-11-14,231.6,Regular,Regular
+RD-9585,Rob Dowd,Consumer,7,2012-12-20,2014-11-26,117.66666666666667,Regular,Frequent
+RD-9660,Robert Dilbeck,Home Office,9,2011-03-29,2014-12-04,168.25,Regular,Regular
+RD-9720,Roger Demir,Consumer,8,2011-01-13,2014-11-03,198.57142857142858,Regular,Regular
+RD-9810,Ross DeVincentis,Home Office,7,2013-03-04,2014-11-08,102.33333333333333,Regular,Frequent
+RD-9900,Ruben Dartt,Consumer,10,2011-01-20,2014-09-30,149.88888888888889,Frequent,Regular
+RD-9930,Russell D'Ascenzo,Consumer,11,2011-10-27,2014-12-03,113.3,Frequent,Frequent
+RE-19405,Ricardo Emerson,Consumer,21,2011-03-15,2014-12-03,67.95,Frequent,Frequent
+RE-19450,Richard Eichhorn,Consumer,18,2011-06-03,2014-12-08,75.52941176470588,Frequent,Frequent
+RE-9405,Ricardo Emerson,Consumer,6,2013-06-27,2014-10-21,96.2,Regular,Frequent
+RE-9450,Richard Eichhorn,Consumer,12,2011-10-31,2014-12-16,103.81818181818181,Frequent,Frequent
+RF-19345,Randy Ferguson,Corporate,27,2011-03-01,2014-10-28,51.42307692307692,Frequent,Very Frequent
+RF-19735,Roland Fjeld,Consumer,23,2011-02-23,2014-12-30,63.90909090909091,Frequent,Frequent
+RF-19840,Roy Französisch,Consumer,31,2011-04-27,2014-12-25,44.6,Frequent,Very Frequent
+RF-9345,Randy Ferguson,Corporate,5,2012-09-14,2014-12-25,208.0,Regular,Regular
+RF-9735,Roland Fjeld,Consumer,3,2014-06-05,2014-09-04,45.5,Occasional,Very Frequent
+RF-9840,Roy Französisch,Consumer,6,2011-11-21,2014-08-15,199.6,Regular,Regular
+RH-19495,Rick Hansen,Consumer,28,2011-05-02,2014-12-07,48.7037037037037,Frequent,Very Frequent
+RH-19510,Rick Huthwaite,Home Office,25,2011-02-22,2014-12-11,57.833333333333336,Frequent,Very Frequent
+RH-19555,Ritsa Hightower,Consumer,21,2011-08-19,2014-12-24,61.15,Frequent,Frequent
+RH-19600,Rob Haberlin,Consumer,21,2011-06-02,2014-12-25,65.1,Frequent,Frequent
+RH-9495,Rick Hansen,Consumer,3,2012-10-22,2014-09-26,352.0,Occasional,Occasional
+RH-9510,Rick Huthwaite,Home Office,7,2011-05-02,2013-01-30,106.5,Regular,Frequent
+RH-9555,Ritsa Hightower,Consumer,8,2011-07-19,2014-12-05,176.42857142857142,Regular,Regular
+RH-9600,Rob Haberlin,Consumer,8,2012-02-15,2014-07-11,125.28571428571429,Regular,Regular
+RK-19300,Ralph Kennedy,Consumer,26,2011-03-21,2014-10-07,51.84,Frequent,Very Frequent
+RK-9300,Ralph Kennedy,Consumer,4,2012-08-30,2014-12-03,275.0,Regular,Occasional
+RL-19615,Rob Lucas,Consumer,23,2011-02-26,2014-09-02,58.36363636363637,Frequent,Very Frequent
+RL-9615,Rob Lucas,Consumer,8,2011-10-07,2014-04-10,130.85714285714286,Regular,Regular
+RM-19375,Raymond Messe,Consumer,25,2011-04-25,2014-12-13,55.333333333333336,Frequent,Very Frequent
+RM-19675,Robert Marley,Home Office,19,2011-11-14,2014-12-27,63.27777777777778,Frequent,Frequent
+RM-19750,Roland Murray,Consumer,19,2011-03-31,2014-12-15,75.27777777777777,Frequent,Frequent
+RM-9375,Raymond Messe,Consumer,7,2011-08-03,2014-12-22,206.16666666666666,Regular,Regular
+RM-9675,Robert Marley,Home Office,8,2011-11-02,2014-11-25,159.85714285714286,Regular,Regular
+RM-9750,Roland Murray,Consumer,7,2011-09-28,2014-11-21,191.66666666666666,Regular,Regular
+RO-19780,Rose O'Brian,Consumer,29,2011-05-06,2014-11-26,46.42857142857143,Frequent,Very Frequent
+RO-9780,Rose O'Brian,Consumer,9,2011-02-25,2014-12-27,175.125,Regular,Regular
+RP-19270,Rachel Payne,Corporate,26,2011-03-31,2014-12-24,54.56,Frequent,Very Frequent
+RP-19390,Resi Pölking,Consumer,34,2011-01-29,2014-12-16,42.93939393939394,Frequent,Very Frequent
+RP-19855,Roy Phan,Corporate,27,2011-01-12,2014-12-10,54.92307692307692,Frequent,Very Frequent
+RP-9270,Rachel Payne,Corporate,6,2011-04-25,2014-03-20,212.0,Regular,Regular
+RP-9390,Resi Pölking,Consumer,7,2011-05-10,2014-04-05,176.83333333333334,Regular,Regular
+RP-9855,Roy Phan,Corporate,6,2011-12-05,2013-11-26,144.4,Regular,Regular
+RR-19315,Ralph Ritter,Consumer,21,2011-02-01,2014-12-12,70.5,Frequent,Frequent
+RR-19525,Rick Reed,Corporate,27,2011-03-12,2014-12-31,53.46153846153846,Frequent,Very Frequent
+RR-9315,Ralph Ritter,Consumer,4,2011-10-07,2014-05-13,316.3333333333333,Regular,Occasional
+RR-9525,Rick Reed,Corporate,7,2012-08-15,2014-10-03,129.83333333333334,Regular,Regular
+RS-19420,Ricardo Sperren,Corporate,28,2011-07-08,2014-10-16,44.2962962962963,Frequent,Very Frequent
+RS-19765,Roland Schwarz,Corporate,25,2011-04-07,2014-11-25,55.333333333333336,Frequent,Very Frequent
+RS-19870,Roy Skaria,Home Office,20,2011-10-19,2014-12-12,60.526315789473685,Frequent,Frequent
+RS-9420,Ricardo Sperren,Corporate,7,2011-01-10,2014-11-28,236.33333333333334,Regular,Regular
+RS-9765,Roland Schwarz,Corporate,6,2011-06-15,2014-08-30,234.4,Regular,Regular
+RS-9870,Roy Skaria,Home Office,8,2011-06-03,2014-12-11,183.85714285714286,Regular,Regular
+RW-19540,Rick Wilson,Corporate,25,2011-03-31,2014-11-19,55.375,Frequent,Very Frequent
+RW-19630,Rob Williams,Corporate,26,2011-02-16,2014-10-15,53.48,Frequent,Very Frequent
+RW-19690,Robert Waldorf,Consumer,25,2011-10-19,2014-12-16,48.083333333333336,Frequent,Very Frequent
+RW-9540,Rick Wilson,Corporate,7,2011-02-22,2014-12-05,230.33333333333334,Regular,Regular
+RW-9630,Rob Williams,Corporate,2,2011-11-04,2013-11-27,754.0,Occasional,Occasional
+RW-9690,Robert Waldorf,Consumer,8,2011-06-03,2014-09-24,172.71428571428572,Regular,Regular
+SA-10830,Sue Ann Reed,Consumer,10,2011-09-27,2014-12-21,131.22222222222223,Frequent,Regular
+SA-20830,Sue Ann Reed,Consumer,30,2011-01-25,2014-10-29,47.3448275862069,Frequent,Very Frequent
+SB-10170,Sarah Bern,Consumer,5,2013-08-31,2014-12-05,115.25,Regular,Frequent
+SB-10185,Sarah Brown,Consumer,7,2011-07-06,2014-10-14,199.33333333333334,Regular,Regular
+SB-10290,Sean Braxton,Corporate,5,2013-08-01,2014-06-23,81.5,Regular,Frequent
+SB-20170,Sarah Bern,Consumer,15,2011-06-06,2014-12-29,93.0,Frequent,Frequent
+SB-20185,Sarah Brown,Consumer,31,2011-02-28,2014-10-18,44.266666666666666,Frequent,Very Frequent
+SB-20290,Sean Braxton,Corporate,22,2011-05-09,2014-11-20,61.476190476190474,Frequent,Frequent
+SC-10020,Sam Craven,Consumer,4,2011-11-08,2014-04-11,295.0,Regular,Occasional
+SC-10050,Sample Company A,Home Office,7,2011-08-24,2014-11-19,197.16666666666666,Regular,Regular
+SC-10095,Sanjit Chand,Consumer,7,2011-07-30,2014-05-20,170.83333333333334,Regular,Regular
+SC-10230,Scot Coram,Corporate,3,2011-03-03,2014-06-20,602.5,Occasional,Occasional
+SC-10260,Scott Cohen,Corporate,7,2012-06-26,2014-08-12,129.5,Regular,Regular
+SC-10305,Sean Christensen,Consumer,7,2012-09-21,2014-12-15,135.83333333333334,Regular,Regular
+SC-10380,Shahid Collister,Consumer,4,2011-08-05,2014-03-31,323.0,Regular,Occasional
+SC-10440,Shaun Chance,Corporate,4,2011-01-12,2014-09-30,452.3333333333333,Regular,Occasional
+SC-10575,Sonia Cooley,Consumer,2,2012-08-14,2013-12-23,496.0,Occasional,Occasional
+SC-10680,Steve Carroll,Home Office,4,2011-04-11,2014-06-25,390.3333333333333,Regular,Occasional
+SC-10695,Steve Chapman,Corporate,4,2012-08-17,2014-07-10,230.66666666666666,Regular,Regular
+SC-10725,Steven Cartwright,Consumer,7,2012-01-28,2014-10-01,162.83333333333334,Regular,Regular
+SC-10770,Stewart Carmichael,Corporate,7,2011-09-14,2014-06-30,170.0,Regular,Regular
+SC-10800,Stuart Calhoun,Consumer,2,2012-09-12,2014-01-06,481.0,Occasional,Occasional
+SC-10845,Sung Chung,Consumer,4,2011-12-12,2014-11-08,354.0,Regular,Occasional
+SC-20020,Sam Craven,Consumer,34,2011-02-21,2014-12-23,42.45454545454545,Frequent,Very Frequent
+SC-20050,Sample Company A,Home Office,30,2011-01-09,2014-11-21,48.689655172413794,Frequent,Very Frequent
+SC-20095,Sanjit Chand,Consumer,28,2011-02-13,2014-10-17,49.7037037037037,Frequent,Very Frequent
+SC-20230,Scot Coram,Corporate,25,2011-06-22,2014-12-15,53.0,Frequent,Very Frequent
+SC-20260,Scott Cohen,Corporate,26,2011-03-28,2014-12-31,54.96,Frequent,Very Frequent
+SC-20305,Sean Christensen,Consumer,26,2011-10-18,2014-12-02,45.64,Frequent,Very Frequent
+SC-20380,Shahid Collister,Consumer,37,2011-03-01,2014-12-01,38.083333333333336,Frequent,Very Frequent
+SC-20440,Shaun Chance,Corporate,25,2011-05-09,2014-12-22,55.125,Frequent,Very Frequent
+SC-20575,Sonia Cooley,Consumer,33,2011-05-21,2014-12-04,40.40625,Frequent,Very Frequent
+SC-20680,Steve Carroll,Home Office,31,2011-01-11,2014-12-10,47.63333333333333,Frequent,Very Frequent
+SC-20695,Steve Chapman,Corporate,35,2011-05-05,2014-12-22,39.029411764705884,Frequent,Very Frequent
+SC-20725,Steven Cartwright,Consumer,30,2011-06-03,2014-12-24,44.827586206896555,Frequent,Very Frequent
+SC-20770,Stewart Carmichael,Corporate,32,2011-03-11,2014-11-21,43.58064516129032,Frequent,Very Frequent
+SC-20800,Stuart Calhoun,Consumer,24,2011-01-13,2014-12-01,61.65217391304348,Frequent,Frequent
+SC-20845,Sung Chung,Consumer,24,2011-06-07,2014-12-23,56.30434782608695,Frequent,Very Frequent
+SD-10485,Shirley Daniels,Home Office,8,2012-01-28,2014-11-21,146.85714285714286,Regular,Regular
+SD-20485,Shirley Daniels,Home Office,32,2011-01-17,2014-12-16,46.096774193548384,Frequent,Very Frequent
+SE-10110,Sanjit Engle,Consumer,3,2012-06-19,2014-10-14,423.5,Occasional,Occasional
+SE-20110,Sanjit Engle,Consumer,36,2011-04-11,2014-12-22,38.6,Frequent,Very Frequent
+SF-10065,Sandra Flanagan,Consumer,8,2011-03-03,2014-05-16,167.14285714285714,Regular,Regular
+SF-10200,Sarah Foster,Consumer,8,2011-11-28,2014-08-12,141.14285714285714,Regular,Regular
+SF-10965,Sylvia Foulston,Corporate,6,2011-08-20,2014-07-04,209.8,Regular,Regular
+SF-20065,Sandra Flanagan,Consumer,21,2011-03-19,2014-11-03,66.25,Frequent,Frequent
+SF-20200,Sarah Foster,Consumer,28,2011-01-31,2014-12-26,52.77777777777778,Frequent,Very Frequent
+SF-20965,Sylvia Foulston,Corporate,17,2011-08-17,2014-11-13,74.0,Frequent,Frequent
+SG-10080,Sandra Glassco,Consumer,6,2011-05-18,2013-12-27,190.8,Regular,Regular
+SG-10470,Sheri Gordon,Consumer,3,2012-05-11,2014-08-25,418.0,Occasional,Occasional
+SG-10605,Speros Goranitis,Consumer,6,2011-05-21,2014-05-12,217.4,Regular,Regular
+SG-10890,Susan Gilcrest,Corporate,6,2012-02-20,2013-11-26,129.0,Regular,Regular
+SG-20080,Sandra Glassco,Consumer,17,2011-05-14,2014-12-28,82.75,Frequent,Frequent
+SG-20470,Sheri Gordon,Consumer,28,2011-03-12,2014-10-02,48.148148148148145,Frequent,Very Frequent
+SG-20605,Speros Goranitis,Consumer,32,2011-01-24,2014-10-17,43.935483870967744,Frequent,Very Frequent
+SG-20890,Susan Gilcrest,Corporate,22,2011-03-30,2014-12-15,64.57142857142857,Frequent,Frequent
+SH-10395,Shahid Hopkins,Consumer,4,2011-08-09,2014-10-29,392.3333333333333,Regular,Occasional
+SH-10635,Stefanie Holloman,Corporate,4,2012-04-16,2014-07-26,277.0,Regular,Occasional
+SH-19975,Sally Hughsby,Corporate,29,2011-02-28,2014-12-06,49.17857142857143,Frequent,Very Frequent
+SH-20395,Shahid Hopkins,Consumer,33,2011-01-06,2014-12-08,44.75,Frequent,Very Frequent
+SH-20635,Stefanie Holloman,Corporate,25,2011-04-20,2014-12-01,55.041666666666664,Frequent,Very Frequent
+SH-9975,Sally Hughsby,Corporate,8,2011-01-21,2014-10-28,196.57142857142858,Regular,Regular
+SJ-10125,Sanjit Jacobs,Home Office,9,2011-01-10,2014-03-12,144.625,Regular,Regular
+SJ-10215,Sarah Jordon,Consumer,9,2011-11-01,2014-11-05,137.5,Regular,Regular
+SJ-10500,Shirley Jackson,Consumer,3,2012-05-31,2014-04-01,335.0,Occasional,Occasional
+SJ-20125,Sanjit Jacobs,Home Office,30,2011-12-12,2014-11-29,37.3448275862069,Frequent,Very Frequent
+SJ-20215,Sarah Jordon,Consumer,32,2011-02-21,2014-12-03,44.54838709677419,Frequent,Very Frequent
+SJ-20500,Shirley Jackson,Consumer,26,2011-01-24,2014-07-09,50.48,Frequent,Very Frequent
+SK-19990,Sally Knutson,Consumer,19,2011-06-30,2014-12-23,70.66666666666667,Frequent,Frequent
+SK-9990,Sally Knutson,Consumer,7,2012-04-12,2014-12-01,160.5,Regular,Regular
+SL-10155,Sara Luxemburg,Home Office,14,2011-04-20,2014-07-18,91.15384615384616,Frequent,Frequent
+SL-20155,Sara Luxemburg,Home Office,32,2011-07-27,2014-12-02,39.483870967741936,Frequent,Very Frequent
+SM-10005,Sally Matthias,Consumer,8,2011-09-22,2014-09-18,156.0,Regular,Regular
+SM-10320,Sean Miller,Home Office,7,2011-06-28,2014-10-16,201.0,Regular,Regular
+SM-10905,Susan MacKendrick,Consumer,5,2012-04-23,2014-08-21,212.5,Regular,Regular
+SM-10950,Suzanne McNair,Corporate,9,2011-06-18,2014-09-18,148.5,Regular,Regular
+SM-20005,Sally Matthias,Consumer,22,2011-06-13,2014-08-06,54.76190476190476,Frequent,Very Frequent
+SM-20320,Sean Miller,Home Office,21,2011-03-18,2014-12-10,68.15,Frequent,Frequent
+SM-20905,Susan MacKendrick,Consumer,17,2011-02-07,2014-11-24,86.625,Frequent,Frequent
+SM-20950,Suzanne McNair,Corporate,29,2011-01-20,2014-12-06,50.57142857142857,Frequent,Very Frequent
+SN-10560,Skye Norling,Home Office,6,2011-02-18,2014-12-18,279.8,Regular,Occasional
+SN-10710,Steve Nguyen,Home Office,4,2011-01-14,2014-04-23,398.3333333333333,Regular,Occasional
+SN-20560,Skye Norling,Home Office,25,2011-03-18,2014-10-21,54.708333333333336,Frequent,Very Frequent
+SN-20710,Steve Nguyen,Home Office,24,2011-02-11,2014-11-17,59.78260869565217,Frequent,Very Frequent
+SO-10335,Sean O'Donnell,Consumer,4,2011-09-02,2013-11-26,272.0,Regular,Occasional
+SO-20335,Sean O'Donnell,Consumer,27,2011-04-22,2014-12-02,50.76923076923077,Frequent,Very Frequent
+SP-10545,Sibella Parks,Corporate,4,2012-10-24,2014-12-13,260.0,Regular,Occasional
+SP-10620,Stefania Perrino,Corporate,5,2011-06-20,2014-08-14,287.75,Regular,Occasional
+SP-10650,Stephanie Phelps,Corporate,6,2012-01-09,2014-07-15,183.6,Regular,Regular
+SP-10860,Sung Pak,Corporate,2,2011-07-01,2013-11-28,881.0,Occasional,Occasional
+SP-10920,Susan Pistek,Consumer,4,2012-09-10,2014-09-15,245.0,Regular,Occasional
+SP-20545,Sibella Parks,Corporate,20,2011-08-17,2014-12-15,64.0,Frequent,Frequent
+SP-20620,Stefania Perrino,Corporate,31,2011-09-08,2014-12-26,40.166666666666664,Frequent,Very Frequent
+SP-20650,Stephanie Phelps,Corporate,24,2011-02-01,2014-12-11,61.26086956521739,Frequent,Frequent
+SP-20860,Sung Pak,Corporate,26,2011-02-11,2014-11-07,54.6,Frequent,Very Frequent
+SP-20920,Susan Pistek,Consumer,28,2011-09-08,2014-12-25,44.592592592592595,Frequent,Very Frequent
+SR-10425,Sharelle Roach,Home Office,5,2013-03-09,2014-11-17,154.5,Regular,Regular
+SR-10740,Steven Roelle,Home Office,4,2012-03-24,2014-12-10,330.3333333333333,Regular,Occasional
+SR-20425,Sharelle Roach,Home Office,19,2011-01-14,2014-12-23,79.94444444444444,Frequent,Frequent
+SR-20740,Steven Roelle,Home Office,33,2011-02-21,2014-12-08,43.3125,Frequent,Very Frequent
+SS-10140,Saphhira Shifley,Corporate,7,2012-01-04,2014-12-02,177.16666666666666,Regular,Regular
+SS-10410,Shahid Shariari,Consumer,10,2011-11-17,2014-12-05,123.77777777777777,Frequent,Regular
+SS-10515,Shirley Schmidt,Home Office,3,2011-08-05,2013-02-25,285.0,Occasional,Occasional
+SS-10590,Sonia Sunley,Consumer,3,2011-08-12,2014-12-03,604.5,Occasional,Occasional
+SS-10875,Sung Shariari,Consumer,4,2012-06-06,2014-04-25,229.33333333333334,Regular,Regular
+SS-20140,Saphhira Shifley,Corporate,32,2011-03-09,2014-12-16,44.45161290322581,Frequent,Very Frequent
+SS-20410,Shahid Shariari,Consumer,27,2011-05-30,2014-11-28,49.15384615384615,Frequent,Very Frequent
+SS-20515,Shirley Schmidt,Home Office,19,2011-07-14,2014-12-31,70.33333333333333,Frequent,Frequent
+SS-20590,Sonia Sunley,Consumer,26,2011-08-05,2014-12-26,49.56,Frequent,Very Frequent
+SS-20875,Sung Shariari,Consumer,21,2011-01-22,2014-12-17,71.25,Frequent,Frequent
+ST-10530,Shui Tom,Consumer,6,2011-10-31,2014-09-27,212.4,Regular,Regular
+ST-20530,Shui Tom,Consumer,32,2011-02-09,2014-12-25,45.645161290322584,Frequent,Very Frequent
+SU-10665,Stephanie Ulpright,Home Office,6,2012-11-27,2014-11-13,143.2,Regular,Regular
+SU-20665,Stephanie Ulpright,Home Office,23,2011-06-07,2014-12-27,59.04545454545455,Frequent,Very Frequent
+SV-10365,Seth Vernon,Consumer,5,2012-06-07,2014-07-01,188.5,Regular,Regular
+SV-10785,Stewart Visinsky,Consumer,7,2011-01-07,2014-12-10,238.83333333333334,Regular,Regular
+SV-10815,Stuart Van,Corporate,9,2012-08-13,2014-12-23,107.75,Regular,Frequent
+SV-10935,Susan Vittorini,Consumer,3,2011-03-16,2014-12-20,687.5,Occasional,Occasional
+SV-20365,Seth Vernon,Consumer,31,2011-01-12,2014-10-05,45.4,Frequent,Very Frequent
+SV-20785,Stewart Visinsky,Consumer,27,2011-01-03,2014-12-09,55.23076923076923,Frequent,Very Frequent
+SV-20815,Stuart Van,Corporate,24,2011-06-22,2014-11-27,54.52173913043478,Frequent,Very Frequent
+SV-20935,Susan Vittorini,Consumer,28,2011-06-03,2014-12-31,48.407407407407405,Frequent,Very Frequent
+SW-10245,Scot Wooten,Consumer,4,2011-12-26,2014-12-09,359.6666666666667,Regular,Occasional
+SW-10275,Scott Williamson,Consumer,5,2011-04-14,2014-11-12,327.0,Regular,Occasional
+SW-10350,Sean Wendt,Home Office,9,2012-11-06,2014-09-22,85.625,Regular,Frequent
+SW-10455,Shaun Weien,Consumer,9,2011-02-03,2014-12-24,177.5,Regular,Regular
+SW-10755,Steven Ward,Corporate,7,2011-09-01,2014-11-18,195.66666666666666,Regular,Regular
+SW-20245,Scot Wooten,Consumer,26,2011-04-14,2014-12-19,53.8,Frequent,Very Frequent
+SW-20275,Scott Williamson,Consumer,33,2011-02-07,2014-12-10,43.8125,Frequent,Very Frequent
+SW-20350,Sean Wendt,Home Office,21,2011-03-29,2014-12-19,68.05,Frequent,Frequent
+SW-20455,Shaun Weien,Consumer,22,2011-01-05,2014-12-24,69.0,Frequent,Frequent
+SW-20755,Steven Ward,Corporate,31,2011-06-02,2014-12-16,43.1,Frequent,Very Frequent
+SZ-10035,Sam Zeldin,Home Office,4,2011-02-22,2012-05-19,150.66666666666666,Regular,Regular
+SZ-20035,Sam Zeldin,Home Office,37,2011-03-29,2014-12-18,37.77777777777778,Frequent,Very Frequent
+TA-11385,Tom Ashbrook,Home Office,5,2012-02-22,2014-12-23,258.75,Regular,Occasional
+TA-21385,Tom Ashbrook,Home Office,25,2011-06-28,2014-12-13,52.666666666666664,Frequent,Very Frequent
+TB-11055,Ted Butterfield,Consumer,3,2012-06-16,2014-02-10,302.0,Occasional,Occasional
+TB-11175,Thomas Boland,Corporate,4,2013-07-09,2014-05-29,108.0,Regular,Frequent
+TB-11190,Thomas Brumley,Home Office,4,2013-02-28,2014-09-08,185.66666666666666,Regular,Regular
+TB-11250,Tim Brockman,Consumer,15,2011-09-15,2014-12-30,85.85714285714286,Frequent,Frequent
+TB-11280,Toby Braunhardt,Consumer,9,2011-01-01,2014-07-28,163.0,Regular,Regular
+TB-11355,Todd Boyes,Corporate,8,2012-09-27,2014-12-17,115.85714285714286,Regular,Frequent
+TB-11400,Tom Boeckenhauer,Consumer,9,2011-08-26,2014-09-11,139.0,Regular,Regular
+TB-11520,Tracy Blumstein,Consumer,11,2011-08-23,2014-12-13,120.8,Frequent,Regular
+TB-11595,Troy Blackwell,Consumer,4,2013-03-11,2014-07-22,166.0,Regular,Regular
+TB-11625,Trudy Brown,Consumer,5,2011-02-15,2013-11-28,254.25,Regular,Occasional
+TB-21055,Ted Butterfield,Consumer,29,2011-01-14,2014-11-26,50.42857142857143,Frequent,Very Frequent
+TB-21175,Thomas Boland,Corporate,27,2011-08-12,2014-11-22,46.07692307692308,Frequent,Very Frequent
+TB-21190,Thomas Brumley,Home Office,17,2011-03-25,2014-11-12,83.0,Frequent,Frequent
+TB-21250,Tim Brockman,Consumer,28,2011-08-25,2014-12-29,45.25925925925926,Frequent,Very Frequent
+TB-21280,Toby Braunhardt,Consumer,26,2011-06-03,2014-11-04,50.0,Frequent,Very Frequent
+TB-21355,Todd Boyes,Corporate,20,2011-06-07,2014-11-07,65.73684210526316,Frequent,Frequent
+TB-21400,Tom Boeckenhauer,Consumer,26,2011-01-22,2014-12-06,56.56,Frequent,Very Frequent
+TB-21520,Tracy Blumstein,Consumer,34,2011-05-07,2014-12-01,39.515151515151516,Frequent,Very Frequent
+TB-21595,Troy Blackwell,Consumer,26,2011-02-19,2014-12-03,55.32,Frequent,Very Frequent
+TB-21625,Trudy Brown,Consumer,31,2011-08-06,2014-12-01,40.43333333333333,Frequent,Very Frequent
+TC-10980,Tamara Chand,Corporate,8,2011-06-08,2014-11-14,179.28571428571428,Regular,Regular
+TC-11145,Theresa Coyne,Corporate,10,2011-09-27,2014-12-19,131.0,Frequent,Regular
+TC-11295,Toby Carlisle,Consumer,5,2011-02-14,2014-12-19,351.0,Regular,Occasional
+TC-11475,Tony Chapman,Home Office,9,2011-05-06,2014-06-10,141.375,Regular,Regular
+TC-11535,Tracy Collins,Home Office,4,2013-07-03,2013-12-26,58.666666666666664,Regular,Very Frequent
+TC-20980,Tamara Chand,Corporate,28,2011-05-06,2014-12-04,48.44444444444444,Frequent,Very Frequent
+TC-21145,Theresa Coyne,Corporate,25,2011-09-27,2014-12-20,49.166666666666664,Frequent,Very Frequent
+TC-21295,Toby Carlisle,Consumer,29,2011-05-30,2014-12-04,45.857142857142854,Frequent,Very Frequent
+TC-21475,Tony Chapman,Home Office,29,2011-06-22,2014-12-30,45.964285714285715,Frequent,Very Frequent
+TC-21535,Tracy Collins,Home Office,30,2011-09-08,2014-12-31,41.724137931034484,Frequent,Very Frequent
+TD-10995,Tamara Dahlen,Consumer,3,2013-09-27,2014-07-04,140.0,Occasional,Regular
+TD-20995,Tamara Dahlen,Consumer,25,2011-05-19,2014-12-31,55.083333333333336,Frequent,Very Frequent
+TG-11310,Toby Gnade,Consumer,3,2011-07-09,2014-07-24,555.5,Occasional,Occasional
+TG-11640,Trudy Glocke,Consumer,9,2011-09-20,2014-12-01,146.0,Regular,Regular
+TG-21310,Toby Gnade,Consumer,32,2011-02-14,2014-12-17,45.225806451612904,Frequent,Very Frequent
+TG-21640,Trudy Glocke,Consumer,33,2011-03-31,2014-12-26,42.6875,Frequent,Very Frequent
+TH-11100,Thea Hendricks,Consumer,4,2012-06-29,2014-04-22,220.66666666666666,Regular,Regular
+TH-11115,Thea Hudgings,Corporate,6,2011-08-31,2014-09-03,219.8,Regular,Regular
+TH-11235,Tiffany House,Corporate,10,2011-01-10,2014-05-15,135.66666666666666,Frequent,Regular
+TH-11550,Tracy Hopkins,Home Office,5,2011-02-25,2013-12-07,254.0,Regular,Occasional
+TH-21100,Thea Hendricks,Consumer,27,2011-03-26,2014-12-25,52.69230769230769,Frequent,Very Frequent
+TH-21115,Thea Hudgings,Corporate,25,2011-04-05,2014-11-18,55.125,Frequent,Very Frequent
+TH-21235,Tiffany House,Corporate,26,2011-05-19,2014-12-23,52.56,Frequent,Very Frequent
+TH-21550,Tracy Hopkins,Home Office,26,2011-04-05,2014-12-26,54.44,Frequent,Very Frequent
+TM-11010,Tamara Manning,Consumer,3,2012-02-23,2014-05-03,400.0,Occasional,Occasional
+TM-11490,Tony Molinari,Consumer,8,2012-11-15,2014-11-06,103.0,Regular,Frequent
+TM-21010,Tamara Manning,Consumer,27,2011-02-22,2014-10-28,51.69230769230769,Frequent,Very Frequent
+TM-21490,Tony Molinari,Consumer,27,2011-04-02,2014-11-21,51.11538461538461,Frequent,Very Frequent
+TN-11040,Tanja Norvell,Home Office,2,2012-11-22,2014-11-07,715.0,Occasional,Occasional
+TN-21040,Tanja Norvell,Home Office,29,2011-01-11,2014-12-09,51.0,Frequent,Very Frequent
+TP-11130,Theone Pippenger,Consumer,6,2012-02-21,2014-08-14,181.0,Regular,Regular
+TP-11415,Tom Prescott,Consumer,4,2011-03-01,2013-03-30,253.33333333333334,Regular,Occasional
+TP-11565,Tracy Poddar,Corporate,5,2011-12-02,2014-09-19,255.5,Regular,Occasional
+TP-21130,Theone Pippenger,Consumer,37,2011-10-15,2014-12-29,32.52777777777778,Frequent,Very Frequent
+TP-21415,Tom Prescott,Consumer,22,2011-02-09,2014-11-13,65.38095238095238,Frequent,Frequent
+TP-21565,Tracy Poddar,Corporate,30,2011-02-15,2014-12-17,48.310344827586206,Frequent,Very Frequent
+TR-11325,Toby Ritter,Consumer,4,2011-05-03,2014-07-16,390.0,Regular,Occasional
+TR-21325,Toby Ritter,Consumer,22,2011-01-20,2014-12-30,68.57142857142857,Frequent,Frequent
+TS-11085,Thais Sissman,Consumer,8,2011-03-03,2014-05-26,168.57142857142858,Regular,Regular
+TS-11160,Theresa Swint,Corporate,5,2012-04-30,2014-09-17,217.5,Regular,Regular
+TS-11205,Thomas Seio,Corporate,3,2011-07-23,2014-02-27,475.0,Occasional,Occasional
+TS-11340,Toby Swindell,Consumer,5,2011-09-22,2014-11-21,289.0,Regular,Occasional
+TS-11370,Todd Sumrall,Corporate,10,2011-01-27,2014-12-13,157.33333333333334,Frequent,Regular
+TS-11430,Tom Stivers,Corporate,7,2011-02-04,2014-09-04,218.0,Regular,Regular
+TS-11505,Tony Sayre,Consumer,4,2011-04-20,2014-03-19,354.6666666666667,Regular,Occasional
+TS-11610,Troy Staebel,Consumer,5,2011-05-18,2014-07-09,287.0,Regular,Occasional
+TS-11655,Trudy Schmidt,Consumer,6,2012-10-31,2014-06-12,117.8,Regular,Frequent
+TS-21085,Thais Sissman,Consumer,19,2011-06-11,2014-11-20,69.88888888888889,Frequent,Frequent
+TS-21160,Theresa Swint,Corporate,22,2011-02-03,2014-12-23,67.57142857142857,Frequent,Frequent
+TS-21205,Thomas Seio,Corporate,32,2011-01-12,2014-12-05,45.903225806451616,Frequent,Very Frequent
+TS-21340,Toby Swindell,Consumer,31,2011-01-20,2014-12-23,47.766666666666666,Frequent,Very Frequent
+TS-21370,Todd Sumrall,Corporate,27,2011-03-01,2014-11-25,52.5,Frequent,Very Frequent
+TS-21430,Tom Stivers,Corporate,22,2011-04-18,2014-12-12,63.523809523809526,Frequent,Frequent
+TS-21505,Tony Sayre,Consumer,27,2011-03-23,2014-12-20,52.61538461538461,Frequent,Very Frequent
+TS-21610,Troy Staebel,Consumer,30,2011-01-31,2014-12-11,48.62068965517241,Frequent,Very Frequent
+TS-21655,Trudy Schmidt,Consumer,24,2011-08-25,2014-10-08,49.56521739130435,Frequent,Very Frequent
+TT-11070,Ted Trevino,Consumer,2,2011-08-13,2014-11-24,1199.0,Occasional,Occasional
+TT-11220,Thomas Thornton,Consumer,9,2011-06-20,2014-12-26,160.625,Regular,Regular
+TT-11265,Tim Taslimi,Corporate,9,2011-11-07,2014-09-28,132.0,Regular,Regular
+TT-11460,Tonja Turnell,Home Office,8,2013-01-28,2014-11-19,94.28571428571429,Regular,Frequent
+TT-21070,Ted Trevino,Consumer,31,2011-04-26,2014-12-17,44.36666666666667,Frequent,Very Frequent
+TT-21220,Thomas Thornton,Consumer,22,2011-09-19,2014-11-24,55.333333333333336,Frequent,Very Frequent
+TT-21265,Tim Taslimi,Corporate,20,2011-05-09,2014-12-30,70.05263157894737,Frequent,Frequent
+TT-21460,Tonja Turnell,Home Office,32,2011-03-10,2014-12-19,44.516129032258064,Frequent,Very Frequent
+TW-11025,Tamara Willingham,Home Office,8,2011-08-10,2014-12-12,174.28571428571428,Regular,Regular
+TW-21025,Tamara Willingham,Home Office,27,2011-01-17,2014-11-20,53.96153846153846,Frequent,Very Frequent
+TZ-11445,Tom Zandusky,Corporate,7,2011-05-09,2013-12-28,160.66666666666666,Regular,Regular
+TZ-11580,Tracy Zic,Consumer,5,2011-04-22,2014-11-13,325.25,Regular,Occasional
+TZ-21445,Tom Zandusky,Corporate,28,2011-03-12,2014-12-23,51.18518518518518,Frequent,Very Frequent
+TZ-21580,Tracy Zic,Consumer,19,2011-02-16,2014-11-26,76.61111111111111,Frequent,Frequent
+VB-11745,Victoria Brennan,Corporate,4,2013-12-14,2014-12-27,126.0,Regular,Regular
+VB-21745,Victoria Brennan,Corporate,21,2011-06-27,2014-12-19,63.55,Frequent,Frequent
+VD-11670,Valerie Dominguez,Consumer,9,2011-09-26,2014-12-31,149.0,Regular,Regular
+VD-21670,Valerie Dominguez,Consumer,21,2011-05-02,2014-11-25,65.15,Frequent,Frequent
+VF-11715,Vicky Freymann,Home Office,4,2011-04-15,2014-09-28,420.6666666666667,Regular,Occasional
+VF-21715,Vicky Freymann,Home Office,24,2011-03-01,2014-12-18,60.34782608695652,Frequent,Frequent
+VG-11790,Vivek Gonzalez,Consumer,4,2012-11-12,2014-08-06,210.66666666666666,Regular,Regular
+VG-11805,Vivek Grady,Corporate,4,2012-06-12,2014-08-18,265.6666666666667,Regular,Occasional
+VG-21790,Vivek Gonzalez,Consumer,27,2011-01-18,2014-09-12,51.26923076923077,Frequent,Very Frequent
+VG-21805,Vivek Grady,Corporate,23,2011-06-16,2014-12-29,58.72727272727273,Frequent,Very Frequent
+VM-11685,Valerie Mitchum,Home Office,6,2012-03-29,2014-12-18,198.8,Regular,Regular
+VM-11835,Vivian Mathis,Consumer,3,2011-10-20,2014-12-23,580.0,Occasional,Occasional
+VM-21685,Valerie Mitchum,Home Office,32,2011-03-25,2014-11-29,43.38709677419355,Frequent,Very Frequent
+VM-21835,Vivian Mathis,Consumer,20,2011-01-17,2014-09-11,70.15789473684211,Frequent,Frequent
+VP-11730,Victor Preis,Home Office,4,2012-03-28,2014-12-03,326.6666666666667,Regular,Occasional
+VP-11760,Victoria Pisteka,Corporate,3,2013-03-23,2014-05-09,206.0,Occasional,Regular
+VP-21730,Victor Preis,Home Office,29,2011-06-09,2014-12-01,45.392857142857146,Frequent,Very Frequent
+VP-21760,Victoria Pisteka,Corporate,28,2011-04-01,2014-10-17,47.96296296296296,Frequent,Very Frequent
+VS-11820,Vivek Sundaresam,Consumer,7,2011-05-10,2014-12-09,218.16666666666666,Regular,Regular
+VS-21820,Vivek Sundaresam,Consumer,15,2011-01-08,2014-08-15,93.92857142857143,Frequent,Frequent
+VT-11700,Valerie Takahito,Home Office,7,2011-12-13,2014-12-01,180.66666666666666,Regular,Regular
+VT-21700,Valerie Takahito,Home Office,25,2011-06-06,2014-12-24,54.041666666666664,Frequent,Very Frequent
+VW-11775,Victoria Wilson,Corporate,5,2012-09-02,2014-12-24,210.75,Regular,Regular
+VW-21775,Victoria Wilson,Corporate,30,2011-05-11,2014-12-25,45.6551724137931,Frequent,Very Frequent
+WB-11850,William Brown,Consumer,2,2011-06-01,2014-09-08,1195.0,Occasional,Occasional
+WB-21850,William Brown,Consumer,38,2011-05-16,2014-12-11,35.270270270270274,Frequent,Very Frequent
+XP-11865,Xylona Preis,Consumer,3,2011-07-18,2014-07-24,551.0,Occasional,Occasional
+XP-21865,Xylona Preis,Consumer,27,2011-01-21,2014-11-18,53.73076923076923,Frequent,Very Frequent
+YC-11895,Yoseph Carroll,Corporate,4,2011-08-08,2014-09-23,380.6666666666667,Regular,Occasional
+YC-21895,Yoseph Carroll,Corporate,27,2011-02-09,2014-12-27,54.5,Frequent,Very Frequent
+YS-11880,Yana Sorensen,Corporate,6,2011-03-03,2014-12-27,279.0,Regular,Occasional
+YS-21880,Yana Sorensen,Corporate,26,2011-06-01,2014-12-22,52.0,Frequent,Very Frequent
+ZC-11910,Zuschuss Carroll,Consumer,1,2014-06-14,2014-06-14,,Occasional,Single Purchase
+ZC-21910,Zuschuss Carroll,Consumer,37,2011-09-23,2014-12-28,33.111111111111114,Frequent,Very Frequent
+ZD-11925,Zuschuss Donatelli,Consumer,9,2011-12-07,2014-12-28,139.625,Regular,Regular
+ZD-21925,Zuschuss Donatelli,Consumer,20,2011-02-21,2014-12-30,74.10526315789474,Frequent,Frequent
